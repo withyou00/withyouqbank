@@ -1,0 +1,5122 @@
+[
+ {
+  "id": "q_3_engbi_07_001",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "What would be made if all the laddoos became one laddoo?",
+    "options": [
+     "A small laddoo",
+     "A sweet box",
+     "A big laddoo",
+     "A cake"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "If all the children became one child, what would it be?",
+    "options": [
+     "Tiny child",
+     "Big child",
+     "Happy child",
+     "Funny child"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What would happen if all the seas became one?",
+    "options": [
+     "Big sea",
+     "Small sea",
+     "River",
+     "Pond"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What did the big child do with the big laddoo?",
+    "options": [
+     "Ate it",
+     "Hid it",
+     "Threw it into the sea",
+     "Gave it away"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What sound was heard when the laddoo fell into the sea?",
+    "options": [
+     "Tick-tock",
+     "Boom-boom",
+     "Splish-splash",
+     "Ding-dong"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. A big laddoo\n2. Big child\n3. Big sea\n4. Threw it into the sea\n5. Splish-splash",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_07_002",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which sweet is mentioned in the poem?",
+    "options": [
+     "Jalebi",
+     "Barfi",
+     "Laddoo",
+     "Halwa"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Why is the laddoo called \"Big Laddoo\"?",
+    "options": [
+     "It is made of gold",
+     "All laddoos become one laddoo",
+     "It is expensive",
+     "It is colourful"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The poem encourages us to use our ____ .",
+    "options": [
+     "imagination",
+     "books",
+     "pencils",
+     "toys"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which word in the poem means a large body of salt water?",
+    "options": [
+     "Pond",
+     "Lake",
+     "Sea",
+     "Stream"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What is ‘Khichdi’ usually made of ?",
+    "options": [
+     "Wheat and sugar",
+     "Rice and lentils",
+     "Fruits and milk",
+     "Roti and vegetables"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Laddoo\n2. All laddoos become one laddoo\n3. imagination\n4. Sea\n5. Rice and lentils",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_07_003",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. If all the laddoos were one ____ .\n2. If all the children were one ____ .\n3. If all the seas were one ____ .\n4. The big child threw the laddoo into the ____ .\n5. The laddoo made a big ____ sound.",
+  "ans": "1. Laddoo\n2. Child\n3. Sea\n4. Big sea\n5. Splish splash",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_07_004",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. During Sankranthi we fly ____ .\n2. The word that rhymes with ‘sea’ is ____ .",
+  "ans": "1. Kites\n2. Tree (bee, me, see)",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_07_005",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The poem talks about a big laddoo.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The big child ate the laddoo.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The laddoo was thrown into the sea.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The poem is based on imagination.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The poem mentions a river.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. False\n3. True\n4. True\n5. False",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_07_006",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Laddoo",
+    "word": "Sweet"
+   },
+   {
+    "a": "Child",
+    "word": "Big"
+   },
+   {
+    "a": "Sea",
+    "word": "Water"
+   },
+   {
+    "a": "Splish-splash",
+    "word": "Sound"
+   },
+   {
+    "a": "Festival",
+    "word": "Celebration"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → Sweet | (2) → Big | (3) → Water | (4) → Sound | (5) → Celebration",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_007",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Gujarati Khichdi",
+    "word": "Gujarat"
+   },
+   {
+    "a": "Pongal",
+    "word": "Tamil Nadu"
+   },
+   {
+    "a": "Bihari Khichdi",
+    "word": "Bihar"
+   },
+   {
+    "a": "Bajra khichdi",
+    "word": "Rajasthan"
+   },
+   {
+    "a": "Kichuri",
+    "word": "West Bengal"
+   },
+   {
+    "a": "Moong khetchir",
+    "word": "Kashmir"
+   },
+   {
+    "a": "Bisibelebath",
+    "word": "Karnataka"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → Gujarat | (2) → Tamil Nadu | (3) → Bihar | (4) → Rajasthan | (5) → West Bengal | (6) → Kashmir | (7) → Karnataka",
+  "marks": 7,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_008",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "vsa_1m",
+  "q": "Write the other gender of\n1. Cock - ?\n2. Lion - ?\n3. Peacock- ?\n4. Bull- ?\n5. Mare - ?",
+  "ans": "1. Hen\n2. Lioness\n3. Peahen\n4. Cow\n5. Stallion",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_009",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "vsa_1m",
+  "q": "Write the other gender of\n1. Drake- ?",
+  "ans": "1. Duck",
+  "marks": 1,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_010",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "vsa_1m",
+  "q": "Frame few sentences using the given blend words\n1. Play ?\n2. Plum ?\n3. Cloud ?\n4. Clock ?\n5. Blue ?",
+  "ans": "1. I play with my friends.\n2. Plum is used to prepare a juice.\n3. There are clouds in the sky.\n4. Clock is used to see the time.\n5. I like blue colour.",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_07_011",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "vsa_1m",
+  "q": "Frame few sentences using the given blend words\n1. Blanket ?",
+  "ans": "1. Blanket keeps us warm.",
+  "marks": 1,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_07_012",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or sentence\n1. What is the title of the poem?\n2. What would all laddoos become?\n3. What would all seas become?\n4. Who picked up the big laddoo?\n5. Where was the laddoo thrown?",
+  "ans": "1. The big laddoo.\n2. A big laddoo.\n3. A big sea.\n4. The big child.\n5. Into the big sea.",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_07_013",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or sentence\n1. Name one new word from the poem. ?\n2. What sound did the laddoo make when it fell?\n3. Name any two names of Sankranthi called in other states. ?\n4. Name one food item prepared during festivals. ?",
+  "ans": "1. Splish -splash\n2. Splish -splash\n3. Any two: Pongal (Tamil Nadu), Bihu (Assam), Lohri (Punjab), Uttarayan (Gujarat)\n4. Payasa……(Accept any suitable answer)",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_07_014",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_2m",
+  "q": "Name any two kinds of laddoos that you have eaten.",
+  "ans": "Motichoor Laddoo, Rava Laddoo, Besan Laddoo, Coconut Laddoo, Boondi laddoo",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_015",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_2m",
+  "q": "How would you feel if you saw a big laddoo?",
+  "ans": "I would feel happy , excited, thrilled.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_016",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_2m",
+  "q": "Write any two words that describe a laddoo.",
+  "ans": "Sweet, tasty, yummy, round.",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_07_017",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_2m",
+  "q": "Which is your favourite sweet and write why you like it?",
+  "ans": "(Accept any suitable answer)",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_018",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_2m",
+  "q": "What do you think happened to the big laddoo after it fell into the sea?",
+  "ans": "It would make a sound and get dissolved in the water.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_019",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "la_4m",
+  "q": "Prepare a list of sweets eaten during festivals in your area.",
+  "ans": "Holige, payasa, laadu, karjikayi, coconut burfi……",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_07_020",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "la_4m",
+  "q": "Compare a laddoo and a ball. Write one similarity and one difference.",
+  "ans": "Similarity: Both are round in shape. Difference: Laddoo can be eaten, but ball cannot .",
+  "marks": 4,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_07_021",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "la_4m",
+  "q": "Read the passage and answer the questions\nRohan loves sweets. During a festival, his grandmother made many laddoos. Rohan\nimagined all the laddoos joining together to become one giant laddoo. He laughed and told\nhis friends about it.\n1. Who made the laddoos?\nA) Mother\nB) Grandmother\nC) Sister\nD) Friend\n2. What did Rohan imagine?\nA) A giant laddoo\nB) A giant cake\nC) A giant toy\nD) A giant fruit\n3. What did Rohan do after imagining?\nA) Slept\nB) Cried\nC) Told his friends\nD) Went home\n4. Why did Rohan laugh?",
+  "ans": "1-B, 2- A, 3- C, 4- By imagining the giant laddoo.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_022",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "la_4m",
+  "q": "Read the passage and answer the questions\nSankranti is a harvest festival celebrated in many parts of India. People prepare special\ndishes like khichdi and sweets. Families come together and enjoy the celebrations. Flying kites is\nalso a popular activity during the festival.\n1. Which festival is mentioned in the passage?\nA) Diwali\nB) Sankranti\nC) Holi\nD) Christmas\n2. What special dish is mentioned?\nA) Pizza\nB) Khichdi\nC) Noodles\nD) Burger\n3. What do families do during the festival?\nA) Fight\nB) Sleep\nC) Celebrate together\nD) Travel\n4. Write one activity you enjoy during festivals.",
+  "ans": "1- B, 2- B, 3- C, 4-Wearing new dress.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_023",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_2m",
+  "q": "If you could make a giant sweet using all the sweets in your home, what new name would you give it\nand why?",
+  "ans": "Name for giant sweet: \"Maha-Sweet\" or \"Mega Laddoo.\" I chose this name because it combines all the different sweet flavors at home into one huge treat.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_024",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_2m",
+  "q": "Why do you think different states in India prepare different types of Khichdi during harvest festivals?",
+  "ans": "Why different Khichdi recipes exist: Different regions grow different local crops based on their climate (such as bajra in dry Rajasthan or fresh rice in Tamil Nadu) and prefer their own regional spices.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_07_025",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_2m",
+  "q": "How is flying a kite in an open field different from playing a board game inside your house? Write two\npoints.",
+  "ans": "Kite flying vs. Board game: Flying a kite requires standing outside in an open field and moving with the wind. Playing a board game is done sitting quietly indoors at a single place.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_026",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_2m",
+  "q": "If you were invited to share your festive food with a friend who has never tried it before, how would\nyou describe its taste and smell to them?",
+  "ans": "Describing festive food to a friend: I would describe it as smelling warm and sweet like cardamom, with a soft texture that melts instantly in your mouth.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_07_027",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_2m",
+  "q": "Imagine the giant laddoo in the story did not fall into the sea, but rolled into a busy market instead.\nWhat do you think would happen next?",
+  "ans": "If the laddoo rolled into a busy market: People would be surprised, children would run after it to get a piece, and shopkeepers would try to stop it before it bumped into their stalls.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_07_028",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_2m",
+  "q": "Why is it important to share our festival sweets and joy with people who may not have enough to\ncelebrate?",
+  "ans": "Importance of sharing: Sharing brings joy to others, teaches us kindness, and ensures everyone in the community gets to celebrate and enjoy the festival together.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_029",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_2m",
+  "q": "How does playing traditional outdoor games during festivals help us make stronger friendships\ncompared to watching TV alone?",
+  "ans": "Outdoor games vs. Watching TV: Playing outdoor games with friends requires communication, teamwork, and physical activity, which builds stronger bonds than sitting alone in front of a screen.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_07_030",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_3m",
+  "q": "Look at the words \"Splish-Splash\" and \"Boom-Boom\". These are sound-making words. Write two\nmore sound-making words you hear in daily life and explain when you hear them.",
+  "ans": "Sound-making words: Tick-Tock: The sound made by a ticking wall clock. Ding-Dong: The sound made by a doorbell when a visitor arrives.",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_031",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_3m",
+  "q": "Compare Sankranti with any other festival you celebrate at home. Write one similar thing and one\ndifferent thing.",
+  "ans": "Sankranti comparison with Diwali: Similarity: Both are traditional festivals celebrated with family, new clothes, and special sweets. Difference: Sankranti is celebrated during the day by flying kites, while Diwali is celebrated at night by lighting diyas.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_07_032",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_3m",
+  "q": "Design a simple 3-step safety rule card for children flying kites on roofs during festival season.",
+  "ans": "3-Step Safety Rule Card for Kite Flying: 1. Always fly kites in an open field, never near electric power lines or close to roof edges. 2. Wear protective gloves or tape to protect your fingers from sharp kite string. 3. Always have an adult present when flying kites on a terrace.",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_07_033",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_3m",
+  "q": "Suppose you want to make a fruit salad for a school festival stall. List two fruits that float in water and\ntwo fruits that sink, and explain how you know.",
+  "ans": "Floating and Sinking Fruits: Float: Apples and Cranberries (they contain trapped air pockets). Sink: Grapes and Mangoes (they are denser than water).",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_034",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_3m",
+  "q": "Read this short scenario and answer:\nAarav dropped his kite string in the garden and saw a bird tangled in it.\nWhat are two kind and safe actions Aarav should take to help the bird?",
+  "ans": "Two safe actions to help the bird: 1. Call an adult immediately to hold the bird gently without frightening it. 2. Use blunt scissors to carefully cut away the tangled string without pulling on the bird's feathers or wings.",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_035",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_3m",
+  "q": "Why do you think harvest festivals across India (like Pongal, Bihu, and Sankranti) always involve\ndishes made of newly harvested rice or grains?",
+  "ans": "Why harvest festivals use fresh grains: Harvest festivals celebrate the new crop gathered by farmers. Cooking with newly harvested rice or grains is a way to express gratitude for nature's bounty and pray for prosperity.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_07_036",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_3m",
+  "q": "Create a short 4-line rhyming stanza or riddle about your favorite round dish or sweet.",
+  "ans": "Short Rhyming Riddle: Yellow and round, sweet to the taste, Eat it up quickly, leave not a waste! Made of sweet boondi or besan so fine, What is this treat that I love to make mine? (Answer: A Laddoo)",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_07_037",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_3m",
+  "q": "Read the situation and answer:\nMeena wants to eat laddoos all day for breakfast, lunch, and dinner because she loves sweet food.\nWhy is eating only sweets not good for our body, and what balanced meal should she eat instead?",
+  "ans": "Meena's diet advice: Why it's unhealthy: Eating only sweets provides too much sugar, causes tooth decay, and lacks essential nutrients like proteins and vitamins needed for growth. Balanced meal: She should eat a meal with roti/rice, dal, fresh vegetables, and curd, keeping sweets as a small treat after meals.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_038",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_3m",
+  "q": "Imagine you are organizing a \"No-Plastic Festival Celebration\" in your housing area. Write three eco-\nfriendly ideas you will ask your neighbours to follow.",
+  "ans": "3 Eco-Friendly Ideas for Festivals: 1. Use natural leaf plates (patraveli) and clay cups instead of disposable plastic plates and cups. 2. Decorate homes using real flower garlands and organic color powder instead of plastic banners. 3. Carry festival shopping in reusable cloth or jute bags.",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_07_039",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_3m",
+  "q": "Match the following sensory words with the correct festival experience:\n1. Crunchy ____ A. Sweet syrup aroma\n2. Fragrant ____ B. Brightly coloured kites\n3. Visual ____ C. Festival drums\n4. Loud ____ D. Fried sesame seeds",
+  "ans": "1. Crunchy – Fried sesame seeds;  2. Fragrant – Sweet syrup aroma;  3. Visual – Brightly coloured kites;  4. Loud – Festival drums",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_040",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_3m",
+  "q": "Write two differences between cooked food (like Khichdi) and raw food (like fresh fruits eaten during\nfestivals).",
+  "ans": "Cooked food vs. Raw food: Cooked food (Khichdi): Prepared using heat/fire, soft to chew, and usually eaten warm. Raw food (Fresh fruits): Eaten in its natural state without applying heat, firm/juicy in texture, and washed before consumption.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_041",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_3m",
+  "q": "If all the water bodies in a village became dry during summer, how would it affect the people, animals,\nand plants in that area?",
+  "ans": "Effect of water bodies drying up: People: Face severe shortage of drinking water and cannot cultivate crops. Animals: Suffer from dehydration and wander into human habitats searching for water. Plants: Wither and dry up due to lack of moisture in the soil.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_07_042",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_3m",
+  "q": "Identify the odd one out in each group and give one reason for your choice:\nA) Gulab Jamun, Laddoo, Jalebi, Biriyani\nB) Sea, River, Pond, Playground",
+  "ans": "Odd One Out: A) Biriyani: It is a savory rice dish made with spices, whereas Gulab Jamun, Laddoo, and Jalebi are all sweet desserts. B) Playground: It is a dry, man-made land area, whereas Sea, River, and Pond are all natural water bodies.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_07_043",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_3m",
+  "q": "What values of teamwork and sharing do we learn when preparing food together as a family for a\nfestival?",
+  "ans": "Values learned from preparing festival food: We learn the value of teamwork by dividing tasks, patience while waiting for food to cook, and the happiness of sharing a meal made together with family.",
+  "marks": 3,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_07_044",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "sa_3m",
+  "q": "Draw or describe in 3-4 lines an imaginary machine that could make endless laddoos. What fuel or\ningredients would it need to work safely?",
+  "ans": "Imaginary Laddoo Machine: Description: A large machine with a funnel top where raw ingredients are poured, turning them into perfectly rolled, warm laddoos delivered on a conveyor belt. Ingredients/Fuel: Powered safely using clean solar energy, using wholesome ingredients like roasted gram flour, ghee, and jaggery.",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_07_045",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Big Laddoo",
+  "type": "vsa_1m",
+  "img": "images/en3_p064-033.jpg",
+  "q": "Look at the picture and write whether each object sinks or floats in water.\n1. a piece of paper ?\n2. a small stone ?\n3. a green leaf ?\n4. a pencil ?\n5. an eraser ?\n6. a feather ?\n7. a spoon ?",
+  "ans": "1. Floats\n2. Sinks\n3. Floats\n4. Floats\n5. Sinks\n6. Floats\n7. Sinks",
+  "marks": 7,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_001",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "What did the farmer like?",
+    "options": [
+     "Flowers",
+     "Fruits",
+     "Vegetables",
+     "Animals"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What fruits did the farmer take special care to grow?",
+    "options": [
+     "Mangoes and bananas",
+     "Apples and oranges",
+     "Grapes and watermelons",
+     "Guavas and pears"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Why did the farmer decide to visit the king?",
+    "options": [
+     "To ask for money",
+     "To gift the best fruit",
+     "To sell fruits",
+     "To meet the princess"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Who suggested that the best fruits were grapes and watermelons?",
+    "options": [
+     "The king",
+     "The farmer’s wife",
+     "The guard",
+     "The princess"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Why did the farmer choose grapes instead of watermelons?",
+    "options": [
+     "Grapes were sweeter",
+     "Grapes were light",
+     "Watermelons were too heavy",
+     "Grapes were bigger"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Fruits\n2. Grapes and watermelons\n3. To gift the best fruit\n4. The farmer’s wife\n5. Grapes were light",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_08_002",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Who took the farmer to the royal garden?",
+    "options": [
+     "King",
+     "Princess",
+     "Palace guard",
+     "Minister"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What was the king doing when the farmer arrived?",
+    "options": [
+     "Reading a book",
+     "Playing with the princess",
+     "Eating fruits",
+     "Riding a horse"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What did the king throw at the farmer?",
+    "options": [
+     "Apple",
+     "Mango",
+     "Grapes",
+     "Pear"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What did the farmer say when the grapes hit him?",
+    "options": [
+     "Stop it!",
+     "Thank God!",
+     "Help me!",
+     "Sorry!"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Why was the farmer actually thankful?",
+    "options": [
+     "The king liked grapes",
+     "He had not brought heavy watermelons",
+     "He reached the palace safely",
+     "The guard helped him"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Palace guard\n2. Playing with the princess\n3. Grapes\n4. Thank God!\n5. He had not brought heavy watermelons",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_08_003",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The farmer grew ____ on his farm.",
+    "options": [
+     "Only bananas",
+     "Only flowers",
+     "A Variety of fruits",
+     "Only watermelons"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Who did the farmer want to gift the fruits to?",
+    "options": [
+     "His wife",
+     "The king",
+     "The princess",
+     "The guard"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What did the farmer choose to take to the palace?",
+    "options": [
+     "Mangoes",
+     "Grapes",
+     "Watermelons",
+     "Apples"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What did the king do playfully?",
+    "options": [
+     "Gave him gold",
+     "Threw grapes at the farmer",
+     "Gave him watermelon",
+     "Asked him to dance"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. A Variety of fruits\n2. The king\n3. Grapes\n4. Threw grapes at the farmer",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_08_004",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. The farmer worked hard to grow a variety of ____ .\n2. The farmer carried the grapes in a ____ .\n3. The farmer went to the king’s ____ .\n4. The king was in a playful ____ .\n5. The farmer was a ____ man.",
+  "ans": "1. Fruits\n2. Basket\n3. Palace\n4. Mood\n5. Wise",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_08_005",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. The farmer took special care to grow ____ and ____ in his farm.\n2. The ____ took him to the garden.\n3. The grapes hit the farmer’s ____ .",
+  "ans": "1. Grapes , watermelons\n2. Guard\n3. Forehead",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_08_006",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The farmer grew only grapes on his farm.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The farmer chose grapes for the journey.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The king became angry when he saw the farmer.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The king was in a playful mood.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The farmer thanked God every time a grape hit him.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. False\n2. True\n3. False\n4. True\n5. True",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_08_007",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The story teaches us to think positively.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The princess took the farmer to the garden.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The farmer decided to gift the best fruit to the king.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. False\n3. True",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_08_008",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Farmer",
+    "word": "Fruits"
+   },
+   {
+    "a": "King",
+    "word": "Palace"
+   },
+   {
+    "a": "Guard",
+    "word": "Royal garden"
+   },
+   {
+    "a": "Grapes",
+    "word": "Basket"
+   },
+   {
+    "a": "Watermelon",
+    "word": "Heavy"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → Fruits | (2) → Palace | (3) → Royal garden | (4) → Basket | (5) → Heavy",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_009",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "vsa_1m",
+  "q": "Write the opposite of the underlined word\n1. Thick book ____ paper\n2. Long journey ____ journey\n3. Soft cotton ____ rock\n4. Slow tortoise ____ rabbit\n5. Heavy stone ____ feather",
+  "ans": "1. Thin\n2. Short\n3. Hard\n4. Fast\n5. Light",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_010",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "vsa_1m",
+  "q": "Write the opposite of the underlined word\n1. Small grape ____ watermelon",
+  "ans": "1. Big",
+  "marks": 1,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_011",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks with ‘is’ or ‘are’\n1. There ____ animals in the jungle\n2. The table ____ made of wood.\n3. These mangoes ____ sweet.\n4. Raghuram ____ a tall boy.\n5. The toys ____ on the shelf.",
+  "ans": "1. are\n2. is\n3. are\n4. is\n5. are",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_08_012",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks with ‘is’ or ‘are’\n1. The book ____ on the table.\n2. The girls ____ at the shop.\n3. The car ____ on the road.\n4. The ball ____ round.\n5. The tables ____ brown.",
+  "ans": "1. is\n2. are\n3. is\n4. is\n5. are",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_08_013",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "vsa_1m",
+  "q": "Write the synonyms of\n1. Journey ?\n2. Guard ?\n3. Royal ?\n4. Popped ?\n5. Wise ?",
+  "ans": "1. A trip from one place to another.\n2. A person who protects people or places\n3. Related to king , queen or royal family.\n4. Come out suddenly/ Made a quick sound\n5. Having good knowledge",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_014",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "vsa_1m",
+  "q": "Make a sentence of your own\n1. Journey ?\n2. Guard ?\n3. Royal ?\n4. Popped ?\n5. Wise ?",
+  "ans": "1. We had a long journey by train.\n2. The guard stands at the school gate.\n3. The royal palace is very beautiful.\n4. The balloon popped with a loud noise.\n5. The wise old man gave good advice.",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_015",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "vsa_1m",
+  "q": "Write the plurals of\n1. Fruit ?\n2. Farmer ?\n3. Grape ?\n4. Tree ?\n5. Watermelon ?",
+  "ans": "1. Fruits\n2. Farmers\n3. Grapes\n4. Trees\n5. Watermelons",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_08_016",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "vsa_1m",
+  "q": "Write the plurals of\n1. Basket ?\n2. Bunch ?\n3. Gift ?\n4. King ?\n5. Guard ?",
+  "ans": "1. Baskets\n2. Bunches\n3. Gifts\n4. Kings\n5. Guards",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_08_017",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "vsa_1m",
+  "q": "Arrange the steps to prepare fruit salad\nA. Next, I put in papaya cubes.\nB Mother cuts some fruits for me.\nC. First I take some banana slices.\nD. Finally I squeeze a lemon on it, adding a pinch of salt.\nE. Then I add the apple slices\nF. Then I mix them all.\nG. After that I add some grapes from a bunch.",
+  "ans": "B, C, E, A, F, G, D",
+  "marks": 1,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_018",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a sentence\n1. What did the farmer grow on his farm?\n2. Which fruit was too heavy to carry?\n3. Who was with the king in the royal garden?\n4. Where did the farmer place the basket?\n5. What gift did the farmer bring for the king?",
+  "ans": "1. Variety of fruits\n2. Watermelon\n3. Princess\n4. Infront of the king\n5. Grapes",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_08_019",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a sentence\n1. Why was the king surprised?\n2. Who pointed out the farmer to the king?\n3. What did the wife say about the fruits?\n4. Why did the farmer not take water melon to the palace?\n5. What did the farmer say when the grape hit him?",
+  "ans": "1. When farmer said ,“Thank God!”\n2. The guard\n3. The best fruits in our farm are grapes and watermelon.\n4. They were too heavy to carry.\n5. Thank God",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_08_020",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a sentence\n1. Why did the farmer decide to take the grapes?",
+  "ans": "1. Because they were light.",
+  "marks": 1,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_021",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_2m",
+  "q": "Why did the farmer say, ‘Thank God!’?",
+  "ans": "If he had brought watermelons instead of grapes, he would have been badly hurt. So he thanked God.",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_08_022",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_2m",
+  "q": "How did the farmer take care of his fruit trees?",
+  "ans": "He worked hard and took care to grow variety of fruits .",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_023",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_2m",
+  "q": "Why did the farmer choose grapes for the king?",
+  "ans": "It was a long journey to the palace and grapes were light to carry.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_024",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_2m",
+  "q": "How did the farmer react when the king threw grapes at him?",
+  "ans": "The farmer said, “Thank God! I am blessed!”",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_025",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_2m",
+  "q": "Name any two fruits that are light and two fruits that are heavy.",
+  "ans": "Light fruits: Grapes, Strawberry, Blueberry…… Heavy fruits: Watermelon, Muskmelon, Mangoes…..",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_026",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_2m",
+  "q": "Why do you think the king questioned the farmer?",
+  "ans": "Because each time when the king hits the farmer’s forehead with the grapes ,the farmer said “Thank God!”",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_027",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_2m",
+  "q": "What lesson do you learn from the farmer’s attitude?",
+  "ans": "To be wise and think positive.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_028",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_3m",
+  "q": "What happened after the king received the basket of grapes?",
+  "ans": "The king took a bunch of grapes from the basket . He popped one grape into his mouth and threw another at the farmer.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_029",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_3m",
+  "q": "If you were the farmer, which fruit would you choose as a gift to the king and why?",
+  "ans": "(Accept any suitable answer)",
+  "marks": 3,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_030",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_3m",
+  "q": "Write a short thank-you note to a farmer for growing food.",
+  "ans": "Thank you for growing variety of food for us and filling our stomach .You are helping us to be healthy and strong.",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_031",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_3m",
+  "q": "Draw any five fruits in a basket. Colour and label them.",
+  "ans": "( Students draw fruits in a basket and labels and colours them.)",
+  "marks": 3,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_032",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "la_4m",
+  "q": "Read the passage carefully and answer the questions\nRamu was a fruit seller. He had many baskets of fresh fruits. One day he carried grapes to a\nnearby village. The baskets were light and easy to carry. People in the village bought the\ngrapes and thanked him.\n1. What was Ramu?\nA) Farmer\nB) Fruit seller\nC) Teacher\nD) Doctor\n2. Which fruit did he carry?\nA) Mangoes\nB) Apples\nC) Grapes\nD) Bananas\n3. Why were the baskets easy to carry?\nA) They were empty\nB) They were light\nC) They were broken\nD) They were small\n4. What did the villagers do after buying the grapes?",
+  "ans": "1-B, 2-C, 3-B, 4- Said ‘Thank you’",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_033",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "la_4m",
+  "q": "Read the passage carefully and answer the questions\nFarmers work hard in the fields to grow crops, fruits and vegetables. They water the plants\nand take care of them every day. Because of their hard work, we get healthy food to eat. We\nshould respect and thank farmers.\n1. Who grows crops and fruits?\nA) Teachers\nB) Farmers\nC) Drivers\nD) Shopkeepers\n2. What do farmers do every day?\nA) Water the plants\nB) Play games\nC) Watch television\nD) Sleep\n3. What do we get because of farmers' hard work?\nA) Toys\nB) Healthy food\nC) Books\nD) Clothes\n4. Why are farmers important to us?",
+  "ans": "1-B, 2-A, 3-B, 4-To grow healthy food.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_034",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "la_4m",
+  "q": "Complete this assignment\nDraw a fruit of your choice and colour it. Write few sentences about it.",
+  "ans": "(Accept any suitable drawing and sentences)",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_035",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_3m",
+  "q": "Look at the picture carefully and write three sentences about it.",
+  "ans": "Grandpa is reading a book. Children are listening to him. There is clock on the wall. Mother is looking at them.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ",
+  "img": "images/en3_p076-034.jpg"
+ },
+ {
+  "id": "q_3_engbi_08_036",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_3m",
+  "q": "Look at the picture carefully and write three sentences about it.",
+  "ans": "An old man and a boy are sharing their food. They are sitting under a tree. The old man is very happy. The boy is holding a bowl.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ",
+  "img": "images/en3_l8_share.jpg"
+ },
+ {
+  "id": "q_3_engbi_08_037",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_2m",
+  "q": "Imagine the farmer took heavy watermelons to the palace instead of grapes. When the king threw\nthem, what would have happened? Draw a picture or write two simple sentences.",
+  "ans": "The heavy watermelons would hit the farmer and hurt him very badly or break his head. He would be crying in pain instead of saying \"Thank God!\" (A drawing showing a watermelon hurting the farmer is also accepted).",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_08_038",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_2m",
+  "q": "The king threw grapes at the farmer, but the farmer did not get angry. Why do you think the farmer\nstayed calm?",
+  "ans": "The farmer stayed calm because he realized grapes are soft and did not hurt him. He knew that if he had brought heavy watermelons, he would have been hurt badly.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_08_039",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_2m",
+  "q": "If the king said, \"I am sorry for throwing grapes at you,\" what would the farmer reply? Write 2 simple lines of dialogue.",
+  "ans": "King: \"I am sorry for throwing grapes at you.\" Farmer: \"It is alright, my King! I am just happy I brought soft grapes and not heavy watermelons!\"",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_08_040",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_2m",
+  "q": "The story is called \"Thank God!\". Give one new title for this story and write one sentence explaining\nwhy you chose it.",
+  "ans": "New Title: \"The Wise Choice\" or \"Soft Grapes, Safe Farmer\". Reason: I chose this title because the story shows how bringing light grapes saved the farmer from getting hurt.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_08_041",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_2m",
+  "q": "Think of a time when something small went wrong, but you said \"Thank God!\" because it could have\nbeen worse. Write 2 simple sentences about it.",
+  "ans": "Yesterday, I dropped my pencil box on the floor and my crayons spilled everywhere. I said \"Thank God!\" because none of my crayons broke!",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_08_042",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_2m",
+  "q": "Which choice is better and why?\nChoice A: Carrying 10 big watermelons in a basket on your head for a long walk.\nChoice B: Carrying 10 small bunches of grapes in a basket on your head for a long walk.",
+  "ans": "Choice B. Carrying 10 small bunches of grapes is much lighter and easier on a long walk than carrying 10 heavy watermelons on your head.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_08_043",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_2m",
+  "q": "The king learned a lesson from the farmer. What do you think the king will do the next time a farmer\nbrings him a gift? ____ (Appreciation, Difficult,",
+  "ans": "The next time a farmer brings a gift, the king will say thank you politely and welcome him instead of getting angry or throwing the gift.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_044",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_2m",
+  "q": "Make a \"Good Helper Badge\" for the farmer’s wife. Write 2 simple sentences thanking her for giving\ngood advice to her husband. ____ (Expression, Difficult,",
+  "ans": "\"Dear Wife, thank you for giving such good advice to your husband. Your wise idea to send grapes saved him from heavy watermelons!\"",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_08_045",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_2m",
+  "q": "If you were asked to pack a gift basket for a friend using 3 heavy (big) fruits and 3 light (small) fruits,\nwhich ones would you choose? Write their names.",
+  "ans": "Heavy (Big) Fruits: Watermelon, Papaya, Pineapple. Light (Small) Fruits: Grapes, Strawberries, Cherries.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_08_046",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_2m",
+  "q": "Which sentence shows the main lesson of the story \"Thank God!\"?\nChoose one and write 1 sentence explaining why:\nA) Always carry heavy fruits to the palace.\nB) Look at the good side of every situation and stay positive.",
+  "ans": "Correct Option: B) Look at the good side of every situation and stay positive. Reason: Even when the king threw grapes at him, the farmer looked at the good side and felt thankful that they were not heavy watermelons.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_08_047",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. Thank God!",
+  "type": "sa_2m",
+  "q": "Suppose you meet the farmer today. Write two questions you would like to ask him about his fruit\nfarm.",
+  "ans": "\"Which fruit is your favourite to grow on your farm?\" 1. \"How do you keep your grapes so sweet and fresh?\"",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_09_001",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Who is the main character of the story?",
+    "options": [
+     "Mohan",
+     "Madhu",
+     "Raju",
+     "Hari"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Where did Madhu sit?",
+    "options": [
+     "In the market",
+     "In the school",
+     "Under the tree",
+     "At the temple"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What did Madhu ask the magical tree for first?",
+    "options": [
+     "Toys",
+     "Fruits",
+     "Clothes",
+     "Laddoos"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "What did Madhu ask for after eating fruits?",
+    "options": [
+     "Water",
+     "Ice cream",
+     "Savouries",
+     "Chocolates"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Why did Madhu ask for water?",
+    "options": [
+     "He was tired",
+     "He got hiccups",
+     "He was sleepy",
+     "He was sick"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Madhu\n2. Under the tree\n3. Laddoos\n4. Savouries\n5. He got hiccups",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_09_002",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Whom did Madhu meet later?",
+    "options": [
+     "A king",
+     "A farmer",
+     "An old man",
+     "A teacher"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What did Madhu do with his food?",
+    "options": [
+     "Threw it away",
+     "Shared it with the old man",
+     "Hid it",
+     "Sold it"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What quality did Madhu show by sharing his food?",
+    "options": [
+     "Laziness",
+     "Kindness",
+     "Anger",
+     "Pride"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What did the old man give Madhu?",
+    "options": [
+     "Money",
+     "A toy",
+     "A special gift",
+     "New clothes"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What is the main message of the story?",
+    "options": [
+     "Eat more food",
+     "Be greedy",
+     "Kindness and sharing are rewarded",
+     "Never help others"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. An old man\n2. Shared it with the old man\n3. Kindness\n4. A special gift\n5. Kindness and sharing are rewarded",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_09_003",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. Madhu sat under a ____ .\n2. Madhu first wished for ____ .\n3. After fruits, Madhu asked for ____ .\n4. Madhu got ____ while eating.\n5. Madhu shared his food with an ____ man.",
+  "ans": "1. Banyan tree\n2. Laddoos\n3. Savouries\n4. Hiccups\n5. Old",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_09_004",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. Madhu loved ____ .\n2. Madhu always wanted to eat different kinds of ____ and ____ .\n3. Madhu asked for sharbat, kheer and ____ for his thirst.\n4. Madhu’s wishes were fulfilled by ____ .",
+  "ans": "1. Food\n2. Food , snacks\n3. Badam milk\n4. Banyan tree",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_09_005",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Madhu met an old man.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Madhu asked for water before eating food.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The old man was hungry.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Madhu refused to share his food.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The story teaches us to be kind and generous.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. False\n3. True\n4. False\n5. True",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_09_006",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Madhu was tired of eating.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Madhu felt happy when he was granted with a wish.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Variety of fruits appeared in front of Madhu.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Madhu got hiccups after eating laddoos.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Madhu’s hiccups were stopped after drinking sharbat.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. False\n2. True\n3. True\n4. False\n5. False",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_09_007",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "vsa_1m",
+  "q": "Write the synonyms of\n1. Disappear ?\n2. Savouries ?\n3. Hiccups ?\n4. Replace ?\n5. Instead ?",
+  "ans": "1. Vanish, go away\n2. Snacks, tasty food\n3. A small sudden sound from the throat.\n4. Change\n5. In place of",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_09_008",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "vsa_1m",
+  "q": "Make a sentence of your own\n1. Disappear ?\n2. Savouries ?\n3. Hiccups ?\n4. Replace ?\n5. Instead ?",
+  "ans": "1. The sun disappeared behind the clouds.\n2. Mother made tasty savouries.\n3. The baby got hiccups after eating food.\n4. The old book was replaced with a new book.\n5. Drink water instead of juice.",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_09_009",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "vsa_1m",
+  "q": "Write suitable describing word for the following sentences\n1. Madhu shared his food with the old man. He is ?\n2. Madhu wanted to eat everything . He is ?\n3. The old man gave a special gift to Madhu. He is ?\n4. Pramod doesn’t share toys with anyone. He is ?\n5. The woman saved the boy from the robber. She is ?",
+  "ans": "1. Kind\n2. Greedy\n3. Generous\n4. Selfish\n5. Brave",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_09_010",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "vsa_1m",
+  "q": "Write suitable describing word for the following sentences\n1. Advait is always lying in bed and doing nothing. He is ?\n2. Prerana always wishes everyone in the morning . She is ?",
+  "ans": "1. Lazy\n2. Polite",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_09_011",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Madhu",
+    "word": "Kind boy"
+   },
+   {
+    "a": "Magical tree",
+    "word": "Grants wishes"
+   },
+   {
+    "a": "Laddoos",
+    "word": "First wish"
+   },
+   {
+    "a": "Hiccups",
+    "word": "Need for water"
+   },
+   {
+    "a": "Old man",
+    "word": "Received food"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → Kind boy | (2) → Grants wishes | (3) → First wish | (4) → Need for water | (5) → Received food",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_012",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "vsa_1m",
+  "q": "Combine the sentences using ‘and’ or ‘but’\n1. Sam is watching television. Pratham is watching television. ?\n2. Aman has a pen. Aman has a pencil. Aman has an eraser. ?\n3. I eat an apple. I eat an orange .I eat a peach. ?\n4. Ravi works in the afternoon. Raman works at night. ?\n5. I like to watch cartoons. My sister likes to watch movies. ?",
+  "ans": "1. Sam and Pratham are watching television.\n2. Aman has a pen, pencil and an eraser.\n3. I eat an apple, an orange and a peach.\n4. Ravi works in the afternoon but Raman works at night.\n5. I like to watch cartoons but my sister likes to watch movies.",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_013",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "vsa_1m",
+  "q": "Combine the sentences using ‘and’ or ‘but’\n1. Anitha plays volleyball . Anju plays volleyball. ?\n2. Dolma wants a new comic book. She has spent all her pocket money on sweets. ?\n3. Rajesh wants to go to the park. He has not finished his homework. ?",
+  "ans": "1. Anitha and Anju play volleyball.\n2. Dolma wants a new comic book but she has spent all her pocket money on sweets.\n3. Rajesh wants to go to the park but he has not finished his homework.",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_014",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "Read the incomplete sentences and complete them with suitable answer\nMadhu shared his food with the old man because",
+  "ans": "The old man was hungry.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_015",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "Read the incomplete sentences and complete them with suitable answer\nMadhu was happy because",
+  "ans": "He was granted with a wish.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_016",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "Read the incomplete sentences and complete them with suitable answer\nAfter eating fruits, Madhu asked for savouries because",
+  "ans": "He was bored of eating fruits.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_017",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "Read the incomplete sentences and complete them with suitable answer\nMadhu asked for water because",
+  "ans": "He got hiccups.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_018",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a sentence\n1. What did Madhu enjoy?\n2. Why did the tree ask Madhu to ‘Think over it’?\n3. What kind of tree did Madhu find?\n4. Name one fruit Madhu enjoyed. ?\n5. What happened while Madhu was eating?",
+  "ans": "1. Madhu enjoyed eating variety of food and snacks.\n2. Because Madhu asked only for different types of food.\n3. Magical Banyan Tree\n4. Mangoes\n5. He got hiccups",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_09_019",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a sentence\n1. Who asked Madhu for food?\n2. What did the old man give Madhu?\n3. Why was Madhu happy?\n4. Which word in the lesson means ‘a strong desire’?\n5. Name one salty snack mentioned in the lesson. ?",
+  "ans": "1. An old man.\n2. A special gift\n3. When he was granted with a special gift.\n4. Wish\n5. Potato chips",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_09_020",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a sentence\n1. What do you do when you get hiccups?",
+  "ans": "1. I drink water.",
+  "marks": 1,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_021",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "What wishes did Madhu make to the magical tree?",
+  "ans": "Madhu asked for different types of food.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_022",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "Why did Madhu ask for water?",
+  "ans": "Because he got hiccups while eating savouries.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_023",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "How did the magical tree help Madhu?",
+  "ans": "The magical tree granted different kinds of food asked by Madhu.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_024",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "Why did the old man appreciate Madhu?",
+  "ans": "Madhu was kind and he shared food with an old man.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_025",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "Mention two fruits and two savouries that you like.",
+  "ans": "(Accept any suitable answer)",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_026",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "How did Madhu’s behaviour change the old man’s feelings?",
+  "ans": "Madhu was kind and made him happy by sharing food.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_027",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "Do you think the old man had magical powers? How do you know?",
+  "ans": "Yes, Because he made the banyan tree to fulfil Madhu’s wish.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_028",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "If you were in Madhu’s place , what wish would you ask for and why?",
+  "ans": "I wish for (Accept any suitable answer)",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_029",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "Why is sharing considered a good habit?",
+  "ans": "Because it develops the habit of kindness ,showing sympathy and helping others in need.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_030",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "What lesson do you learn from Madhu’s actions?",
+  "ans": "To be kind and share things, not to be greedy.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_031",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "What might have happened if Madhu had not shared his food?",
+  "ans": "The old man would go with hunger and would not have granted with special gift.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_032",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_3m",
+  "q": "Classify the following into Fruits, Sweets and Salty Snacks:\nBanana, Laddoo , Guava, Samosa, Kheer, Potato Chips, Jackfruit, Vada.",
+  "ans": "Fruits: Banana, Guava, Jackfruit. Sweets: Laddoo , Kheer. Salty snacks: Potato chips, samosa, vada.",
+  "marks": 3,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_033",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_3m",
+  "q": "Why should we help people who are in need?",
+  "ans": "We should help people in need because it is kind and caring. Helping others is a good habit and makes everyone happy.",
+  "marks": 3,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_09_034",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_3m",
+  "q": "Imagine you are the old man. Write two sentences thanking Madhu.",
+  "ans": "Thank you for your caring nature. Be happy and blessed.",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_035",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_3m",
+  "q": "Prepare a healthy food chart using fruits, vegetables and snacks.",
+  "ans": "( Teacher helps student to prepare a chart)",
+  "marks": 3,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_036",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_3m",
+  "q": "Name some fruits and savouries mentioned in the lesson.",
+  "ans": "Fruits: Mangoes, grapes, apples , bananas , jackfruit, melons, guavas and oranges Savouries : Matri, samosas, kachori, potato chips and vada",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_037",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "la_4m",
+  "q": "Read the passage and answer the questions\nRavi was carrying a lunch box to school. On the way, he met an old man who looked hungry.\nRavi shared his food with him. The old man thanked Ravi and blessed him. Ravi felt happy\nbecause he had helped someone.\n1. Where was Ravi going?\nA) Market\nB) School\nC) Park\nD) Hospital\n2. Whom did Ravi meet?\nA) Friend\nB) Teacher\nC) Old man\nD) Farmer\n3. What did Ravi do?\nA) Ignored the old man\nB) Shared his food\nC) Ran away\nD) Bought food\n4. Why did Ravi feel happy?",
+  "ans": "1-B, 2-C, 3-B, 4.Because he helped someone.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_038",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "la_4m",
+  "q": "Read the passage and answer the questions\nHealthy food helps us grow strong. Fruits provide vitamins and keep us healthy.\nVegetables give us energy and help us fight diseases. We should eat fresh food and avoid\ntoo much junk food.\n1. What helps us grow strong?\nA) Junk food\nB) Healthy food\nC) Chocolates\nD) Soft drinks\n2. What do fruits provide?\nA) Vitamins\nB) Toys\nC) Clothes\nD) Books\n3. What should we avoid eating too much?\nA) Fruits\nB) Vegetables\nC) Junk food\nD) Milk\n4. Why is fresh food important for our health?",
+  "ans": "1- B, 2- A, 3 - C, 4.Because it is good for our health.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_039",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "la_4m",
+  "q": "Complete the following story\nVijaya is a young girl. She lives with her father , mother, grandmother and grandfather in a\nsmall village. Eachday",
+  "ans": "( Students can frame their own story) Each day Vijaya wakes up early in the morning. She helps her mother at home . Then she gets ready for school. She studies well and plays with her friends. In the evening, she helps her grandmother and grandfather. Everyone in the family loves her very much.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_09_040",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "Suppose Madhu got greedy and wished for 50 laddoos all at once. How would his belly feel after\neating them, and what would happen to the rest of the food left on the ground? Write 2 simple\nsentences.",
+  "ans": "If Madhu ate 50 laddoos, he would get a severe stomach ache and feel very sick. The rest of the food left on the ground would go waste or get spoiled.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_09_041",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "When Madhu got hiccups, he realized that eating too many salty savouries without water causes\ntrouble. What problem-solving lesson did Madhu learn about eating habits? Write 2 sentences.",
+  "ans": "Madhu learned that eating too many dry or salty snacks without balance can make you uncomfortable. He learned to eat in moderation and drink water when needed.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_09_042",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "Imagine the magical tree could talk back to Madhu after he shared his food. Write a short 2-line\nconversation between the Tree and Madhu.",
+  "ans": "Madhu: \"Look! The tree gave us plenty of delicious food. Please sit with us and share this meal!\" Tree: \"Well done, Madhu! Sharing your food with friends makes it taste even sweeter.\"",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_09_043",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "Create a poster slogan (1 headline) and write 1 simple sentence promoting the habit of sharing food\nwith hungry people.",
+  "ans": "Slogan: \"Share a Meal, Spread a Smile!\" Explanation: Sharing food with someone in need brings joy to both the giver and the receiver.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_09_044",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "Write a short Journal Entry (2 sentences) from Madhu's diary describing how his heart felt when the\nold man smiled after receiving food.",
+  "ans": "Today, I felt so happy when I shared my meal with a hungry old man. Seeing his bright smile filled my heart with true joy and peace.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_09_045",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "Compare these two situations and state which one shows true kindness:\nSituation A: Giving away food only after you are full and cannot eat anymore.\nSituation B: Happily sharing your meal with a hungry person even when you are eager to eat it yourself.\na. Write 1 sentence explaining why.",
+  "ans": "Situation B shows true kindness because giving away food when you are also hungry shows genuine care and selflessness for others.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_09_046",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "Predict what Madhu will do tomorrow if he sees another hungry person in his village. How did his\nexperience under the magical tree change his actions? Write 2 simple sentences.",
+  "ans": "Tomorrow, Madhu will happily share his food or help anyone in need. His experience taught him that sharing blessings brings more joy than keeping everything for himself.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_09_047",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "Write a \"Kindness Award Certificate\" message (2 sentences) for Madhu from his school teacher\npraising his good deed under the tree.",
+  "ans": "\"This certificate is proudly presented to Madhu for showing exceptional kindness and generosity. Thank you for sharing your food and inspiring everyone around you!\"",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_09_048",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "Imagine you are packing a balanced tiffin box for a long school picnic. Select 2 items for health, 2\nitems for taste, and 2 items for hydration from the story. Write their names in 3 groups.",
+  "ans": "For Health: Fruits, Water For Taste: Laddoos, Savouries For Hydration: Sharbat, Water",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_09_049",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "Read the two statements below and select the one that best explains why Madhu's gift from the old\nman was special. Write 1 sentence explaining your choice:\nOption A: The gift was special because it was expensive and made of shiny gold.\nOption B: The gift was special because it was given out of true love and gratitude for Madhu’s kindness.",
+  "ans": "Option B. The gift was special because it was given out of true love and gratitude for Madhu’s kindness, which is far more valuable than gold or money.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_09_050",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "If you were interviewing the old man after he received the food, write two questions you would ask\nhim about his journey before he met Madhu.",
+  "ans": "\"How far had you been walking before you met Madhu under the tree?\" 1. \"How did you feel when a young boy willingly shared his food with you?\"",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_09_051",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Madhu's Wish",
+  "type": "sa_2m",
+  "q": "Imagine the magical tree granted Madhu one final wish, but it could only be for someone else. What\ndo you think Madhu would wish for, and why? Write 2 simple sentences.",
+  "ans": "Madhu would wish for every poor and hungry person in his village to get fresh food every day. He would choose this wish because he now understands the joy of helping others.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_10_001",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "What shines brightly during the day?",
+    "options": [
+     "Moon",
+     "Stars",
+     "Sun",
+     "Cloud"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Where does the poet think the Sun goes at night?",
+    "options": [
+     "Into the sea",
+     "Behind a distant hill",
+     "Into a cave",
+     "Behind a tree"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What happens to the world when the Sun goes down?",
+    "options": [
+     "It becomes noisy",
+     "It becomes dark and still",
+     "It becomes colourful",
+     "It becomes crowded"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What does the child do at night?",
+    "options": [
+     "Plays games",
+     "Goes to school",
+     "Goes to bed and sleeps",
+     "Watches television"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What does the child see when he wakes up?",
+    "options": [
+     "Rain",
+     "Moon",
+     "Sun shining down",
+     "Stars"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Sun\n2. Behind a distant hill\n3. It becomes dark and still\n4. Goes to bed and sleeps\n5. Sun shining down",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_10_002",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which word in the poem means “far away”?",
+    "options": [
+     "Bright",
+     "Wonder",
+     "Distant",
+     "Peep"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Why does the poet wonder about the Sun?",
+    "options": [
+     "It changes colour",
+     "It disappears at night",
+     "It is very hot",
+     "It is round"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The poem mainly talks about:",
+    "options": [
+     "Seasons",
+     "Animals",
+     "Day and night",
+     "Rain"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Who appears in the morning?",
+    "options": [
+     "Sun",
+     "Moon",
+     "Star",
+     "Planet"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What feeling does the poem create?",
+    "options": [
+     "Fear",
+     "Curiosity and wonder",
+     "Anger",
+     "Sadness"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Distant\n2. It disappears at night\n3. Day and night\n4. Sun\n5. Curiosity and wonder",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_10_003",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. The sun rises in the ____ .",
+  "ans": "1. East",
+  "marks": 1,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_10_004",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The poem is about the Sun.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The Sun shines during the night.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The child sleeps at night.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The Sun rises before the child wakes up.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The poet is curious about the Sun.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. False\n3. True\n4. True\n5. True",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_10_005",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The Sun sinks behind the house.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. False",
+  "marks": 1,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_10_006",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Sun",
+    "word": "Shining"
+   },
+   {
+    "a": "Hill",
+    "word": "Distant"
+   },
+   {
+    "a": "Night",
+    "word": "Dark"
+   },
+   {
+    "a": "All day",
+    "word": "Bright"
+   },
+   {
+    "a": "Child",
+    "word": "Sleep"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → Shining | (2) → Distant | (3) → Dark | (4) → Bright | (5) → Sleep",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_10_007",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "vsa_1m",
+  "q": "Write the synonyms of\n1. Wonder ?\n2. Distant ?\n3. Peep ?\n4. Sink ?\n5. Behind ?",
+  "ans": "1. Surprise\n2. Faraway\n3. To look secretly\n4. To go down\n5. At the back of",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_10_008",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "vsa_1m",
+  "q": "Make sentence of your own\n1. Wonder ?\n2. Distant ?\n3. Peep ?\n4. Sink ?\n5. Behind ?",
+  "ans": "1. The children looked at the rainbow in wonder.\n2. We saw distant mountains from our village.\n3. The child peeped through the window.\n4. Stone sinks in water.\n5. There is a temple behind our school.",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_10_009",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "vsa_1m",
+  "q": "Write the antonyms of\n1. Bright ____ X\n2. Sink ____ X\n3. Go ____ X\n4. Down ____ X\n5. Begin ____ X",
+  "ans": "1. Dark\n2. Float\n3. Come\n4. Up\n5. End",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_10_010",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "vsa_1m",
+  "q": "Add ‘Sun’ to the following words to make new words\n1. Light- ?\n2. Flower- ?\n3. Rays- ?\n4. Set - ?\n5. Rise- ?",
+  "ans": "1. Sunlight\n2. Sunflower\n3. Sunrays\n4. Sunset\n5. Sunrise",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_10_011",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "vsa_1m",
+  "q": "Add ‘Sun’ to the following words to make new words\n1. Glasses- ?\n2. Day- ?",
+  "ans": "1. Sunglasses\n2. Sunday",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_10_012",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks with appropriate letters\n1. Br ____ ght\n2. Da ____ k\n3. Be ____ in\n4. Dis ____ ant\n5. Won ____ er",
+  "ans": "1. Bright\n2. Dark\n3. Begin\n4. Distant\n5. Wonder",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_10_013",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a phrase\n1. What is the title of the poem?\n2. What shines brightly during the day?\n3. What does the Sun disappear behind?\n4. What does the poet do at night?\n5. What does the poet see in the morning?",
+  "ans": "1. Night\n2. Sun\n3. Distant hill.\n4. Go to bed and sleep.\n5. Sun shining.",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_10_014",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a phrase\n1. Why does the poet wonder about the Sun?\n2. Name one new word from the poem. ?\n3. Who goes behind a distant hill?",
+  "ans": "1. Because the Sun disappears at night and he wonders where it goes.\n2. Wonder.( Students may answer any other word)\n3. Sun",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_10_015",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_2m",
+  "q": "What happens when the Sun goes behind the hill?",
+  "ans": "All the world goes dark and still.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_10_016",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_2m",
+  "q": "Why does the poet use the word “wonder”?",
+  "ans": "Because he is curious about the Sun.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_10_017",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_2m",
+  "q": "Name two things that need sunlight and explain why.",
+  "ans": "Plants need sunlight to grow. People need sunlight for heat and light. ( Students may answer any other)",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_10_018",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_2m",
+  "q": "What can you see in the sky during night?",
+  "ans": "Dark clouds , moon and stars.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_10_019",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_2m",
+  "q": "Circle the things that you see during day :\nStar ____ tree ____ flower ____ road ____ moon ____ animals vehicles",
+  "ans": "Tree, flower, road, animals and vehicles.",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_10_020",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_2m",
+  "q": "List out the activities you like to do during the day.",
+  "ans": "Going to school, play with friends, look around…. .(Accept any suitable answer)",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_10_021",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_2m",
+  "q": "Where does the Sun go after the end of the day?",
+  "ans": "The sun goes behind the distant hill.",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_10_022",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_2m",
+  "q": "What different colours do we get to see during sunrise and sunset?",
+  "ans": "During sunrise we see orange and yellow. During sunset we see red.",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_10_023",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_2m",
+  "q": "Imagine a day when the Sun doesn’t come out. Write about it.",
+  "ans": "The world will be dark and still. We all will stay at home sleeping.(Accept any suitable answer)",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_10_024",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_3m",
+  "q": "Why is sunlight important for living things?",
+  "ans": "Sunlight helps plants to prepare food. Animals and birds move from one place to another. We need sunlight to dry our clothes.",
+  "marks": 3,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_10_025",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_3m",
+  "q": "Write three sentences about the beauty of the sky.",
+  "ans": "Sun shines during the day. It looks bright blue during the day and white clouds float gently in the sky. At night, the sky shines with stars and the moon.",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_10_026",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_3m",
+  "q": "Draw and label the sky during the day and during the night.",
+  "ans": "( Students draw a neat picture with their imagination)",
+  "marks": 3,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_10_027",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "la_4m",
+  "q": "Read the passage carefully and answer the questions\nEvery morning, Aarav wakes up early and looks at the sky. He enjoys watching the bright Sun\nrise above the hills. In the evening, he sees beautiful orange and red colours during sunset. At\nnight, he watches the stars twinkling in the sky.\n1. What does Aarav enjoy watching in the morning?\nA) Rain\nB) Sunrise\nC) Moonlight\nD) Clouds\n2. Which colours does Aarav see during sunset?\nA) Blue and green\nB) Orange and red\nC) Black and white\nD) Red and brown\n3. What does Aarav watch at night?\nA) Birds\nB) Stars\nC) Trees\nD) Cars\n4. Why does Aarav like looking at the sky?",
+  "ans": "1-B, 2-B, 3- B,4- Enjoys watching the bright sun rise above the hills and the twinkling stars at night.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_10_028",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "la_4m",
+  "q": "Read the passage carefully and answer the questions\nThe Sun gives us light and heat. Plants use sunlight to grow and prepare food. People dry clothes in the\nSun and use solar energy for many purposes. Without sunlight, life on Earth would be difficult.\n1. What does the Sun give us?\nA) Water\nB) Light and heat\nC) Air\nD) Food\n2. Who uses sunlight to grow?\nA) Animals\nB) Plants\nC) Toys\nD) Buildings\n3. What do people dry in the Sun?\nA) Clothes\nB) Books\nC) Shoes\nD) Toys\n4.Mention one way sunlight helps you every day.",
+  "ans": "1-B, 2- B, 3-A,4- It gives solar energy.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_10_029",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_2m",
+  "q": "If the Sun suddenly stopped rising in the morning, how would the birds most likely feel and react?\nA) Excited, because they can play all day in the dark\nB) Confused, because they would think it is still time to sleep\nC) Happy, because the night sky is full of colorful stars\nD) Angry, because they want to fly in the rain",
+  "ans": "B) Confused, because they would think it is still time to sleep",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_10_030",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_2m",
+  "q": "Read these two lines:\nThe world grows dark and still.\nThe child goes to bed and sleeps.\nWhy does the poet place these two lines together?\nA) To show that daytime is the best time to do homework\nB) To show how the darkness of night helps everything rest and feel calm\nC) To prove that the child is scared of the quiet world\nD) To explain that stars make a lot of noise at night",
+  "ans": "B) To show how the darkness of night helps everything rest and feel calm",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_10_031",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_2m",
+  "q": "Compare the sound of your neighbourhood during the day with the sound at night. Mention one major\ndifference and explain why this change happens.",
+  "ans": "During the day, my neighbourhood is noisy with people working, cars honking, and children playing. At night, it becomes quiet and peaceful because most people and animals are resting inside their homes.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_10_032",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_2m",
+  "q": "The poem says the Sun goes \"behind a distant hill.\" Do you think the Sun actually hides behind a hill, or\ndoes it just look that way to us? Explain your thought in 2 sentences.",
+  "ans": "The Sun does not actually hide behind a hill; it only looks like that to us because the Earth turns away from the Sun. As the Earth spins, the Sun seems to sink low on the horizon.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_10_033",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_2m",
+  "q": "Imagine you meet an owl that stays awake all night. Write 2 questions you would ask the owl about\nwhat the world looks like while children are sleeping.",
+  "ans": "What is your favourite thing to see in the quiet dark sky while everyone is asleep? 1. Is it hard for you to hunt or fly around when there is no sunlight?",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_10_034",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_2m",
+  "q": "A shadow is very long in the early morning and gets very short at noon. Why do you think a shadow\nchanges its size during the day?",
+  "ans": "Shadows change size because the position of the Sun in the sky changes throughout the day. When the Sun is low in the morning, it casts long shadows, but when it is directly overhead at noon, the shadow becomes very short.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_10_035",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_2m",
+  "q": "Suppose the Moon and the Sun had a friendly conversation at sunset. Write a short 3-line dialogue\nwhere the Sun tells the Moon what it did all day, and the Moon shares what it plans to do at night.",
+  "ans": "Sun: \"I kept the world warm and bright all day long!\" Moon: \"Now it is my turn to bring a gentle glow and quiet rest.\" Sun: \"Goodnight, friend! I will see you again in the morning.\"",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_10_036",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_2m",
+  "q": "Read the situation: Pooja leaves her wet school shoes in a dark room inside her house. Rahul leaves his\nwet school shoes outside in the sunny courtyard.\nWhich shoes will dry faster, and why? Explain how sunlight helps in daily chores using this example.",
+  "ans": "Rahul’s shoes will dry faster because the heat and light from the direct sunlight evaporate the water quickly. This shows that sunlight gives us heat energy, which helps us dry wet clothes, shoes, and crops in daily life.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_10_037",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_2m",
+  "q": "Create a 3-line mini-poem or riddle about the Night Sky.\nRule 1: Use at least two descriptive words (e.g., quiet, dark, shiny, soft).\nRule 2: Include one pair of rhyming words at the end of the lines.",
+  "ans": "The dark sky is quiet and deep, The bright stars shine while I sleep. A silver moon gives a soft light.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_10_038",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_2m",
+  "q": "Read the short scenario carefully and answer the questions below:\nRohan loves to read storybooks late at night under a small blanket using a flashlight. In the morning, he\nfeels tired, misses his morning walk with his dog, and finds it hard to pay attention in class when the\nbright Sun shines through the window.\n1. Why does Rohan feel tired even though the bright morning Sun has come up?\n2. How does Rohan’s routine go against the natural cycle of Day and Night described in the poem?\n3. What two advice points would you give Rohan so he can enjoy both his storybooks and a fresh\nmorning?",
+  "ans": "Rohan feels tired because he didn't get enough rest at night, so his body hasn't recharged despite the bright morning. (1 Mark) 1. The poem shows that night is meant for resting and sleeping while the world grows still, but Rohan stays awake doing daytime activities (reading) at night. (1 Mark) 2. Advice 1: Read storybooks earlier in the evening before bedtime. (1 Mark) Advice 2: Go to sleep on time at night so he can wake up fresh to enjoy the morning Sun and walk his dog. (1 Mark)",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_10_039",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_3m",
+  "q": "Separate these words according to st, sp and sk sounds:\nstar, spoon, sky, spin, skip, stain, splash, stare, skate",
+  "ans": "st: star, stain, stare\nsp: spoon, spin, splash\nsk: sky, skip, skate",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_10_040",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. Night",
+  "type": "sa_3m",
+  "q": "Make pairs of rhyming words from these words: still, bright, peep, hill, sleep, night",
+  "ans": "still – hill, bright – night, peep – sleep",
+  "marks": 3,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_11_001",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Who started counting the stars?",
+    "options": [
+     "The Sun",
+     "Chanda Mama",
+     "Children",
+     "Birds"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What was Chanda Mama counting?",
+    "options": [
+     "Clouds",
+     "Trees",
+     "Stars",
+     "Flowers"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Why did Chanda Mama fall asleep?",
+    "options": [
+     "He was tired from counting stars",
+     "He was sick",
+     "He was hungry",
+     "He was playing"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Who peeped out from behind the clouds?",
+    "options": [
+     "Moon",
+     "Star",
+     "Sun",
+     "Bird"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "When did Chanda Mama wake up?",
+    "options": [
+     "Morning",
+     "Afternoon",
+     "Evening",
+     "Noon"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Chanda Mama\n2. Stars\n3. He was tired from counting stars\n4. Sun\n5. Evening",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_11_002",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "What did Chanda Mama forget?",
+    "options": [
+     "His name",
+     "The number of stars",
+     "Where he had stopped counting",
+     "The night"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "How did Chanda Mama feel when he could not finish counting?",
+    "options": [
+     "Happy",
+     "Excited",
+     "Upset",
+     "Proud"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Who helped Chanda Mama?",
+    "options": [
+     "Clouds",
+     "Sun",
+     "Children",
+     "Birds"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What did the Sun compare the stars to?",
+    "options": [
+     "Flowers",
+     "Children",
+     "Trees",
+     "Rivers"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Why did Chanda Mama smile every night in the end?",
+    "options": [
+     "He finished counting the stars",
+     "He remembered every number",
+     "He understood the Sun’s answer",
+     "He slept well"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Where he had stopped counting\n2. Upset\n3. Sun\n4. Children\n5. He understood the Sun’s answer",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_11_003",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. Chanda Mama started ____ the stars.\n2. The Sun ____ out from behind the clouds.\n3. ____ woke up in the evening.\n4. Chanda Mama began to ____ when he was upset.\n5. The number of stars was the same as the number of lovely ____ .",
+  "ans": "1. Counting\n2. Peeped\n3. Chanda Mama\n4. Cry\n5. Children",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_11_004",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. Often , he would ____ the count\n2. Chanda Mama fell ____ .\n3. Chanda Mama ! At times round as a ____ and at times different .\n4. Chanda Mama often forgets the count of ____ .\n5. ____ helped Chanda Mama to know the count of stars.",
+  "ans": "1. Forget\n2. Asleep\n3. Circle\n4. Stars\n5. Sun",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_11_005",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Chanda Mama could count all the stars.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The Sun spoke to Chanda Mama.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Chanda Mama cried because he was happy.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The Sun told Chanda Mama not to worry.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Chanda Mama smiled when he looked at children.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. False\n2. True\n3. False\n4. True\n5. True",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_11_006",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Chanda Mama was not happy after getting the answer.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Chanda Mama continued to count the stars night after night.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. False\n2. True",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_11_007",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Chanda Mama",
+    "word": "Counted stars"
+   },
+   {
+    "a": "Sun",
+    "word": "Helped Chanda Mama"
+   },
+   {
+    "a": "Clouds",
+    "word": "Hid the Sun"
+   },
+   {
+    "a": "Stars",
+    "word": "Too many to count"
+   },
+   {
+    "a": "Children",
+    "word": "Compared with stars"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → Counted stars | (2) → Helped Chanda Mama | (3) → Hid the Sun | (4) → Too many to count | (5) → Compared with stars",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_11_008",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "vsa_1m",
+  "q": "Write the synonyms of\n1. Bright ?\n2. Upset ?\n3. Tears ?\n4. Different ?\n5. Asleep ?",
+  "ans": "1. Full of light\n2. Sad\n3. Drop of water from the eye.\n4. Not the same\n5. Sleeping",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_11_009",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "vsa_1m",
+  "q": "Make sentence of your own\n1. Bright ?\n2. Upset ?\n3. Tears ?\n4. Different ?\n5. Asleep ?",
+  "ans": "1. The Sun shines bright in the morning.\n2. Ravi was upset when he lost his toy.\n3. Tears came from the baby’s eyes.\n4. The two colours are different.\n5. The baby is asleep in the bed.",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_11_010",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "vsa_1m",
+  "q": "Write whether the following can be counted easily or not\n1. Fingers on your right hand. ?\n2. Stars in the sky. ?\n3. Hairs on your head. ?\n4. Flowers in a pot . ?\n5. Children in the classroom. ?",
+  "ans": "1. Can be Counted\n2. Too many to count\n3. Too many to count\n4. Can be Counted\n5. Can be Counted",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_11_011",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "vsa_1m",
+  "q": "Write whether the following can be counted easily or not\n1. Pencils in your pencil box. ?\n2. Stones in your playground. ?\n3. Children in your city. ?\n4. Number of girls in third standard. ?\n5. Even numbers. ?",
+  "ans": "1. Can be counted\n2. Too many to count\n3. Too many to count\n4. Can be counted\n5. Too many to count",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_11_012",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "vsa_1m",
+  "q": "Write whether the following can be counted easily or not\n1. Classrooms in your school. ?\n2. Toes in your left feet. ?",
+  "ans": "1. Can be Counted\n2. Can be Counted",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_11_013",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "vsa_1m",
+  "q": "Write the antonyms of\n1. Asleep ?\n2. Behind ?\n3. Forget ?\n4. Able ?\n5. Complete ?",
+  "ans": "1. Awake\n2. In front\n3. Remember\n4. Unable\n5. Incomplete",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_11_014",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "vsa_1m",
+  "q": "Write the antonyms of\n1. Cry ?",
+  "ans": "1. Laugh",
+  "marks": 1,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_11_015",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "vsa_1m",
+  "q": "Rearrange the jumbled letters\n1. Phayp ?\n2. Cuntos ?\n3. Mubren ?\n4. Lchrnedi ?\n5. Msile ?",
+  "ans": "1. Happy\n2. Counts\n3. Number\n4. Children\n5. Smile",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_016",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "vsa_1m",
+  "q": "Rearrange the jumbled letters\n1. Rcilec ?",
+  "ans": "1. Circle",
+  "marks": 1,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_017",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "vsa_1m",
+  "q": "Punctuate the following sentences\n1. Really how many ____\n2. Don’t worry why do you cry ____\n3. Oooooh ____ .What is this ____\n4. Chanda Mama fell asleep ____\n5. Often he would forget the count ____",
+  "ans": "1. Really! How many?\n2. Don’t worry ! Why do you cry?\n3. Oooooh…..What is this?\n4. Chanda Mama fell asleep.\n5. Often, he would forget the count.",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_11_018",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or sentence\n1. What did Chanda Mama try to count?\n2. Why did Chanda Mama fall asleep?\n3. Who helped Chanda Mama to count?\n4. What shape does Chanda Mama sometimes look like?\n5. “Don’t worry! Why do you cry?” Who said this?",
+  "ans": "1. Stars\n2. Tired of counting.\n3. Sun\n4. At times round as a circle and at times different.\n5. Sun",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_11_019",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or sentence\n1. Who smiled at Chanda Mama?\n2. Why was Chanda Mama surprised?\n3. Whom did the Sun say were equal in number to the stars?\n4. What do you see in the sky at night?\n5. Does the moon look the same every night?",
+  "ans": "1. Sun\n2. When the Sun solved his problem.\n3. Children\n4. Dark clouds ,moon and stars.\n5. No",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_11_020",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "Why could Chanda Mama never complete counting the stars?",
+  "ans": "Because he would always forget where he had stopped to count.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_11_021",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "What happened when Chanda Mama fell asleep?",
+  "ans": "The sun peeped out behind the clouds.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_022",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "Why did Chanda Mama cry one night?",
+  "ans": "Because he was not able to complete the count.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_11_023",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "Name two things that are easy to count and two things that are difficult to count.",
+  "ans": "Two things that are easy to count are Pencils in a pencil box and Number of seats in a bus. Two things that are difficult to count are sand, hair . (Accept any suitable answer)",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_11_024",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "What lesson do you learn from this story?",
+  "ans": "Not to get upset in difficult time. Enjoy the beauty of the sky.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_11_025",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "What might have happened if the Sun had not helped Chanda Mama?",
+  "ans": "Chanda Mama would sit crying and try to count the stars again and again.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_026",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_3m",
+  "q": "Describe Chanda Mama’s efforts to count the stars.",
+  "ans": "Chanda Mama often tried to count the stars . He continued to count the stars night after night. But he would forget.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_11_027",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_3m",
+  "q": "Imagine you met Chanda Mama. What advice would you give him.",
+  "ans": "Stars are many in number. It is impossible to count them. Shine every night happily. (Accept any suitable answer)",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_028",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_3m",
+  "q": "Draw a night sky with moon and stars .",
+  "ans": "(Students draw a picture of a night sky)",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_11_029",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_3m",
+  "q": "Why is it impossible to count all the stars in the sky?",
+  "ans": "Because they are many in number.",
+  "marks": 3,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_030",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "la_4m",
+  "q": "Read the passage carefully and answer the questions\nOne evening, Tara sat outside her house and looked at the sky. She saw a bright Moon and\nmany twinkling stars. She tried to count them, but there were too many. Tara smiled and enjoyed\nthe beauty of the night sky.\n1. What did Tara see in the sky?\nA) Birds and trees\nB) Moon and stars\nC) Clouds and rain\nD) Kites and balloons\n2. What did Tara try to do?\nA) Draw stars\nB) Count stars\nC) Catch stars\nD) Hide stars\n3. Why could Tara not finish counting?\nA) It became dark\nB) The stars disappeared\nC) There were too many stars\nD) She went home\n4. How did Tara spend her evening?",
+  "ans": "1- B, 2-B, 3- C, 4- Looking at the beauty of the night sky.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_11_031",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "la_4m",
+  "q": "Read the passage carefully and answer the questions\nThe Moon appears in different shapes during the month. Sometimes it looks round and\nbright, while at other times only a small part is visible. People enjoy watching the Moon because\nit makes the night sky beautiful.\n1. Does the Moon always look the same?\nA) Yes B) No\n2. How can the Moon look on some nights?\nA) Round and bright\nB) Green and red\nC) Square and flat\nD) Long and thin\n3. Why do people enjoy looking at the Moon?\nA) It gives food\nB) It makes the night sky beautiful\nC) It brings rain\nD) It makes noise\n4. People enjoy watching the",
+  "ans": "1-B, 2- A, 3- B, 4- Moon",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_11_032",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "If Chanda Mama decided to count the stars using a big notebook, why would his plan still fail?\nA) Notebooks are not allowed in space.\nB) New stars would appear and disappear as day and night change, making counting endless.\nC) The Sun would take away his notebook.\nD) He would lose his pencil in the clouds.",
+  "ans": "B) New stars would appear and disappear as day and night change, making counting endless.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_033",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "Why is it impossible to count all the grains of sand on a beach, just like counting stars in the sky?\nWrite 2 simple sentences explaining the similarity.",
+  "ans": "There are too many grains of sand to count. Just like the stars, they are so many that counting them is almost impossible.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_034",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "Match each situation on the left with the correct emotional/logical outcome on the right:\nSituation ____ Outcome\n1. Trying to count endless twinkling stars ____ A. Missing the sun’s bright appearance\n2. Realizing stars are precious like the world’s children ____ B. Getting confused and falling asleep\n3. Sleeping through the entire day ____ C. Feeling peaceful and happy",
+  "ans": "Situation Outcome 1. Trying to count endless twinkling stars B. Getting confused and falling asleep 2. Realizing stars are precious like the world's children A. Feeling peaceful and happy 3. Sleeping through the entire day C. Missing the Sun's bright appearance",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_035",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "What does the Sun's advice to Chanda Mama teach us about dealing with impossible tasks?\nA) We should cry whenever a task gets hard.\nB) We should change our viewpoint and value things instead of trying to measure or count them.\nC) We should force others to finish our incomplete work.\nD) We should stop looking at the night sky completely.",
+  "ans": "B) We should change our viewpoint and value things instead of trying to measure or count them.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_036",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "Dialogue Completion\nComplete the dialogue between Chanda Mama and a Little Star:\nChanda Mama: \"I keep losing count every time I fall asleep!\"\nLittle Star: \" ____ \"\n(Write 1 comforting sentence).",
+  "ans": "\"Don't worry, Chanda Mama. Every star is special, so just enjoy their beauty instead of counting them.\"",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_037",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "Classify the following items into Group A (Countable) and Group B (Uncountable):\n[Water droplets in rain, Pages in a storybook, Stars in the galaxy, Buttons on a shirt]",
+  "ans": "Group A (Countable): Pages in a storybook Buttons on a shirt Group B (Uncountable): Water droplets in rain Stars in the galaxy",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_038",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "If the Sun were absent and never spoke to Chanda Mama, how would Chanda Mama feel every night\nwhen waking up? Write 2 simple sentences.",
+  "ans": "Chanda Mama would feel sad and disappointed every night. He would keep worrying because he could never finish counting the stars.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_039",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "Statement: \"Chanda Mama was foolish for trying to count the stars.\"\nState whether this statement is True or False, and write 1 sentence explaining your opinion.",
+  "ans": "False Explanation: Chanda Mama was curious and wanted to complete a difficult task. He later learned an important lesson from the Sun.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_040",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "Which statement best highlights the beauty of nature expressed in the story?\nA) Nature is beautiful only when everything is counted and put in order.\nB) Nature is vast and boundless, meant to be loved and admired rather than measured.\nC) Nature changes only when the Moon asks the Sun for help.\nD) Nature is visible only during nighttime.",
+  "ans": "B) Nature is vast and boundless, meant to be loved and admired rather than measured.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_041",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "Imagine you want to help a friend who is upset because they could not finish a huge, endless task.\nWhat 2 comforting sentences would you say to them based on the Sun’s wisdom?",
+  "ans": "Don't worry if you cannot finish such a huge task. Do your best and enjoy what you have learned along the way.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_042",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "Complete the following sentence with your own creative thought:\n\"The night sky without stars would look like ____ because ____ .\"",
+  "ans": "\"The night sky without stars would look like a dark empty blanket because the stars make it bright and beautiful.\"",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_043",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "How is counting children in a school classroom different from trying to count all the children in the\nworld? Write 2 sentences.",
+  "ans": "Counting children in one classroom is easy because there are only a few. Counting all the children in the world is impossible because there are millions of them.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_044",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "Why did comparing the stars to children make Chanda Mama happy?\nA) Because children are noisy and play games.\nB) Because it helped him realize that every star is unique, special, and loved, just like children.\nC) Because children go to sleep at night like him.\nD) Because children taught him how to count up to one hundred.",
+  "ans": "B) Because it helped him realize that every star is unique, special, and loved, just like children.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_045",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "Design a 1-line Bedtime Wish that Chanda Mama sends down to all the children sleeping on Earth\ntonight.",
+  "ans": "Bedtime Wish \"Sleep peacefully, dear children, and may your dreams shine as brightly as the stars.\"",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_046",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "Draw a picture of Chanda Mama’s night sky with stars of different shapes and sizes. Below your\ndrawing, write 2 sentences explaining why your stars look unique and why they shouldn't all be counted\nthe same way.",
+  "ans": "My stars are different shapes and sizes because every star is unique. They should be admired for their beauty instead of being counted.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_11_047",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. Chanda Mama Counts the Stars",
+  "type": "sa_2m",
+  "q": "Design a simple \"Night Sky Appreciation Poster\" showing Chanda Mama smiling with the stars.\nInclude a creative 1-line slogan encouraging children to look up at the stars and feel peaceful instead of\ntrying to count them.",
+  "ans": "Night Sky Appreciation Poster \"Look up, smile, and enjoy the stars—they are meant to inspire, not to be counted!\"",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_12_001",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "What was the name of the girl in the story?",
+    "options": [
+     "Meena",
+     "Rani",
+     "Radha",
+     "Rupa"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Where did Rani live?",
+    "options": [
+     "City",
+     "Town",
+     "Village",
+     "Colony"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Why was Rani special?",
+    "options": [
+     "She loved sports",
+     "She was very curious",
+     "She liked sleeping",
+     "She was quiet"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Who told Rani that the Moon was very far away?",
+    "options": [
+     "Pratik",
+     "Teacher",
+     "Amma",
+     "Vivaan"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What woke Rani up the next morning?",
+    "options": [
+     "Alarm clock",
+     "Birdsong",
+     "Pratik’s loud voice",
+     "Rain"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Rani\n2. Village\n3. She was very curious\n4. Amma\n5. Pratik’s loud voice",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_12_002",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Who was Vivaan’s mother?",
+    "options": [
+     "A doctor",
+     "A scientist",
+     "A teacher",
+     "A farmer"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Which vehicle is used to reach the Moon?",
+    "options": [
+     "Bus",
+     "Aeroplane",
+     "Rocket",
+     "Ship"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What does “Chandra” mean?",
+    "options": [
+     "Rocket",
+     "Sky",
+     "Moon",
+     "Star"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What does “Yaan” mean?",
+    "options": [
+     "Vehicle",
+     "Planet",
+     "Machine",
+     "Scientist"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Why did Rani want to meet Nandini Aunty?",
+    "options": [
+     "To play games",
+     "To learn about Chandrayaan",
+     "To watch TV",
+     "To borrow books"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. A scientist\n2. Rocket\n3. Moon\n4. Vehicle\n5. To learn about Chandrayaan",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_12_003",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. Rani was a very ____ girl.\n2. Pratik pointed towards the ____ .\n3. Vivaan’s mother was a ____ .\n4. A ____ is used to reach the Moon.\n5. Rani and Pratik decided to visit ____ house.",
+  "ans": "1. Curious\n2. Television\n3. Scientist\n4. Rocket\n5. Vivaan’s",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_12_004",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. The Moon is very far from the ____ .\n2. Rani kept on thinking about the Moon and fell ____ .\n3. Rani was very curious about ____ .\n4. Rani could see photos of some machines on the ____ .\n5. There were many models and photographs of ____ in Vivaan’s house.",
+  "ans": "1. Earth\n2. Asleep\n3. Chandrayaan\n4. Moon\n5. Rockets",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_12_005",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Rani liked asking questions.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Pratik was Rani’s younger brother.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Nandini Aunty welcomed the children warmly.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "A bus is used to travel to the Moon.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Rani became excited after learning about Chandrayaan.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. False\n3. True\n4. False\n5. True",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_12_006",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Nandini aunty was a photographer.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Nandini aunty offered sharbat to the children.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Vivaan was Rani’s brother.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Rani and Prathik went to the park .",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "People say India is on the Moon.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. False\n2. True\n3. False\n4. False\n5. True",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_12_007",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Rani",
+    "word": "Curious girl"
+   },
+   {
+    "a": "Pratik",
+    "word": "Elder brother"
+   },
+   {
+    "a": "Nandini",
+    "word": "Scientist"
+   },
+   {
+    "a": "Rocket",
+    "word": "Moon travel"
+   },
+   {
+    "a": "Chandrayaan",
+    "word": "Moon mission"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → Curious girl | (2) → Elder brother | (3) → Scientist | (4) → Moon travel | (5) → Moon mission",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_008",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks with words having ‘Sp’, ‘Sw’, ‘Sk’, ‘St’\n1. The blue ____ irt matched with the pink shirt.\n2. The children throw ____ ones in the river.\n3. Just ____ op when you see a vehicle on the road.\n4. Look at the ____ y, it is very bright.\n5. I need a ____ oon and a bowl for soup.",
+  "ans": "1. Sk\n2. St\n3. St\n4. Sk\n5. Sp",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_009",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks with words having ‘Sp’, ‘Sw’, ‘Sk’, ‘St’\n1. There are ____ ings in the park.\n2. Amma asked me to ____ eep the room.\n3. I need a ____ oon to eat Jamun.\n4. Have you heard the ____ ory of the boy who cried wolf?\n5. Who ____ illed water on the floor?",
+  "ans": "1. Sw\n2. Sw\n3. Sp\n4. St\n5. Sp",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_010",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks with ‘a’ and ‘an’\n1. It is raining, take ____ umbrella with you.\n2. ____ cow is grazing in the field.\n3. Rani saw ____ apple on the table.\n4. I saw ____ eagle yesterday.\n5. ____ dog is barking at the postman.",
+  "ans": "1. An\n2. A\n3. An\n4. An\n5. A",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_011",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks with ‘a’ and ‘an’\n1. My mother gives chapathis to ____ ox.\n2. Maya bought ____ raincoat for the monsoon.\n3. ____ ice-cream man brings his cart in the morning.\n4. ____ eagle sat on ____ building.",
+  "ans": "1. An\n2. A\n3. An\n4. An, A",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_012",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "q": "Write the synonyms of\n1. Curious ?\n2. Excitement ?\n3. Machines ?\n4. Confused ?\n5. Scientist ?",
+  "ans": "1. Wanting to know\n2. Feeling very happy\n3. A tool that helps us work\n4. Not understanding clearly\n5. A person who studies and discovers new things in science.",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_013",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "q": "Write the synonyms of\n1. Rockets ?",
+  "ans": "1. A vehicle used to travel into space",
+  "marks": 1,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_014",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "q": "Make sentence of your own\n1. Curious ?\n2. Excitement ?\n3. Machines ?\n4. Confused ?\n5. Scientist ?",
+  "ans": "1. Ravi was curious about the stars.\n2. The children jumped in excitement.\n3. The washing machine cleans our clothes.\n4. I was confused by the difficult question.\n5. Scientists do experiments and inventions.",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_12_015",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "q": "Make sentence of your own\n1. Rockets ?",
+  "ans": "1. The rocket went high into the sky.",
+  "marks": 1,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_12_016",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "q": "Change the tense form of\n1. Keep ?\n2. Wake ?\n3. Hear ?\n4. Decide ?\n5. Reply ?",
+  "ans": "1. Kept\n2. Woke\n3. Heard\n4. Decided\n5. Replied",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_017",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "q": "Change the tense form of\n1. Live ?\n2. Smile ?\n3. Do ?\n4. Sing ?",
+  "ans": "1. Lived\n2. Smiled\n3. Did\n4. Sang",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_018",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a sentence\n1. What was the name of Rani’s brother?\n2. What vehicle is used to go to Moon?\n3. What song was Rani’s mother singing?\n4. Who was Nandini Aunty?\n5. Whose house did Rani and Pratik visit?",
+  "ans": "1. Pratik\n2. Rocket.\n3. “Chanda Mama door ke”\n4. Scientist\n5. Vivaan’s house",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_12_019",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a sentence\n1. What did Pratik say in excitement?\n2. What drink did Nandini Aunty offer the children?\n3. When did Chandrayaan-3 landed on Moon?\n4. What could Rani see in Vivaan’s house?\n5. What did Rani dream about after hearing about the Moon?",
+  "ans": "1. India is on the Moon.\n2. Sharbat\n3. 23 August 2023\n4. Models and photos of rockets.\n5. Dreamt of going to Moon.",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_12_020",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a sentence\n1. Which country became the first to land near the south pole of the Moon?",
+  "ans": "1. India",
+  "marks": 1,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_12_021",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_2m",
+  "q": "How do we know that Rani was curious?",
+  "ans": "Rani asked many questions to her family, teachers and friends.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_022",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_2m",
+  "q": "What did Pratik show Rani on television?",
+  "ans": "He showed photos of some machines on the Moon and also few people talking about the landing on the Moon.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_023",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_2m",
+  "q": "Why was Rani confused?",
+  "ans": "She saw people talking about Chandrayaan on television and was confused about how Chandrayaan reached the Moon.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_12_024",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_2m",
+  "q": "Name two things you would like to take if you travelled to the Moon.",
+  "ans": "I will carry clothes, food, Books, toys…… (Accept any suitable answer)",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_025",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_2m",
+  "q": "Why do you think Rani became excited after meeting Nandini Aunty?",
+  "ans": "Rani saw many models and photos of rockets. She also got more information about Chandrayaan by Aunt Nandini. So she was excited.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_026",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_2m",
+  "q": "If you met a scientist, what questions you would ask him?",
+  "ans": "How did you become a scientist? Why did you go on the Moon? …… (Students may ask any other questions)",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_12_027",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_2m",
+  "q": "What is the meaning of Chandrayaan?",
+  "ans": "Chandra means Moon and Yaan means vehicle.",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_12_028",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_2m",
+  "q": "How would the story change if Rani had not been curious?",
+  "ans": "She would not visit aunt Nandini’s house to get the information about Chandrayaan and would waste time playing with her brother.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_12_029",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_3m",
+  "q": "Why is asking questions important for learning new things?",
+  "ans": "It builds curiosity and helps to collect information.",
+  "marks": 3,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_030",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_3m",
+  "q": "What lesson do you learn from Rani’s character? .",
+  "ans": "To be curious and learn new things with excitement.",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_031",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_3m",
+  "q": "Write three qualities of Rani.",
+  "ans": "Curious , Talkative, Imaginative.",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_032",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_3m",
+  "q": "Prepare a chart showing Earth, Moon and a Rocket.",
+  "ans": "( Students prepare a chart)",
+  "marks": 3,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_033",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_3m",
+  "q": "Why do scientists explore space?",
+  "ans": "To know more about space and study about it.",
+  "marks": 3,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_12_034",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "la_4m",
+  "q": "Read the passage carefully and answer the questions\nAsha loved looking at the stars. She often asked her parents questions about the Moon and\nplanets. One day, she visited a science museum and saw models of rockets. She learned that\nrockets help scientists explore space.\n1. What did Asha love looking at?\nA) Trees\nB) Stars\nC) Cars\nD) Rivers\n2. What did Asha ask questions about?\nA) Moon and planets\nB) Animals\nC) Food\nD) Games\n3. Where did Asha go one day?\nA) Library\nB) Museum\nC) Market\nD) Park\n4. What did Asha learn about rockets?",
+  "ans": "1-B, 2-A, 3-B, 4- Rockets help scientists explore space.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_035",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "la_4m",
+  "q": "Read the passage carefully and answer the questions\nIndia launched Chandrayaan missions to study the Moon. Scientists worked hard to make\nthe mission successful. These missions help us learn more about space and inspire children to\nbecome scientists.\n1. Why were Chandrayaan missions launched?\nA) To study the Moon\nB) To study oceans\nC) To study forests\nD) To study animals\n2. Who worked hard to make the mission successful?\nA) Teachers\nB) Scientists\nC) Farmers\nD) Doctors\n3. What do Chandrayaan missions help us learn about?\nA) Rivers\nB) Mountains\nC) Space\nD) Villages\n4. How do space missions inspire children?",
+  "ans": "1-A, 2-B, 3-C, 4- To become scientists.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_036",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Wednesday",
+    "word": "Fourth"
+   },
+   {
+    "a": "Friday",
+    "word": "Sixth"
+   },
+   {
+    "a": "Sunday",
+    "word": "First"
+   },
+   {
+    "a": "Tuesday",
+    "word": "Third"
+   },
+   {
+    "a": "Thursday",
+    "word": "Fifth"
+   },
+   {
+    "a": "Monday",
+    "word": "Second"
+   },
+   {
+    "a": "Saturday",
+    "word": "Seventh"
+   }
+  ],
+  "q": "Match the days with the correct ordinals (the week starts on Sunday)",
+  "ans": "(1) → Fourth | (2) → Sixth | (3) → First | (4) → Third | (5) → Fifth | (6) → Second | (7) → Seventh",
+  "marks": 7,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_12_037",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "vsa_1m",
+  "q": "Identify my position\n1. The book ‘Tales’ is in ____ place.\n2. The book ‘ History Facts’ is in ____ place.\n3. The book ‘Animal Friends’ is in ____ place.\n4. The book ‘Science Fun’ is in ____ place.\n5. The book ‘Space World’ is in ____ place.",
+  "ans": "1. First\n2. Fifth\n3. Third\n4. Fourth\n5. Second",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ",
+  "img": "images/en3_p108-045.jpg"
+ },
+ {
+  "id": "q_3_engbi_12_038",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_2m",
+  "q": "Imagine you are Rani. Write a short diary entry about how your thoughts about the Moon changed after\nmeeting Nandini Aunty.",
+  "ans": "Model Answer: I used to think the Moon was just a bright light far away. After meeting Nandini Aunty, I learned that we can send real rockets and rovers there. Now I know the Moon is a real place to explore, and I want to study space too!",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_12_039",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_2m",
+  "q": "Write a 2-sentence summary explaining the main goal of the Chandrayaan mission.",
+  "ans": "Chandrayaan sends special robotic vehicles to land safely on the Moon. These machines collect photos and information to help us learn about the Moon's surface.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_12_040",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_2m",
+  "q": "Explain why adults who answer children's questions patiently play an important role in creating future\nscientists.",
+  "ans": "When adults answer questions patiently, children feel encouraged to stay curious and keep learning. This helps build confidence and teaches children to think like scientists.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_12_041",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_2m",
+  "q": "Why do scientific achievements like Chandrayaan bring an entire nation together in pride, regardless of\nwhere people live?",
+  "ans": "Space missions need thousands of people working together for one goal. When a mission succeeds, it shows what the whole country can achieve, making everyone feel proud together.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_12_042",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_2m",
+  "q": "If you could send one symbolic drawing on the next Moon rover to represent hope and peace from\nEarth, what would you draw and why?",
+  "ans": "Model answer: I would draw a small plant surrounded by stars. The plant represents life and hope on Earth, showing that we come to space peacefully.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_12_043",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_2m",
+  "q": "Scientifically explain why an aeroplane cannot fly through space to reach the Moon as a rocket does.",
+  "ans": "An aeroplane needs air to fly and keep its engine running. Space has no air, so an aeroplane cannot fly there, but a rocket carries its own fuel and oxygen to move in space.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_12_044",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. Chandrayaan",
+  "type": "sa_2m",
+  "q": "Compare Rani's dream of floating to the Moon with the actual scientific steps a spacecraft takes to\nreach space. How are they different?",
+  "ans": "In Rani’s dream, she easily floated up to the Moon like magic. In real life, reaching the Moon requires powerful rockets, lots of fuel, and careful planning to break away from Earth's gravity.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ }
+]

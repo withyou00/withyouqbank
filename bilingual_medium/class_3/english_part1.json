@@ -1,0 +1,4975 @@
+[
+ {
+  "id": "q_3_engbi_01_001",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "What is the title of the poem?",
+    "options": [
+     "Crayons",
+     "Colours",
+     "Friends",
+     "Rainbow"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Which colour is mentioned first in the poem?",
+    "options": [
+     "Blue",
+     "Green",
+     "Red",
+     "Black"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "How many children are talking in the poem?",
+    "options": [
+     "One",
+     "Two",
+     "Three",
+     "Four"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What do the children want to share?",
+    "options": [
+     "Books",
+     "Toys",
+     "Crayons",
+     "Bags"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What will happen if they share their crayons?",
+    "options": [
+     "They will lose them.",
+     "They will have a full pack.",
+     "They will break them.",
+     "They will buy new ones."
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Colours\n2. Red\n3. Two\n4. Crayons\n5. They will have a full pack.",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_01_002",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which colour is not mentioned in the poem?",
+    "options": [
+     "Purple",
+     "Orange",
+     "Yellow",
+     "Black"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The poem teaches us:",
+    "options": [
+     "Fighting",
+     "Sharing",
+     "Sleeping",
+     "Running"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The poem is mainly about:",
+    "options": [
+     "Animals",
+     "Colours and sharing",
+     "Food",
+     "Game"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "____ with friends shows that you like them.",
+    "options": [
+     "Ignore",
+     "Share your things",
+     "Fight",
+     "Hide something"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "____ is the word that represent a colour.",
+    "options": [
+     "Friend",
+     "Play",
+     "Green",
+     "Laugh"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Orange\n2. Sharing\n3. Colours and sharing\n4. Share your things\n5. Green",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_01_003",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The word “share” means",
+    "options": [
+     "To keep everything",
+     "To give some to others",
+     "To Take from others",
+     "To look at things"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "____ is a good way to help a sad friend.",
+    "options": [
+     "Leave them alone",
+     "make them laugh",
+     "Shout at them",
+     "Take their toys"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "____ is a word that shows an action. .",
+    "options": [
+     "Crayon",
+     "Happy",
+     "Run",
+     "Colour"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Identify the sentence which has letter repetition.",
+    "options": [
+     "Hari helps Hemanth",
+     "I have some too",
+     "I need the red",
+     "We have a full pack"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. To give some to others\n2. make them laugh\n3. Run\n4. Hari helps Hemanth",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_01_004",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. We use ____ to draw and colour pictures.\n2. The grass is usually ____ in colour.\n3. Red, yellow and ____ are mentioned in the poem.\n4. We should ____ our toys so everyone can play.\n5. Green, purple and ____ are colours in the poem.",
+  "ans": "1. Crayons\n2. Green\n3. Blue (or any colour from the poem: red, yellow, green, purple, black)\n4. Share\n5. Black (or any other colour from the poem)",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_01_005",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. Being kind to friends makes them ____ .",
+  "ans": "1. Happy",
+  "marks": 1,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_01_006",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The poem is about colours.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The children refuse to share crayons.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The girl needs a red crayon.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The friend needs a black crayon.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Sharing helps the children get all colours.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. False\n3. True\n4. True\n5. True",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_01_007",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Blue colour is mentioned in the poem.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The poem teaches kindness.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The children have a full pack from the beginning.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. True\n3. False",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_01_008",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Red",
+    "word": "Girl needs"
+   },
+   {
+    "a": "Black",
+    "word": "Friend needs"
+   },
+   {
+    "a": "Crayons",
+    "word": "Colours"
+   },
+   {
+    "a": "Full pack",
+    "word": "All colours together"
+   },
+   {
+    "a": "Poem message",
+    "word": "Sharing"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → Girl needs | (2) → Friend needs | (3) → Colours | (4) → All colours together | (5) → Sharing",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_01_009",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Duck",
+    "word": "Duckling"
+   },
+   {
+    "a": "Hen",
+    "word": "Chick"
+   },
+   {
+    "a": "Share",
+    "word": "Crayons"
+   },
+   {
+    "a": "Laugh",
+    "word": "Action word"
+   },
+   {
+    "a": "Green",
+    "word": "Colour"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → Duckling | (2) → Chick | (3) → Crayons | (4) → Action word | (5) → Colour",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_01_010",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or phrase\n1. What is the poem about?\n2. Name any two colours from the poem. ?\n3. What do the children have?\n4. What happens when the children share?\n5. How many children are there in the poem?",
+  "ans": "1. The poem is about colours.\n2. Red and yellow\n3. The children have crayons.\n4. They will have a full pack of crayons.\n5. There are two children in the poem.",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_01_011",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or phrase\n1. Name any one colour not mentioned in the poem. ?\n2. Why do we need crayons?\n3. What is used for colouring?\n4. Why did the children want to share the crayons?\n5. How can the children in the poem have a full pack?",
+  "ans": "1. Orange(Children can write any other colour).\n2. To colour.\n3. Crayons are used for colouring.\n4. To have a full pack.\n5. By sharing",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_01_012",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or phrase\n1. What is the opposite of “Happy”. ?\n2. What did the children decide to do?\n3. How many colours are mentioned in the poem?\n4. What does \"full pack\" mean in the poem?\n5. How does sharing help the children?",
+  "ans": "1. Sad\n2. The children decided to share colours.\n3. Six colours are mentioned in the poem.\n4. Full pack means having all colours together.\n5. Sharing helps to complete the task easily.(Accept any suitable answer)",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_01_013",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or phrase\n1. Name six colours mentioned in the poem. ?\n2. If someone shares anything with you ,how do you feel?\n3. What would happen if the children did not share?\n4. Why is sharing important?\n5. The word that rhymes with ‘black’ is: ?",
+  "ans": "1. Red , yellow, blue, green, purple and black.\n2. I feel happy.\n3. They would not have a full pack.\n4. To complete the task.\n5. Pack",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_01_014",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or phrase\n1. Write one nice thing about your best friend. ?\n2. Do you share anything with your friends? What do you share?\n3. You have only green, blue and red crayons. What will you draw?\n4. If you had blue, green, red, yellow, brown and orange crayons, what would you draw?\n5. What message does the poet give through this poem?",
+  "ans": "1. He / she is very helpful .... (Accept any suitable answer)\n2. Yes/No. (Accept any suitable answer)\n3. (Accept any suitable answer)\n4. (Accept any suitable answer)\n5. The message given through the poem is about sharing.",
+  "marks": 5,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_01_015",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "sa_2m",
+  "q": "What values do you learn from the poem?",
+  "ans": "To share, to be kind, to have a good friendship and helpful.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_01_016",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "sa_2m",
+  "q": "Explain the importance of sharing with examples.",
+  "ans": "By sharing we can complete our task on time, we can make friends…(Accept any suitable answer)",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_01_017",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "sa_2m",
+  "q": "Imagine you have only three crayons. How will you share them with your friend?",
+  "ans": "(Accept any suitable answer)",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_01_018",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "sa_2m",
+  "q": "Draw a rainbow and label its colours .",
+  "ans": "Students draw a rainbow and label the colours",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_01_019",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "sa_2m",
+  "q": "Make a list of five things you share with others.",
+  "ans": "Crayons, toys, books, chocolates, snacks…. (Accept any suitable answer).",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_01_020",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "sa_2m",
+  "q": "Draw a picture of your choice and describe it.",
+  "ans": "(Accept any suitable answer)",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_01_021",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "sa_2m",
+  "q": "How would you help a friend who does not have crayons?",
+  "ans": "I will help by sharing crayons with my friend and also ask my other friends to share.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_01_022",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "q": "Write the meanings for the following words\n1. Crayon ?\n2. Share ?\n3. Pack ?\n4. Few ?\n5. Friend ?",
+  "ans": "1. A coloured wax stick used for drawing and colouring\n2. To give a part of something to others\n3. A box or packet with a set of things\n4. A small number\n5. A person you like and play with (mate)",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_01_023",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "q": "Make Sentences for the following words\n1. Colour ?\n2. Share ?\n3. Friend ?\n4. Crayon ?\n5. Pack ?",
+  "ans": "1. I like red colour.\n2. We must share our things with friends.\n3. I have many friends in my school.\n4. Crayons are used for colouring.\n5. I have a pack of chikki .",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_01_024",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "q": "Rearrange the letters\n1. LEBU ?\n2. LYLEWO ?\n3. RENEG ?\n4. RUPPEL ?\n5. NROBW ?",
+  "ans": "1. BLUE\n2. YELLOW\n3. GREEN\n4. PURPLE\n5. BROWN",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_01_025",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "q": "Rearrange the letters\n1. DER ?\n2. ACKBL ?",
+  "ans": "1. RED\n2. BLACK",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_01_026",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "sa_3m",
+  "q": "Circle the action words\nlaugh ____ carrot ____ dance ____ potato ____ swim\nbook ____ write ____ smile ____ jump ____ cat",
+  "ans": "laugh, dance, swim, write, smile, jump",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_01_027",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks with Suitable Action Words\n1. Birds ____ in the sky.\n2. Children ____ in the playground.\n3. I ____ my homework.\n4. We ____ food every day.\n5. Babies ____ when they are sad.",
+  "ans": "1. Fly\n2. Play\n3. Write\n4. Eat\n5. Cry",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_01_028",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "q": "Arrange alphabetically\n1. YELLOW, BLUE, PURPLE, GREEN, RED ?\n2. APPLE, ORANGE, BANANA, CHERRY, GRAPES ?",
+  "ans": "1. BLUE, GREEN, PURPLE, RED, YELLOW\n2. APPLE, BANANA, CHERRY, GRAPES, ORANGE",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_01_029",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "la_4m",
+  "q": "Match each word with its friend word to make a new word\nJoin each word in Column A with its friend word in Column B to make a new word.\nColumn A: rain, blue, news, basket, earth\nColumn B: paper, ball, bow, worm, berry",
+  "ans": "A. Rainbow  B. Blueberry  C. Newspaper  D. Basketball  E. Earthworm",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_01_030",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "sa_3m",
+  "q": "Read the Passage and answer the questions\nColours make the world bright and beautiful. We see many colours around us like red , blue,\ngreen and yellow. Flowers , fruits , and rainbows have different colours. Colours make things\nlook attractive and fun.\nA) What makes the world bright and beautiful?\nB) Name any three colours mentioned in the passage.\nC) Tick the correct answer: The passage is about:\nA) Birds\nB) Colours\nC) Animals\nD) Trees",
+  "ans": "A. Colours  B. Any three of: red, blue, green, yellow  C. B) Colours",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_01_031",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "sa_3m",
+  "q": "Read the Passage and answer the questions\nWe see many beautiful colours every day. The sky is blue and the grass is green. Flowers\nbloom in red, yellow and pink colours. Colours make our world cheerful and beautiful.\nA) What is the colour of a grass?\nB) In what colours do flowers bloom?\nC) Colours make our world and .",
+  "ans": "A. Green B. Red , yellow and pink C. Cheerful, beautiful",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_01_032",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "sa_2m",
+  "q": "Colour Mixing Problem:\nYou only have a yellow crayon, and your friend has a blue crayon. How can you both make a leaf\ngreen together?",
+  "ans": "They can share their crayons and colour on top of each other. Mixing yellow and blue together makes the colour green.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_01_033",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "sa_2m",
+  "q": "What Happens Next?\nIf the children in the poem refuse to share their crayons, what will happen to their drawings?",
+  "ans": "Their drawings will only have one or two colours, so they will look incomplete. They will also not have fun drawing together.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_01_034",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "sa_2m",
+  "q": "True Friendship:\nWho is happier?\nA) A child with 24 crayons who plays alone.\nB) Two friends who share 6 crayons.\nWhy?",
+  "ans": "B) Two friends who share 6 crayons. Because sharing creates joy and friendship, whereas playing alone with many toys can be lonely.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_01_035",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "sa_2m",
+  "q": "Deep Meaning:\nIn the poem, what does having a \"full pack\" mean?\nA) Just having a box of crayons\nB) Working together and sharing with friends",
+  "ans": "B) Working together and sharing with friends",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_01_036",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "sa_2m",
+  "q": "Classroom Helper:\nYour friend forgets their crayon box at home today. What are two polite words you can say to help\nthem?",
+  "ans": "\"Please\" and \"Thank you\" (e.g., \"Please take my crayon.\" / \"Thank you for sharing!\")",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_01_037",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "sa_2m",
+  "q": "Dialogue Writing:\nWrite 2 simple sentences you would say when asking a friend to share their crayon.\no Example: \"May I please...\"",
+  "ans": "Sentence 1: \"May I please borrow your blue crayon?\" Sentence 2: \"Thank you for sharing with me!\"",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_01_038",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "sa_2m",
+  "q": "Sharing Beyond Toys:\nName two things you can share with a friend that are not toys or crayons (Hint: help, smile, time,\nideas).",
+  "ans": "(Any two of the following) 1. Sharing help (helping a friend carry books or pick up things). 2. Sharing a smile (greeting a friend to make them feel happy). 3. Sharing time/ideas (playing together or studying together).",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_01_039",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "sa_2m",
+  "q": "Matching Actions to Feelings:\nMatch the action to how it makes your friend feel:\nAction ____ Feeling\nA) Hiding your crayons 1) Happy and cared for\nB) Sharing your red crayon 2) Sad and lonely",
+  "ans": "A) Hiding your crayons → 2) Sad and lonely;  B) Sharing your red crayon → 1) Happy and cared for",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_01_040",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "img": "images/en3_p018-000.jpg",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The red apple is on the table.",
+    "options": [
+     "Picture 1",
+     "Picture 2",
+     "Picture 3",
+     "Picture 4"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Read the sentence and choose the correct picture",
+  "ans": "1. Picture 1",
+  "marks": 1,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_01_041",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "img": "images/en3_p019-003.jpg",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "A small little bird is flying.",
+    "options": [
+     "Picture 1",
+     "Picture 2",
+     "Picture 3",
+     "Picture 4"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Read the sentence and choose the correct picture",
+  "ans": "1. Picture 3",
+  "marks": 1,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_01_042",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "img": "images/en3_p019-005.jpg",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The girl is sharing her crayon with her friend.",
+    "options": [
+     "Picture 1",
+     "Picture 2",
+     "Picture 3",
+     "Picture 4"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Read the sentence and choose the correct picture",
+  "ans": "1. Picture 1",
+  "marks": 1,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_01_043",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Colours",
+  "type": "vsa_1m",
+  "img": "images/en3_l1_help.jpg",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The boy is helping an old man to cross the road.",
+    "options": [
+     "Picture 1",
+     "Picture 2",
+     "Picture 3",
+     "Picture 4"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Read the sentence and choose the correct picture",
+  "ans": "1. Picture 1",
+  "marks": 1,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_02_001",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Where did Badal live?",
+    "options": [
+     "In a city",
+     "In a village",
+     "In a forest",
+     "In a town"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Whom did Badal live with?",
+    "options": [
+     "His father",
+     "His grandmother",
+     "His mother",
+     "His uncle"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What did Badal see by the roadside?",
+    "options": [
+     "A kitten",
+     "A puppy",
+     "A calf",
+     "A bird"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Why was the puppy shivering?",
+    "options": [
+     "It was hungry",
+     "It was thirsty",
+     "It was cold",
+     "It was tired"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What did Badal and his Mother name the puppy?",
+    "options": [
+     "Tommy",
+     "Raja",
+     "Moti",
+     "Sheru"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. In a village\n2. His mother\n3. A puppy\n4. It was cold\n5. Moti",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_02_002",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "What did Moti do wherever Badal went?",
+    "options": [
+     "Barked at him",
+     "Followed him",
+     "Slept at home",
+     "Ran away"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "On which day did Badal fall into the pit?",
+    "options": [
+     "A sunny day",
+     "A windy day",
+     "A rainy day",
+     "A holiday"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What caused Badal to fall?",
+    "options": [
+     "He tripped over a stone",
+     "He slipped on a muddy lane",
+     "He was running fast",
+     "He was pushed by someone"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "How did Moti find Badal?",
+    "options": [
+     "By hearing his voice",
+     "By seeing his school bag",
+     "By following his scent",
+     "By asking the neighbours"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What did the neighbours use to rescue Badal?",
+    "options": [
+     "A ladder",
+     "A stick",
+     "A rope",
+     "A bucket"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Followed him\n2. A rainy day\n3. He slipped on a muddy lane\n4. By following his scent\n5. A rope",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_02_003",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Moti in the story is a",
+    "options": [
+     "Cat",
+     "Puppy",
+     "Cow",
+     "Duck"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Badal took the puppy ____ when he first saw it.",
+    "options": [
+     "To park",
+     "To home",
+     "To school",
+     "To temple"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The past tense form of the word “play” is",
+    "options": [
+     "Playing",
+     "Played",
+     "Plays",
+     "Play"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The story teaches us ____ to animals",
+    "options": [
+     "To ignore",
+     "To be kind and responsible",
+     "To be harsh",
+     "To be irresponsible"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Puppy\n2. To home\n3. Played\n4. To be kind and responsible",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_02_004",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. Badal lived in a ____ .\n2. Badal saw a ____ shivering in the cold.\n3. Moti and Badal became best ____ . ____ .\n4. Badal slipped on a ____ lane.\n5. Moti followed Badal's ____ .",
+  "ans": "1. Village\n2. puppy\n3. Friends\n4. Muddy\n5. Scent",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_02_005",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. Badal lived with his ____ .\n2. Badal fell into a ____ .\n3. Moti ____ near the pit.\n4. Badal ____ Moti after being rescued.\n5. ____ helped to pull Badal out of the pit.",
+  "ans": "1. Mother\n2. Deep pit\n3. Barked\n4. Hugged\n5. Neighbours",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_02_006",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Badal lived with his grandmother.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Moti loved Badal very much.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Badal came home on time.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Moti caught Badal's Photo.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Badal hugged his puppy Moti and thanked him.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. False\n2. True\n3. False\n4. False\n5. True",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_02_007",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Moti grew up and loved Badal.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Badal’s mother was worried when he did not come home in time.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Badal lived in a city.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Badal promised to take care of puppy.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Badal’s mother gathered her friends to help search for Moti.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. True\n3. False\n4. True\n5. False",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_02_008",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "vsa_1m",
+  "q": "Put (.) or (?) in the blanks\n1. What is your name ____\n2. May I borrow your English textbook ____\n3. Whose shoes are these ____\n4. Where are you going ____",
+  "ans": "1. ?\n2. ?\n3. ?\n4. ?",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_02_009",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Paper",
+    "word": "Paper and pencil"
+   },
+   {
+    "a": "Chair",
+    "word": "Chair and table"
+   },
+   {
+    "a": "Bat",
+    "word": "Bat and ball"
+   },
+   {
+    "a": "Needle",
+    "word": "Needle and thread"
+   },
+   {
+    "a": "Lock",
+    "word": "Lock and key"
+   },
+   {
+    "a": "Idli",
+    "word": "Idli and sambar"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → Paper and pencil | (2) → Chair and table | (3) → Bat and ball | (4) → Needle and thread | (5) → Lock and key | (6) → Idli and sambar",
+  "marks": 6,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_02_010",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Badal",
+    "word": "Boy"
+   },
+   {
+    "a": "Moti",
+    "word": "puppy"
+   },
+   {
+    "a": "Pit",
+    "word": "Danger"
+   },
+   {
+    "a": "Hug",
+    "word": "Emotion"
+   },
+   {
+    "a": "Loved",
+    "word": "Past tense"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → Boy | (2) → puppy | (3) → Danger | (4) → Emotion | (5) → Past tense",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_02_011",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "vsa_1m",
+  "q": "Add “ ed” and make a past form of a word\n1. Walk + ____ =\n2. Play + ____ =\n3. Talk + ____ =\n4. Ask ____ + ____ =\n5. Touch + ____ =",
+  "ans": "1. Walked\n2. Played\n3. Talked\n4. Asked\n5. Touched",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_02_012",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "sa_3m",
+  "q": "Read the following sentences and number them in the sequence of the story\nA. One rainy day , he slipped and fell into a deep pit.\nB. Badal and his Mother name the puppy Moti.\nC. Badal hugged Moti.\nD. Badal came across a puppy by the side of the road.\nE. Moti accompanied Badal’s mother to search for him.\nF. Moti followed Badal’s scent and went near the pit and started barking.",
+  "ans": "A-3 , B-2, C- 6, D – 1, E -4, F-5",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_02_013",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "vsa_1m",
+  "q": "Answer the following questions in a phrase or a sentence\n1. Who was Badal?\n2. Why did Badal bring the puppy home?\n3. What did Badal and his Mother name the puppy?\n4. Who was waiting at the gate?\n5. What did Badal fall into?",
+  "ans": "1. Badal was a boy.\n2. The puppy was shivering from cold.\n3. Badal and his mother named the puppy Moti.\n4. Puppy/Moti.\n5. Badal fell into a deep pit.",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_02_014",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "vsa_1m",
+  "q": "Answer the following questions in a phrase or a sentence\n1. What did Moti catch to find Badal?\n2. What did Moti do near the pit?\n3. What promise did Badal make to his mother?\n4. Why was Badal's mother worried?\n5. What did Badal come across by the side of the road?",
+  "ans": "1. Moti caught Badal’s scent.\n2. Moti barked near the pit.\n3. To take care of the puppy.\n4. Badal did not come back home in time.\n5. Badal came across the puppy.",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_02_015",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "vsa_1m",
+  "q": "Answer the following questions in a phrase or a sentence\n1. What was the name of puppy?",
+  "ans": "1. The name of the puppy was Moti.",
+  "marks": 1,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_02_016",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "sa_2m",
+  "q": "What did Moti do to help?",
+  "ans": "Moti caught Badal’s scent and went near the pit and started barking.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_02_017",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "sa_2m",
+  "q": "Describe the puppy when Badal first saw it.",
+  "ans": "The puppy was shivering from cold.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_02_018",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "sa_2m",
+  "q": "How did Badal and Moti become friends?",
+  "ans": "They ate and played together and became friends.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_02_019",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "sa_2m",
+  "q": "What happened on the rainy day?",
+  "ans": "On rainy day , Badal slipped on a muddy lane and fell into a deep pit.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_02_020",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "sa_2m",
+  "q": "What values do you learn from this lesson?",
+  "ans": "To be kind , friendly and helpful.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_02_021",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "sa_3m",
+  "q": "Why was everyone relieved at the end of the story?",
+  "ans": "They were able to search Badal and pull him out of the pit and save him from danger. So everyone were relieved.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_02_022",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "sa_3m",
+  "q": "How did Moti help the neigh bours find Badal?",
+  "ans": "Moti caught Badal’s scent. He followed the scent and went near the pit and started barking.In this way Moti helped neighbours to search Badal.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_02_023",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "sa_3m",
+  "q": "If you found an injured puppy on the road, what would you do?",
+  "ans": "I would take it to the hospital.(Accept any suitable answer)",
+  "marks": 3,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_02_024",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "sa_3m",
+  "q": "How can you show kindness towards animals?",
+  "ans": "By taking care of them, (Accept any suitable answer)",
+  "marks": 3,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_02_025",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "sa_3m",
+  "q": "Read the passage and answer the following questions\nBrowny is my pet dog.\nHe likes to play with a ball.\nI take him for a walk daily in the\nevening. We are best friends.\nA. Who is Browny?\nB. What does he likes to do?\nC. Boy and the Browny are the best\nA. Enemies B Friends C Classmates",
+  "ans": "A.Browny is a pet dog. B. He likes to play with a ball. C. Friends",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_02_026",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "sa_3m",
+  "q": "Read the passage and answer the following questions\nRiya and Anu were best friends. One day Anu forgot her lunch, so Riya shared her food\nwith her. Anu felt happy and thanked Riya for her kindness. Good friends help and care for\neach other.\nA Who were best friends in the passage?\nB. why did Riya share her food with Anu?\nC. How did Anu feel after Riya shared her lunch?",
+  "ans": "A. Riya and Anu were best friends. B. Anu forgot her lunch, So Riya shared her food with Anu. C. She felt happy.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_02_027",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "sa_2m",
+  "q": "Why do you think Moti helped save Badal when he fell into the pit?",
+  "ans": "Moti saved Badal because Badal was kind to him and cared for him when he was a small puppy. Moti loved Badal and was loyal to him.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_02_028",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "sa_2m",
+  "q": "If Moti was not there that rainy day, what do you think would have happened to Badal?",
+  "ans": "Without Moti’s strong sense of smell, the neighbours would not have found the deep pit in the rain/darkness, and Badal would have remained trapped for a long time.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_02_029",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "sa_2m",
+  "q": "Badal’s mother said he could keep the puppy only if he promised to take care of it. Why is taking care of\na pet important?",
+  "ans": "Having a pet is a big responsibility. Pets cannot take care of themselves, so they depend on us for food, shelter, safety, and love.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_02_030",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "sa_2m",
+  "q": "If you find an injured puppy on the street, what two things will you do to help it?",
+  "ans": "Gently move it to a safe place away from cars(vehicles)/rain. Give it some food/water and call an adult for help.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_02_031",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "sa_2m",
+  "q": "How do you think Badal felt while trapped at the bottom of the deep pit, and how did his feelings change\nwhen he heard Moti barking?",
+  "ans": "At first, Badal felt scared, cold, and helpless. When he heard Moti barking, he felt happy, hopeful, and relieved because he knew help had arrived.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_02_032",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "sa_2m",
+  "q": "If you were Badal’s neighbour on that rainy evening, how would you help Badal’s mother find him?",
+  "ans": "I would bring a torch or light, carry a strong rope, and walk together with Moti and the other neighbours to search Badal.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_02_033",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Badal and Moti",
+  "type": "sa_2m",
+  "q": "Moti found Badal using his sense of smell. Name one other animal and explain a special sense or\nability it has that helps it or humans.",
+  "ans": "Cat: Has sharp eyesight to see well in the dark. (Other accepted answers: Elephant – can hear sounds through its feet; Eagle – has sharp eyes to see far away.)",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_03_001",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Who were the four friends in the story?",
+    "options": [
+     "Circle, Square, Triangle, Rectangle",
+     "Circle, Oval, Star, Rectangle",
+     "Square, Oval, Triangle, Star",
+     "Circle, Triangle, Star, Heart"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Why did the friends fight?",
+    "options": [
+     "They wanted toys",
+     "Each thought they were the best",
+     "They wanted food",
+     "They wanted to play"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Which shape said it had no sharp edges?",
+    "options": [
+     "Square",
+     "Triangle",
+     "Circle",
+     "Rectangle"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "How many sides does a square have?",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Which shape is used to draw mountains?",
+    "options": [
+     "Circle",
+     "Triangle",
+     "Square",
+     "Rectangle"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Circle, Square, Triangle, Rectangle\n2. Each thought they were the best\n3. Circle\n4. 4\n5. Triangle",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_03_002",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Who helped the friends to end their fight?",
+    "options": [
+     "Moon",
+     "Sun",
+     "Star",
+     "Cloud"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What did the star tell the friends?",
+    "options": [
+     "To stay alone",
+     "To stop talking",
+     "To stop fighting and work together",
+     "To go home"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What can the shapes create together?",
+    "options": [
+     "Wonders and beautiful patterns",
+     "Only toys",
+     "Only food",
+     "Nothing"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "How many sides does a triangle have?",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The moral of the story ‘Best friends’ is",
+    "options": [
+     "fight with friends",
+     "Stay alone",
+     "Work together",
+     "Be the best"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Star\n2. To stop fighting and work together\n3. Wonders and beautiful patterns\n4. 3\n5. Work together",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_03_003",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The story ‘Best friends’ has ____ friends who are of different shapes.",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "One day the friends began to",
+    "options": [
+     "Fight",
+     "talk",
+     "Sleep",
+     "Run"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. 4\n2. Fight",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_03_004",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. The four friends were Circle, Square, Triangle and ____ .\n2. Circle had no ____ edges.\n3. A triangle has ____ sides.\n4. The star was very ____ .\n5. The friends promised that they would never ____ again.",
+  "ans": "1. Rectangle\n2. Sharp\n3. Three\n4. Wise\n5. Fight",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_03_005",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. The ____ said , “ I am round and beautiful.”\n2. The ____ said, “ I have four equal side.\n3. The ____ said, “ I have three sides”\n4. The ____ said , “I have long and short sides.”\n5. The ____ helped them to become friends again.",
+  "ans": "1. Circle\n2. Square\n3. Triangle\n4. Rectangle\n5. Star",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_03_006",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. ____ helps to create the most beautiful picture and patterns.\n2. The friends realized their ____ .",
+  "ans": "1. Shapes\n2. Mistake",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_03_007",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "There were four friends.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Circle has sharp edges.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "All sides of a square are equal.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Triangle has four sides.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The circle does not have sharp edges.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. False\n3. True\n4. False\n5. True",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_03_008",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Rectangle has two long sides and two short sides.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "A square has four sides but not all of them are equal in size.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The friends remained best friends forever.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The friends could decide who was the best among them.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Star did not help the friends to stop fighting.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. False\n3. True\n4. False\n5. False",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_03_009",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Circle",
+    "word": "Round"
+   },
+   {
+    "a": "Square",
+    "word": "Equal sides"
+   },
+   {
+    "a": "Triangle",
+    "word": "Three sides"
+   },
+   {
+    "a": "Rectangle",
+    "word": "Long and short sides"
+   },
+   {
+    "a": "Star",
+    "word": "Wise"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → Round | (2) → Equal sides | (3) → Three sides | (4) → Long and short sides | (5) → Wise",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_03_010",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a sentence\n1. Which shape is round?\n2. Who did the friends meet on their way?\n3. What did the star ask the friends to do?\n4. Which shape has three sides?\n5. What did the friends realise?",
+  "ans": "1. Circle\n2. Star\n3. To stop their fight.\n4. Triangle\n5. The friends realised their mistake.",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_03_011",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a sentence\n1. What can children draw using a circle?\n2. What shape are many biscuits?\n3. Name any object in rectangle shape. ?\n4. Who helped the friends to end their fight?\n5. Which shape is usually used to draw a smiling face?",
+  "ans": "1. Face, bangle, sun….. (Accept any suitable answer)\n2. Circle/ Square/ rectangle(Accept any suitable answer)\n3. Geometry box , notebooks, door…..(Accept any suitable answer)\n4. Star\n5. Circle",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_03_012",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_2m",
+  "q": "Why did Circle think it was the best?",
+  "ans": "Because it was round and beautiful . It has no sharp edges.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_03_013",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_2m",
+  "q": "What did Square say about itself?",
+  "ans": "I have four sides and all of them are equal in size.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_03_014",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_2m",
+  "q": "Why did Triangle feel it was special?",
+  "ans": "Because children use it to draw mountains . They enjoy many yummy snacks in its shape.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_03_015",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_2m",
+  "q": "How did Rectangle describe itself?",
+  "ans": "I have four sides. Two are equally long and two are equally short.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_03_016",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_2m",
+  "q": "Why could the friends not decide who was the best?",
+  "ans": "Because each one of them were proud of themselves.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_03_017",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_2m",
+  "q": "How did the star solve the friends’ problem?",
+  "ans": "By realizing them about their patterns and could create wonders together.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_03_018",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_2m",
+  "q": "Explain the lesson learned by the friends.",
+  "ans": "The friends learned that they should not fight and together they can create beautiful pictures and patterns.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_03_019",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_2m",
+  "q": "Why is teamwork important according to the story?",
+  "ans": "Teamwork helps to create wonders and amazing things.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_03_020",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_2m",
+  "q": "Write three qualities of a good friend.",
+  "ans": "Kind , helpful, supportive…. (Accept any suitable answer)",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_03_021",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_2m",
+  "q": "Who were the four friends?",
+  "ans": "Four friends were Circle , Square, Rectangle and Triangle.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_03_022",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_2m",
+  "q": "Why were they fighting?",
+  "ans": "Because each of them thought they were the best.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_03_023",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_3m",
+  "q": "If your friends are fighting, what will you do?",
+  "ans": "I will ask about their problem and help to solve. (Accept any suitable answer)",
+  "marks": 3,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_03_024",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_3m",
+  "q": "Draw a house using Circle, Square, Triangle and Rectangle. Name the shapes used.",
+  "ans": "Students draw a beautiful house.",
+  "marks": 3,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_03_025",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_3m",
+  "q": "List any four objects around you and write their shapes.",
+  "ans": "Bangle- Circle, Note book – Rectangle, Bread slice-Square, Samosa- Triangle (Accept any suitable answer)",
+  "marks": 3,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_03_026",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_3m",
+  "q": "Imagine you are the star. What advice would you give the shapes?",
+  "ans": "All shapes have their own importance. (Accept any suitable answer)",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_03_027",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_3m",
+  "q": "Write three things you enjoy doing with your best friend.",
+  "ans": "Playing , running, talking…… (Accept any suitable answer)",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_03_028",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_3m",
+  "q": "Write about your best friend.\nMy friend’s name is ____ .\nHe/ She is a boy/girl ____ .\nHe / She is ____ years old.\nHis/ Her favourite colour is ____ .\nHe/ She likes to play ____ .\nHe/ She wants to become ____ .",
+  "ans": "(Accept any suitable answer)",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_03_029",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks using a/an\n1. ____ dog is barking at the postman.\n2. My mother gives chapattis to ____ cow every day.\n3. I saw ____ eagle yesterday.\n4. ____ brown hen laid ____ egg.\n5. ____ eagle sat on ____ building.",
+  "ans": "1. A\n2. A\n3. An\n4. A, an\n5. An, a",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_03_030",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks using a/an\n1. Maya bought ____ umbrella for the monsoon.\n2. In summers , ____ sparrow builds its nest on the mango tree near our house.\n3. Mary ate ____ apricot, ____ chickoo and ____ orange.\n4. ____ ice cream man brings his cart in the evenings.",
+  "ans": "1. An\n2. A\n3. An , a, an\n4. An",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_03_031",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "la_4m",
+  "q": "Read the passage and answer the questions\nCircle , Square, Triangle and Rectangle were good friends. The other shapes came and\nhelped Triangle. They worked together and finished the task happily. Good friends help each\nother and stay united.\nA. Who were good friends?\nB. Who could not carry the heavy box alone?\nC. What did the other shapes do?\nD. what do good friends do?",
+  "ans": "A. Circle, Square, Triangle and Rectangle were good friends. B. Triangle could not carry the heavy box alone. C. The other shapes came and helped Triangle. D. Good friends help each other and stay united.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_03_032",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "la_4m",
+  "q": "Read the passage and answer the questions\nLook at the picture and answer the following questions.\nA. How many children are there in the picture?\nB. What are the children doing?\nC. Where are the children?\nD. Are the children working alone or together?\nX.",
+  "ans": "A . There are four children. B. They are cleaning the park. C. They are in the park. D. They are working together",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ",
+  "img": "images/en3_p034-008.jpg"
+ },
+ {
+  "id": "q_3_engbi_03_033",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_2m",
+  "q": "Building Challenge:\nIf you remove all the Rectangles and Squares from a drawing of a house, what important parts will be\nmissing?",
+  "ans": "The walls, doors, and windows will be missing because houses need straight box-like shapes (squares and rectangles) to stand up.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_03_034",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_2m",
+  "q": "Problem Solving:\nTriangle wants to draw a complete Sun all by itself, but it only has straight lines and sharp corners. Why\ndoes Triangle need Circle to finish the drawing?",
+  "ans": "Triangles only have 3 straight sides and sharp corners. A Sun is completely round without any corners, so a triangle needs a circle’s smooth, curved shape to draw it.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_03_035",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_2m",
+  "q": "Character Evaluation:\nWhy was the Star able to solve the fight when the four shapes could not solve it by themselves?",
+  "ans": "The shapes were only bragging about their own strengths. The Star stood back, looked at all of them, and helped them realize that every shape is important in its own way.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_03_036",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Best Friends",
+  "type": "sa_2m",
+  "q": "Real-Life Connection:\nIn a football match, one player is fast, but another player is good at kicking goals. What happens if they\nrefuse to pass the ball to each other? How is this like the four shapes?",
+  "ans": "If they don't pass the ball, the team will lose the match. Just like the four shapes, no single player can win alone—they need teamwork to succeed.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_04_001",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Where does the child like to play?",
+    "options": [
+     "In the classroom",
+     "Out in the garden",
+     "In the market",
+     "On the road"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What does the child play with first?",
+    "options": [
+     "Kite",
+     "Doll",
+     "Ball",
+     "Bat"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Which action is NOT done with the ball?",
+    "options": [
+     "Bounce",
+     "Throw",
+     "Catch",
+     "Slide"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "What does the child do with the kite?",
+    "options": [
+     "Fly it",
+     "Eat it",
+     "Kick it",
+     "Draw it"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Who does the child like to play with?",
+    "options": [
+     "Teachers",
+     "Friends",
+     "Neighbours",
+     "Parents"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Out in the garden\n2. Ball\n3. Slide\n4. Fly it\n5. Friends",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_04_002",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "What do the children do with their friends?",
+    "options": [
+     "Sleep and rest",
+     "Run and skip",
+     "Read and write",
+     "Eat and drink"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Which word means moving a ball up and down?",
+    "options": [
+     "Tug",
+     "Bounce",
+     "Swing",
+     "Sway"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What is the main idea of the poem?",
+    "options": [
+     "Playing happily outdoors",
+     "Studying at school",
+     "Travelling by bus",
+     "Visiting a zoo"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which pair of actions is mentioned in the poem?",
+    "options": [
+     "Read and write",
+     "Run and skip",
+     "Eat and sleep",
+     "Draw and colour"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Why do children enjoy playing outside?",
+    "options": [
+     "It keeps them active and happy",
+     "It is always quiet",
+     "It is compulsory",
+     "It is easier than studying"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Run and skip\n2. Bounce\n3. Playing happily outdoors\n4. Run and skip\n5. It keeps them active and happy",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_04_003",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. Out in the ____ , each fine day.\n2. I bounce my ____ .\n3. I fly my ____ .\n4. We slide and ____ .\n5. With my ____ , I like to play.",
+  "ans": "1. Garden\n2. Ball\n3. Kite\n4. Swing\n5. Friends.",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_04_004",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The child likes to play in the garden.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The child kicks the kite.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The child catches the ball.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The poem talks about indoor games.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Friends run and skip together.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. False\n3. True\n4. False\n5. True",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_04_005",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "I pull my kite.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We slide and skip .",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "With my friends I like to play .",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. False\n3. True",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_04_006",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Ball",
+    "word": "Bouncing"
+   },
+   {
+    "a": "Kite",
+    "word": "Flying"
+   },
+   {
+    "a": "Friends",
+    "word": "Playing"
+   },
+   {
+    "a": "Top",
+    "word": "Spinning"
+   },
+   {
+    "a": "Rope",
+    "word": "Skipping"
+   },
+   {
+    "a": "Swing",
+    "word": "Swaying"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → Bouncing | (2) → Flying | (3) → Playing | (4) → Spinning | (5) → Skipping | (6) → Swaying",
+  "marks": 6,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_04_007",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "vsa_1m",
+  "q": "Write three more rhyming words for a given word\n1. Day- ?\n2. Fine - ?\n3. Catch- ?\n4. Ball- ?\n5. Play- ?",
+  "ans": "1. Say, lay, may\n2. Mine, dine, nine\n3. Match, hatch, batch\n4. All, fall, call\n5. Clay, say, day",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_04_008",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "vsa_1m",
+  "q": "Write three more rhyming words for a given word\n1. Run- ?\n2. Tug - ?\n3. Swing- ?\n4. Skip- ?",
+  "ans": "1. Bun, sun, gun\n2. Rug, jug, mug\n3. Ring, wing, sing\n4. Rip, dip , sip",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_04_009",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "vsa_1m",
+  "q": "Combine these words using ‘and’ and write them in the blanks\n1. Give, take - ?\n2. Sing, dance- ?\n3. Eat , drink- ?\n4. Slide, swing- ?\n5. Catch , throw- ?",
+  "ans": "1. Give and take\n2. Sing and dance\n3. Eat and drink\n4. Slide and swing\n5. Catch and throw",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_04_010",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "vsa_1m",
+  "q": "Combine these words using ‘and’ and write them in the blanks\n1. Jump, sway- ?\n2. Run , skip- ?\n3. Run , catch- ?",
+  "ans": "1. Jump and sway\n2. Run and skip\n3. Run and catch",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_04_011",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "vsa_1m",
+  "q": "Write the synonyms for the following\n1. Bounce- ?\n2. Slide- ?\n3. Throw- ?\n4. Sway- ?\n5. Tug- ?",
+  "ans": "1. Jump , rebound\n2. Move smoothly, slip\n3. Toss, cast\n4. Swing, move gently\n5. To pull",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_04_012",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "vsa_1m",
+  "q": "Make a meaningful sentence for the given words\n1. Bounce- ?\n2. Slide- ?\n3. Throw- ?\n4. Sway- ?\n5. Tug- ?",
+  "ans": "1. I can bounce a ball.\n2. The ball slides across the floor.\n3. Throw waste in the dustbin.\n4. The tree sways in the wind.\n5. I tug my kite.",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_04_013",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a sentence\n1. What is the title of the poem?\n2. What does the child throw?\n3. Where does the child fly the kite?\n4. Name one action done with the ball. ?\n5. Who plays together in the poem?",
+  "ans": "1. Out in the Garden.\n2. Ball.\n3. In the Garden./ In the sky.\n4. Throw/bounce/catch/kick.\n5. Friends .",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_04_014",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a sentence\n1. Name one new word from the poem. ?\n2. What season or weather is suggested by “fine day”?\n3. Name one outdoor plaything mentioned in the poem. ?\n4. Where are the children playing?\n5. How was the day?",
+  "ans": "1. Tug/ sway/ bounce/slide.\n2. A bright, sunny (pleasant) day\n3. Ball/ kite/ rope/slide.\n4. In the garden.\n5. It was a fine day.",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_04_015",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a sentence\n1. Where do you play?\n2. What game do you like to play?",
+  "ans": "1. I play in the playground.\n2. ( Own answer)",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_04_016",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_2m",
+  "q": "What are the children doing with the ball?",
+  "ans": "They are bouncing, throwing and catching.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_04_017",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_2m",
+  "q": "What actions are done with the kite?",
+  "ans": "Tug ,pull and fly.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_04_018",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_2m",
+  "q": "Why does the child enjoy playing with friends?",
+  "ans": "Because it gets fun and happiness.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_04_019",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_2m",
+  "q": "Describe two activities children do together in the poem.",
+  "ans": "Run and skip ( Any other actions from the poem)",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_04_020",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_2m",
+  "q": "What safety rules should children follow while playing outside?",
+  "ans": "Do not run fast, do not push . (Accept any suitable answer)",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_04_021",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_2m",
+  "q": "How does the poem show that outdoor games are fun?",
+  "ans": "Because we can run and skip, jump and sway, throw and catch….(Accept any suitable answer)",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_04_022",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_2m",
+  "q": "List out any four games which we play using ball.",
+  "ans": "Throw ball, football , lagori ,cricket ,volleyball , hockey, handball ,baseball ,basketball, snooker.",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_04_023",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_2m",
+  "q": "Write any four names of outdoor games.",
+  "ans": "Cricket, hockey ,football, lagori,......... (Accept any suitable answer)",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_04_024",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_2m",
+  "q": "Write any four names of indoor games.",
+  "ans": "Chess, carrom, ludo, snake and ladder ...... (Accept any suitable answer)",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_04_025",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_2m",
+  "q": "What games do you play outside?",
+  "ans": "Cricket, hockey ,football, lagori,......... (Accept any suitable answer)",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_04_026",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_3m",
+  "q": "Describe how the child spends a fine day in the garden.",
+  "ans": "The child bounces, throws and catches the ball, it tugs ,pulls and flies the kite, it runs and skips, jumps and sways, slides and swings with its friends.",
+  "marks": 3,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_04_027",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_3m",
+  "q": "Compare playing with a ball and playing with a kite.",
+  "ans": "We bounce , throw and catch the ball but we tug, pull and fly the kite.",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_04_028",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_3m",
+  "q": "Why is playing with friends important?",
+  "ans": "Because we get fun, happiness ,enjoyment and have friendly relationship.",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_04_029",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_3m",
+  "q": "What could happen if children are not careful while playing outside?",
+  "ans": "They may fall and get hurt.",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_04_030",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_3m",
+  "q": "Write three benefits of outdoor games.",
+  "ans": "We get exercise, enjoyment and relaxation.",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_04_031",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_3m",
+  "q": "Write three sentences about your favourite outdoor game.",
+  "ans": "(Accept any suitable answer)",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_04_032",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "la_4m",
+  "q": "Read the passage carefully and answer the questions\nRavi loves playing outside. Every evening he goes to the garden with his ball. He bounces,\nthrows and catches it. Sometimes he flies a kite with his friends. They run, jump and play\nhappily together.\nA. Where does Ravi go every evening?\nB. What does Ravi do with his ball?\nC. Who flies the kite with Ravi?\nD. Write any two actions Ravi does while playing.",
+  "ans": "A. Ravi goes to the garden every evening. B. He bounces ,throws and catches it. C. His friends D. Bounces ,throws",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_04_033",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "la_4m",
+  "q": "Look at the picture and write 4 sentences of your own.",
+  "ans": "Children are playing in the park. There is a swing in the park. Playing with friends is fun….( Students look at the picture and writes their own sentences)",
+  "marks": 4,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ",
+  "img": "images/en3_p041-017.jpg"
+ },
+ {
+  "id": "q_3_engbi_04_034",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_2m",
+  "q": "Why do you think playing outdoors with friends makes us feel happier than playing alone inside?",
+  "ans": "Playing outdoors with friends allows us to run, play together, share games, and talk with each other, which keeps our minds fresh and makes us feel happier than staying alone inside.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_04_035",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_2m",
+  "q": "If it suddenly starts raining while you are playing in the garden, what two safe things should you do?",
+  "ans": "Stop playing immediately and move under a safe shelter or go indoors. Avoid standing under tall trees or touching wet electrical poles.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_04_036",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_2m",
+  "q": "Why is it dangerous to fly a kite near electric wires or tall trees instead of open ground?",
+  "ans": "It is dangerous because the kite string can get tangled in electric wires and cause an electric shock, or get stuck high up in tall trees where it cannot be retrieved safely.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_04_037",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_2m",
+  "q": "Imagine you go to a garden with no toys or swings. Write two ways you and your friends can still have\nfun.",
+  "ans": "We can play games like hide-and-seek, tag, or running races. We can observe different types of flowers, leaves, and butterflies in the garden.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_04_038",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_2m",
+  "q": "Why is it important to take turns while playing on swings and slides with your friends?",
+  "ans": "Taking turns prevents accidents and fights, keeps everyone safe, and ensures that all friends get an equal chance to enjoy the swings and slides.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_04_039",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "sa_2m",
+  "q": "Observe a garden: Name two living things and two non-living things you see there.",
+  "ans": "Living things: Plants / Trees / Birds / Butterflies Non-living things: Swings / Slides / Benches / Stones",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_04_040",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "vsa_1m",
+  "activity": "picword",
+  "items": [
+   {
+    "img": "images/en3_p039-013.jpg",
+    "ans": "Ball"
+   },
+   {
+    "img": "images/en3_p039-014.jpg",
+    "ans": "Top"
+   },
+   {
+    "img": "images/en3_p039-015.jpg",
+    "ans": "Kite"
+   },
+   {
+    "img": "images/en3_p039-012.jpg",
+    "ans": "Bat"
+   },
+   {
+    "img": "images/en3_p039-016.jpg",
+    "ans": "Skipping rope"
+   }
+  ],
+  "q": "Identify the play things and write their names",
+  "ans": "1. Ball\n2. Top\n3. Kite\n4. Bat\n5. Skipping rope",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_04_041",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "vsa_1m",
+  "q": "Underline the action words in these sentences\n1. I bounce my ball. ?\n2. I fly my kite. ?\n3. I play with friends. ?\n4. I sway on a swing. ?\n5. I tug my kite. ?",
+  "ans": "1. bounce\n2. fly\n3. play\n4. sway\n5. tug",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_04_042",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. Out in the Garden",
+  "type": "vsa_1m",
+  "q": "Underline the action words in these sentences\n1. I catch my ball. ?\n2. I throw my ball. ?\n3. I pull my kite. ?\n4. We run and skip. ?\n5. We jump and sway. ?",
+  "ans": "1. catch\n2. throw\n3. pull\n4. run, skip\n5. jump, sway",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_05_001",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Where were the toys kept?",
+    "options": [
+     "In a school",
+     "In a toy shop",
+     "In a park",
+     "In a house"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "When did the toy shop open?",
+    "options": [
+     "8 a.m.",
+     "9 a.m.",
+     "10 a.m.",
+     "11 a.m."
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Which board game did the girl buy?",
+    "options": [
+     "Ludo",
+     "Chess",
+     "Snakes and Ladders",
+     "Carrom"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Who wanted the Vande Bharat toy train?",
+    "options": [
+     "A girl",
+     "A toy elephant",
+     "A little boy",
+     "The shopkeeper"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Which toy said, “It would be so nice if they pick me up”?",
+    "options": [
+     "Toy kitten",
+     "Talking doll",
+     "Toy phone",
+     "Toy elephant"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. In a toy shop\n2. 9 a.m.\n3. Snakes and Ladders\n4. A little boy\n5. Talking doll",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_05_002",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which toy thought that the girls would like to fly it?",
+    "options": [
+     "Toy phone",
+     "Toy elephant",
+     "Toy aeroplane",
+     "Doll"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "How did the toys feel when customers entered the shop?",
+    "options": [
+     "Angry",
+     "Excited",
+     "Sleepy",
+     "Afraid"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Who bought the toy elephant?",
+    "options": [
+     "Girl with long hair",
+     "Boy with red cap",
+     "Woman",
+     "Shopkeeper"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Why were the toys waiting eagerly?",
+    "options": [
+     "To leave the shop",
+     "To be bought by children",
+     "To sleep",
+     "To play together"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Toy aeroplane\n2. Excited\n3. Girl with long hair\n4. To be bought by children",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_05_003",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. The local market was full of ____ .\n2. The ____ opened at 9 a.m.\n3. The little boy wanted a Vande Bharat toy ____ .\n4. The girl bought the game ____ and Ladders.\n5. The children left the shop ____ .",
+  "ans": "1. People\n2. Toy shop\n3. Train\n4. Snakes\n5. Cheerfully",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_05_004",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. The girl pointed at the ____ .\n2. ____ bought the Vande Bharath toy train for the little boy.\n3. A group of children came into the ____ .\n4. The girl with long hair liked the toy ____ .\n5. ____ was taken by the boy with the red cap.",
+  "ans": "1. Board games\n2. Aayi\n3. Toy shop\n4. Elephant\n5. Spinning top",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_05_005",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The toy shop was empty.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Two girls first looked through the window and went away.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The woman bought a toy train for her son. .",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The boy with the red cap bought a toy elephant.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The toys became excited whenever customers entered.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. False\n2. True\n3. True\n4. False\n5. True",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_05_006",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The boy with the blue shirt bought dancing dolls.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True",
+  "marks": 1,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_05_007",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Little boy",
+    "word": "Vande Bharat train"
+   },
+   {
+    "a": "Girl",
+    "word": "Snakes and Ladders"
+   },
+   {
+    "a": "Girl with long hair",
+    "word": "Toy elephant"
+   },
+   {
+    "a": "Boy with red cap",
+    "word": "Spinning top"
+   },
+   {
+    "a": "Boy in blue shirt",
+    "word": "Dancing dolls"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → Vande Bharat train | (2) → Snakes and Ladders | (3) → Toy elephant | (4) → Spinning top | (5) → Dancing dolls",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_008",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "vsa_1m",
+  "q": "Select a suitable word from the help box to form meaningful word: Black Cold Brown Clean White Cotton Large yellow pretty green\n1. ____ mango\n2. ____ food\n3. ____ kurtha\n4. ____ water\n5. ____ hair",
+  "ans": "1. Yellow\n2. Clean\n3. Cotton\n4. Cold\n5. Black",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_05_009",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "vsa_1m",
+  "q": "Select a suitable word from the help box to form meaningful word: Black Cold Brown Clean White Cotton Large yellow pretty green\n1. ____ paper\n2. ____ chocolate\n3. ____ tree\n4. ____ leaf\n5. ____ doll",
+  "ans": "1. White\n2. Brown\n3. Large\n4. Green\n5. Pretty",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_05_010",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks with suitable colours\n1. Tomatoes are ____ in colour.\n2. Leaves are ____ in colour.\n3. Milk is ____ in colour.\n4. Strawberry is ____ in colour.\n5. Chocolate is ____ in colour.",
+  "ans": "1. Red\n2. Green\n3. White\n4. Red\n5. Brown",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_05_011",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks with suitable colours\n1. Crow is ____ in colour.",
+  "ans": "1. Black",
+  "marks": 1,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_05_012",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "vsa_1m",
+  "q": "Write the opposite word to the underlined word in the sentence\n1. The toy shops are open, but the fruit shops are ____ .\n2. I like soft toys, but I do not like ____ toys.\n3. The local market was full, but the toy shop was ____ .\n4. The children were happy, but the toys were ____ .\n5. The girl had long hair , but the boy had ____ hair.",
+  "ans": "1. Closed\n2. Hard\n3. Empty\n4. Sad\n5. Short",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_05_013",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "vsa_1m",
+  "q": "Write the opposite word to the underlined word in the sentence\n1. The school had many books , but ____ toys.",
+  "ans": "1. Few",
+  "marks": 1,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_05_014",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "vsa_1m",
+  "q": "Write the plural of the given word by adding ‘s’ or ‘-es’\n1. Doll- ?\n2. Box- ?\n3. Cup- ?\n4. Cat- ?\n5. Class- ?",
+  "ans": "1. Dolls\n2. Boxes\n3. Cups\n4. Cats\n5. Classes",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_05_015",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "vsa_1m",
+  "q": "Write the plural of the given word by adding ‘s’ or ‘-es’\n1. Bus- ?\n2. Shop- ?\n3. Pouch- ?\n4. Brush- ?\n5. Train- ?",
+  "ans": "1. Buses\n2. Shops\n3. Pouches\n4. Brushes\n5. Trains",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_05_016",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "vsa_1m",
+  "q": "Write the plural of the given word by adding ‘s’ or ‘-es’\n1. Mango- ?\n2. Toy - ?",
+  "ans": "1. Mangoes\n2. Toys",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_05_017",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a sentence\n1. What kind of day was it?\n2. Who first noticed the girls coming towards the shop?\n3. What did the girls do after looking through the window?\n4. What did the toy shopkeeper say to the customers?\n5. What did the toy phone think?",
+  "ans": "1. It was a holiday.\n2. Toy kitten\n3. They walked away without coming into the shop.\n4. Namaste! How may I help you?\n5. They may like to play with me.",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_05_018",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a sentence\n1. Name one toy found in the shop. ?\n2. Why was the little boy happy?\n3. What toy did the little boy request his mother to buy him?\n4. Which board game is mentioned in the lesson?",
+  "ans": "1. Spinning top… ( can name any other toys mentioned in the text)\n2. Because mother bought him Vande Bharath toy train.\n3. Toy train.\n4. Snake and ladder.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_05_019",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "Why were all the toys waiting eagerly?",
+  "ans": "All the toys in the toy shop were waiting to see who would buy them.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_020",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "How did the toys react when customers passed by without buying anything?",
+  "ans": "“Oh, no!” exclaimed all the toys at once.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_021",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "What did the woman ask the shopkeeper? .",
+  "ans": "I want to buy a toy for my son.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_022",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "Why did the aeroplane think it would be chosen?",
+  "ans": "Because it thought the two girls would like to fly it.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_023",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "How would the toys have felt if nobody had bought them?",
+  "ans": "They would feel sad and bored.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_05_024",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_3m",
+  "q": "Write three sentences about your favourite toy.",
+  "ans": "(Accept any suitable answer)",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_025",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_3m",
+  "q": "Imagine you enter a toy shop. Which toy would you buy and why?",
+  "ans": "(Accept any suitable answer)",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_026",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_3m",
+  "q": "Draw your favourite toy and write three describing words for it.",
+  "ans": "(Students draw their favourite toy and writes about it.)",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_027",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_3m",
+  "q": "Name the toys in the toy shop.",
+  "ans": "Toy kitten, snakes and ladders, toy elephant, toy train, toy aeroplane, toy phone, spinning top , dancing doll and talking doll.",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_028",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_3m",
+  "q": "How do you feel when someone buys or gives a toy to you?",
+  "ans": "I feel happy , excited and thankful.",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_05_029",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_3m",
+  "q": "What types of toys were there in the toy shop?",
+  "ans": "There were many toys like wooden toys , soft toys, board games, bats and balls and many others.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_030",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "Who said this?\n“ It would be so nice if they pick me up.”",
+  "ans": "Talking doll said this.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_031",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "Who said this?\n“ I would be happy if they choose me.”",
+  "ans": "Toy elephant said this.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_032",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "Who said this?\n“ Namaste! How may I help you?”",
+  "ans": "Toy shop keeper said this.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_033",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "Who said this?\n“ Namaste! I want to buy a toy for my son.”",
+  "ans": "A woman said this.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_034",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "Who said this?\n“ Aayi ! I want that Vande Bharat train.”",
+  "ans": "The little boy said this.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_035",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "Who said this?\n“ Zooooooooooom !Friends! I think they would like to fly me.”",
+  "ans": "Toy aeroplane said this.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_036",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "Who said this?\n“ Trin ____ Trin ____ .! I think they would like to play with me.”",
+  "ans": "Toy phone said this.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_037",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "Who said this?\n“ Wow! I like this toy elephant.”",
+  "ans": "The girl with long hair said this.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_038",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "Who said this?\n“ I will take this spinning top.”",
+  "ans": "A boy with red cap said this.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_039",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "Who said this?\n“I like these cute dancing dolls.”",
+  "ans": "A boy with blue shirt said this.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_040",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "la_4m",
+  "q": "Read the passage and answer the questions\nRani went to a toy shop with her father. She saw many toys on the shelves. She liked a\ntalking doll. Her younger brother chose a toy train. Both children were happy when their father\nbought the toys.\n1. Who went to the toy shop?\nA) Rani and her father\nB) Rani and her teacher\nC) Rani and her friend\nD) Rani and her mother\n2. Which toy did Rani like?\nA) Ball\nB) Kite\nC) Talking doll\nD) Top\n3. What did her brother choose?\nA) Train\nB) Doll\nC) Bat\nD) Marbles\n4. Why were the children happy?",
+  "ans": "1-A, 2-C, 3-A, 4- When their father bought the toys.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_041",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "la_4m",
+  "q": "Read the passage and answer the questions\nA toy shop had many colourful toys. Some children bought marbles, spinning tops and\ndolls. The toys felt excited whenever customers came into the shop. At the end of the day,\nmany toys found new homes.\n1. What kind of toys were in the shop?\nA) Colourful toys\nB) Broken toys\nC) Wooden tables\nD) Books\n2. Name one toy bought by the children.\nA) Marbles\nB) Notebook\nC) Pencil\nD) Bag\n3. How did the toys feel when customers arrived?\nA) Sad\nB) Excited\nC) Angry\nD) Sleepy\n4. Why did the toys want customers to buy them?",
+  "ans": "1-A, 2-A, 3-B, 4- To find new homes.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_05_042",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "la_4m",
+  "q": "Look at picture and frame your own story:",
+  "ans": "Mother bird lived with its baby. One day the baby bird wanted to fly a kite. Mother bird looked around for things to make a kite and bought onion peel from onions, thread from the web , gum from rubber tree , twig from a coconut tree. Mother made a kite and flew it with her baby up in the sky. (Students look at the picture and frame their own story)",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ",
+  "img": "images/en3_p049-018.jpg"
+ },
+ {
+  "id": "q_3_engbi_05_043",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "Why should we share our toys with our friends instead of playing alone?",
+  "ans": "Sharing toys brings joy, helps us make new friends, and teaches us kindness and togetherness.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_05_044",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "If a toy breaks while playing, what should you do instead of throwing it away immediately?",
+  "ans": "We should inform an adult, try to fix or glue it, or recycle it safely instead of throwing it away.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_05_045",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "Why is it important to put your toys back in their proper place after playing?",
+  "ans": "Keeping toys in their place prevents accidents, keeps the room clean, and stops the toys from getting lost or damaged.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_05_046",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "How are electronic toys different from board games like Snakes and Ladders?",
+  "ans": "Electronic toys run on batteries and are usually played individually, while board games require strategy and are played together with friends or family.",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_05_047",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "Imagine a toy could talk in real life. What would you ask your favourite toy?",
+  "ans": "I would ask my toy what it does when I am asleep and where it would like to travel with me.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_05_048",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "Why did the toys in the shop feel excited when children entered the shop?",
+  "ans": "They were excited because every new visitor brought the hope of being bought and taken to a loving home.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_05_049",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "Write two safety rules you should keep in mind while playing with small toys or marbles.",
+  "ans": "Do not put small marbles or toy parts in your mouth. Keep small toys off the floor so nobody steps on them and slips.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_05_050",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "If you have old toys that you do not play with anymore, what is the best thing to do with them?",
+  "ans": "The best thing is to donate old, good-condition toys to needy children so they can bring joy to someone else.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_05_051",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "How does buying a board game help children play together with their family?",
+  "ans": "Board games encourage family members to sit together, talk, laugh, and spend quality time away from screens.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_05_052",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. Talking Toys",
+  "type": "sa_2m",
+  "q": "Categorize these toys into Indoor Games and Outdoor/Vehicle Toys:\nChess, Toy Aeroplane, Ludo, Toy Train.",
+  "ans": "Indoor Games: Chess, Ludo Outdoor/Vehicle Toys: Toy Aeroplane, Toy Train",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_06_001",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Where did Meena go to play with paper boats?",
+    "options": [
+     "Pond",
+     "River",
+     "Stream",
+     "Well"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What did Meena put into the water?",
+    "options": [
+     "Leaves",
+     "Paper boats",
+     "Flowers",
+     "Sticks"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "How did Meena feel when the boats sailed down the stream?",
+    "options": [
+     "Sad",
+     "Angry",
+     "Delighted",
+     "Scared"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Who was pushing the paper boats into the water?",
+    "options": [
+     "A girl",
+     "A man",
+     "A naughty boy",
+     "A teacher"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Why was Meena angry?",
+    "options": [
+     "Her boats got wet",
+     "The boy overturned her boats",
+     "She lost her paper",
+     "She fell down"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Stream\n2. Paper boats\n3. Delighted\n4. A naughty boy\n5. The boy overturned her boats",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_06_002",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "What did the boy say when Meena asked why he was overturning the boats?",
+    "options": [
+     "I was helping you",
+     "Because it is fun",
+     "I was cleaning them",
+     "I was racing them"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Why couldn't the boy make paper boats?",
+    "options": [
+     "He had no paper",
+     "He was busy",
+     "He did not know how to fold them",
+     "He did not like boats"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What kind of paper did Meena use?",
+    "options": [
+     "White paper only",
+     "Newspaper",
+     "Coloured paper of different sizes",
+     "Brown paper"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What did Meena do after the boy asked for help?",
+    "options": [
+     "Ignored him",
+     "Complained to others",
+     "Taught him to make boats",
+     "Went home"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What is the main message of the story?",
+    "options": [
+     "Always play alone",
+     "Sharing and helping others is good",
+     "Do not make paper boats",
+     "Streams are dangerous"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Because it is fun\n2. He did not know how to fold them\n3. Coloured paper of different sizes\n4. Taught him to make boats\n5. Sharing and helping others is good",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_06_003",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. Meena walked towards the stream near the ____ bridge.\n2. The paper boats sailed down the stream ____ .\n3. Meena saw a ____ boy near the stream.\n4. The boy did not know how to ____ the paper.\n5. Soon a few paper ____ were ready.",
+  "ans": "1. Bamboo\n2. Swiftly\n3. Naughty\n4. Fold\n5. Boats",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_06_004",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "q": "Fill in the Blanks\n1. The boy was ____ the paper boats.\n2. ____ stared at the boy angrily.\n3. Meena took out coloured papers of different sizes to make a ____ .\n4. Meena gently put her boats in the ____ .\n5. The ____ sailed down the stream.",
+  "ans": "1. Overturning\n2. Meena\n3. Boat\n4. Stream\n5. Boats",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_06_005",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Meena was playing with paper boats.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The boy carefully protected the boats.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The boy did not know how to make paper boats.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Meena helped the boy make boats.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Both children enjoyed watching the boats sail.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. False\n3. True\n4. True\n5. True",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_06_006",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The boy thought it was fun to overturn paper boats.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Meena ran home to complain about the boy.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Meena had only white paper.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. False\n3. False",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_06_007",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks using ‘He’ or ‘She’\n1. Raja has a top. ____ plays with it every day.\n2. Rani likes to play outside. ____ likes flying kites.\n3. Sahil has a toy phone . ____ plays with it every day.\n4. Durga is five years old. ____ is going to school.\n5. Ranjith goes to school regularly. ____ likes reading stories.",
+  "ans": "1. He\n2. She\n3. He\n4. She\n5. He",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_06_008",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "q": "Look at the picture and choose the correct word from the bracket\n1. The bat is ____ ( on / under ) the bed.\n2. The bag is ____ (in / on)the chair.\n3. The ball is ____ (in / under) the box.\n4. The car is ____ ( in /under ) the table.\n5. The books are ____ ( in /on ) the shelves.",
+  "ans": "1. On\n2. On\n3. In\n4. Under\n5. In",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ",
+  "img": "images/en3_p054-022.jpg"
+ },
+ {
+  "id": "q_3_engbi_06_009",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "q": "Look at the picture and choose the correct word from the bracket\n1. The cap is ____ ( on / under) the bed.\n2. The pillow is ____ ( in /on ) the bed.\n3. The toy fish is ____ ( in /on ) the floor.",
+  "ans": "1. On\n2. On\n3. on",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ",
+  "img": "images/en3_p054-022.jpg"
+ },
+ {
+  "id": "q_3_engbi_06_010",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "q": "Use punctuations wherever necessary\n1. meena walked towards the stream ____\n2. raju goes to school everyday ____\n3. “why are you over turning the paper boats” ____\n4. i like to play with bat ball and dice ____\n5. can you help me ____",
+  "ans": "1. Meena walked towards the stream .\n2. Raju goes to school every day .\n3. “ Why are you overturning the paper boats?”\n4. I like to play with bat , ball and dice .\n5. Can you help me ?",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_06_011",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "q": "Write the synonyms of\n1. Delighted ?\n2. Several ?\n3. Overturning ?\n4. Stream ?\n5. Watched ?",
+  "ans": "1. Happy\n2. Many\n3. Turning over\n4. A small river/ flow of water\n5. Looked at / saw",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_06_012",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "q": "Make a sentence of your own\n1. Delighted ?\n2. Several ?\n3. Overturning ?\n4. Stream ?\n5. Watched ?",
+  "ans": "1. I was delighted to see my friend.\n2. Several children played in the park.\n3. The strong wind overturned the umbrella.\n4. We saw fish in the stream.\n5. We watched a cartoon on TV.",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_06_013",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "q": "Write the past tense form of the verb given in the bracket\n1. Meena ____ ( take) out coloured paper.\n2. Boats ____ (float) down the stream.\n3. Meena ____ (walk) towards the stream.\n4. Meena ____ (stare) at the boy angrily.\n5. Meena ____ (bend) to put a paper boat in the water.",
+  "ans": "1. Took\n2. Floated\n3. Walked\n4. Stared\n5. Bent",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_06_014",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "q": "Write the past tense form of the verb given in the bracket\n1. The boy ____ (watch) carefully.\n2. The boats ____ (sail) down the stream.\n3. Both ____ ( enjoy) watching the boats.",
+  "ans": "1. Watched\n2. Sailed\n3. Enjoyed",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_06_015",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "q": "Give one word for the following\n1. A round object that’s spins on a needle ?\n2. An object used to hit a ball. ?\n3. A round glass ball used for playing. ?\n4. A game played using a ball and your foot. ?\n5. A round object used to play. ?",
+  "ans": "1. Top\n2. Bat\n3. Marble\n4. Football\n5. Ball",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_06_016",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "q": "Give one word for the following\n1. A seat tied by ropes and which moves front and back. ?",
+  "ans": "1. Swing",
+  "marks": 1,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_06_017",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "q": "Write antonyms for\n1. Swiftly X ?\n2. Down ____ X\n3. Near ____ X\n4. Little ____ X\n5. Angry ____ X",
+  "ans": "1. Slowly\n2. Up\n3. Far\n4. Big\n5. Calm",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_06_018",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "q": "Write antonyms for\n1. Delighted X ?\n2. Stop ____ X\n3. Different X ?\n4. Gently ____ X",
+  "ans": "1. Disappointed\n2. Start\n3. Similar\n4. Roughly",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_06_019",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a sentence\n1. What was Meena playing with?\n2. Where did Meena put the paper boats?\n3. Who overturned the paper boats?\n4. What did the boy want to learn?\n5. What was near the stream?",
+  "ans": "1. Paper boats\n2. Stream\n3. Naughty boy\n4. To make boat.\n5. Bamboo bridge",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_06_020",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "q": "Answer the following in a word or a sentence\n1. Why did Meena shout \"Stop\"?\n2. What did Meena use to make boats?\n3. What did both children enjoy watching?\n4. Meena was angry . Why?\n5. How did Meena help the boy?",
+  "ans": "1. Because the boy was pushing the boats into the water.\n2. Coloured paper of different sizes.\n3. Boats sailing down the stream.\n4. Because the boy was overturning the paper boats.\n5. She taught him how to make boats.",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_06_021",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "sa_2m",
+  "q": "Why was Meena delighted at the beginning of the story?",
+  "ans": "Meena was delighted because she saw her boats sailing down the stream swiftly.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_06_022",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "sa_2m",
+  "q": "What did the boy say after thinking for a minute?",
+  "ans": "The boy said , “ I will not do it again, but I also want to play. Can you help me?”",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_06_023",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "sa_2m",
+  "q": "How did Meena teach the boy to make paper boats?",
+  "ans": "Meena took out coloured paper of different sizes and showed the boy how to fold and re-fold the paper to make a boat.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_06_024",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "sa_2m",
+  "q": "What other things can be made from paper? .",
+  "ans": "Flowers, birds, frog, table, star, dice ....... (Accept any suitable answer)",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_06_025",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "sa_3m",
+  "q": "Describe how Meena and the boy became friends.",
+  "ans": "Meena taught the boy to make boats. Soon they made many boats together and sailed them down the stream and became friends.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_06_026",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "sa_3m",
+  "q": "What lesson do you learn from Meena's behaviour?",
+  "ans": "To be kind, helpful and work together.",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_06_027",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "sa_3m",
+  "q": "What would have happened if Meena had refused to help the boy?",
+  "ans": "The boy would continue to disturb her and would not have learned how to make a boat.",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_06_028",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "sa_3m",
+  "q": "Write three qualities of Meena that you like.",
+  "ans": "Kind , helpful and working together.",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_06_029",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "sa_3m",
+  "q": "Imagine you are Meena. What would you say to the boy when he overturned your boats? .",
+  "ans": "I would scold him…….(Accept any suitable answer)",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_06_030",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "sa_3m",
+  "q": "What should you do if someone spoils your game?",
+  "ans": "I would complain to my parents/ teachers ….. (Accept any suitable answer)",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_06_031",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "la_4m",
+  "q": "Read the passage and answer the question\nRiya loved making paper boats. One day she floated them in a small stream. A boy\naccidentally stepped on one boat. Riya was upset, but the boy said sorry. Then they made more\nboats together and enjoyed playing.\n1. What did Riya like making?\nA) Kites\nB) Paper boats\nC) Dolls\nD) Balls\n2. Where did she float the boats?\nA) Pond\nB) Bucket\nC) Stream\nD) Well\n3. Why was Riya upset?\nA) She lost her paper\nB) A boat was stepped on\nC) It rained\nD) She fell\n4. What did the boy do after Riya became upset?",
+  "ans": "1 -B 2.-C , 3-B , 4. The boy said sorry.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_06_032",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "la_4m",
+  "q": "Read the passage and answer the question\nChildren often enjoy making things from paper. They can make boats, flowers, birds and\ngreeting cards. Working together helps children learn new skills and enjoy their time. Helping\nfriends makes everyone happy.\n1. What can children make from paper?\nA) Boats and flowers\nB) Cars and buses\nC) Tables and chairs\nD) Roads\n2. What helps children learn new skills?\nA) Sleeping\nB) Working together\nC) Watching television\nD) Fighting\n3. Helping friends makes everyone ____ .\nA) sad\nB) angry\nC) happy\nD) tired\n4. What helps children learn new skills?",
+  "ans": "1-A, 2-B, 3- C, 4. To work together.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_06_033",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "la_4m",
+  "q": "Look at the picture and write few lines using the following clues\n( park, children, playing, see-saw, swings, slide, enjoying, happy )",
+  "ans": "The children are playing in the park. They are very happy. There is a see- saw , swings and slide in the park. All are enjoying in the park.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ",
+  "img": "images/en3_p058-023.jpg"
+ },
+ {
+  "id": "q_3_engbi_06_034",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "la_4m",
+  "q": "Look at the picture and write few lines using the following clues\n( School, children, teacher , English , classroom, happy , board )",
+  "ans": "The teacher is teaching in the classroom. Few English sentences are written on the board. Children are happy to come to school.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ",
+  "img": "images/en3_p058-024.jpg"
+ },
+ {
+  "id": "q_3_engbi_06_035",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "sa_2m",
+  "q": "Why did the boy overturn Meena's boats at the beginning of the story instead of making his own?\n A) He wanted to start a fight with Meena\n B) He was hiding the fact that he didn't know how to fold paper boats\n C) He thought the boats were blocking the flow of the stream\n D) He wanted to clean the bottom of the paper boats",
+  "ans": "B) He was hiding the fact that he didn't know how to fold paper boats",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_06_036",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "sa_2m",
+  "q": "Why did Meena choose to teach the boy how to make paper boats instead of walking away or shouting\nat him? What does this tell us about her character?",
+  "ans": "Meena chose to teach the boy because she realized he didn't know how to make paper boats himself. Instead of being angry, she wanted to share the joy of making boats together. This shows that Meena is kind, patient, understanding, and forgiving.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_06_037",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "sa_2m",
+  "q": "If the boy had continued overturning the boats even after Meena offered to teach him, how should\nMeena have handled the situation peacefully?",
+  "ans": "If the boy continued overturning the boats, Meena should have calmly asked him to stop and explained how much effort went into making them. If he still didn't listen, she should have stepped away peacefully or sought help from an elder or teacher instead of fighting.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_06_038",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "sa_2m",
+  "q": "Compare how Meena felt when her boats were being overturned versus how she felt when she watched\nthe boats sail together with the boy. Why did her feelings change so completely?",
+  "ans": "At first, Meena felt angry and sad because her hard work was being ruined by the boy. Later, she felt delighted watching the boats sail together with him. Her feelings changed because she transformed a conflict into a friendship by sharing her skill and playing together.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_06_039",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "sa_2m",
+  "q": "\"A paper boat cannot sail forever on a stream, but the memory of playing together stays.\" Explain what\nthis line means in your own words.",
+  "ans": "Answer: This line means that physical toys like paper boats are temporary and will eventually sink or drift away, but the happiness and friendship built while playing stay in our hearts forever. Material things don't last, but good memories and relationships do.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_06_040",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "sa_2m",
+  "q": "Imagine you are the paper boat sailing down the stream. Describe three things you see along the\nriverbanks and how you feel as you float away from Meena and the boy.",
+  "ans": "As I float down the stream, I see tall green trees swaying in the wind, small colourful pebbles at the riverbed, and green frogs resting on lily pads along the banks. I feel proud and happy as I sail away because I was created with love and brought two children together as friends.",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_06_041",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "sa_2m",
+  "q": "Read the passage and answer the given questions.\nKabir brought a set of new watercolour paints to school. During art class, Sam accidentally spilled water on\nKabir's drawing, ruining the paper. Kabir was furious and wanted to tear Sam's picture in revenge. However,\nwhen Kabir looked closely, he saw Sam was crying and holding a torn paintbrush because he didn't have\ngood supplies. Kabir paused, wiped his desk, and offered to share his paints with Sam so they could work\ntogether.\n1.What was Kabir's immediate reaction when his picture was ruined?\no A) He laughed\no B) He wanted to tear Sam's picture\no C) He complained to the teacher\no D) He went home\n2.Why was Sam crying?\no A) He was scared of the teacher\no B) He didn't want to paint\no C) He felt bad about the accident and had broken supplies\no D) He lost his school bag\n3.How is Kabir's behaviour similar to Meena's behaviour in the story Paper Boats?\n4.What would have happened to their friendship if Kabir had taken revenge instead of sharing?",
+  "ans": "1. B) He wanted to tear Sam's picture 2. C) He felt bad about the accident and had broken supplies 3. Both Kabir and Meena initially felt angry when their work was spoiled, but instead of taking revenge, both showed empathy when they noticed the other person's difficulty and chose to help and share instead. 4. Answer: If Kabir had taken revenge, Sam would have felt hurt and angry, leading to a fight. They would have become enemies instead of friends, and both would have stayed unhappy.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_engbi_06_042",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Meena",
+    "word": "Paper boats"
+   },
+   {
+    "a": "Stream",
+    "word": "Boats sailed"
+   },
+   {
+    "a": "Naughty boy",
+    "word": "Overturned boats"
+   },
+   {
+    "a": "Coloured paper",
+    "word": "Different sizes"
+   },
+   {
+    "a": "Children",
+    "word": "Enjoyed watching boats"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → Paper boats | (2) → Boats sailed | (3) → Overturned boats | (4) → Different sizes | (5) → Enjoyed watching boats",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_engbi_06_043",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "q": "Make compound words by joining words from the box (paper, bow, text, toy, boat, ball, shop, book, rain, fish, basket, star)\n1. paper + ____ ?\n2. rain + ____ ?\n3. text + ____ ?\n4. toy + ____ ?\n5. basket + ____ ?\n6. star + ____ ?",
+  "ans": "1. paper + boat = paper boat\n2. rain + bow = rainbow\n3. text + book = textbook\n4. toy + shop = toyshop\n5. basket + ball = basketball\n6. star + fish = starfish",
+  "marks": 6,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_engbi_06_044",
+  "grade": "3",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. Paper Boats",
+  "type": "vsa_1m",
+  "img": "images/en3_l6_boats.jpg",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The girl is sailing paper boats.",
+    "options": [
+     "Picture 1",
+     "Picture 2",
+     "Picture 3",
+     "Picture 4"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "There is a stream. The stream is full of paper boats.",
+    "options": [
+     "Picture 1",
+     "Picture 2",
+     "Picture 3",
+     "Picture 4"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Read the sentences and choose the correct picture",
+  "ans": "1. Picture 1\n2. Picture 3",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ }
+]
