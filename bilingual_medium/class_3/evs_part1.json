@@ -1,0 +1,2216 @@
+[
+ {
+  "id": "q_3_evsbi_01_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. ತೋಟದಲ್ಲಿ ಒಂದು ದಿನ (A Day in the Garden)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which of these is the largest aquatic animal? / ಇವುಗಳಲ್ಲಿ ದೊಡ್ಡ ಗಾತ್ರದ ಜಲಚರ ಯಾವುದು?",
+    "options": [
+     "Fish / ಮೀನು",
+     "Blue whale / ನೀಲಿ ತಿಮಿಂಗಿಲ",
+     "Crab / ಏಡಿ",
+     "Starfish / ನಕ್ಷತ್ರ ಮೀನು"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Which bird has a green colour? / ಹಸಿರು ಮೈಬಣ್ಣವುಳ್ಳ ಪಕ್ಷಿ ಯಾವುದು?",
+    "options": [
+     "Crow / ಕಾಗೆ",
+     "Sparrow / ಗುಬ್ಬಿ",
+     "Parrot / ಗಿಳಿ",
+     "Stork / ಕೊಕ್ಕರೆ"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Even though we do not keep pets, the animal that lives in our homes is ____ / ನಾವು ಸಾಕದೆ ಇದ್ದರೂ ಮನೆಗಳಲ್ಲಿ ವಾಸಿಸುವ ಪ್ರಾಣಿ ____",
+    "options": [
+     "Cat / ಬೆಕ್ಕು",
+     "Sheep / ಕುರಿ",
+     "Cow / ಹಸು",
+     "Lizard / ಹಲ್ಲಿ"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "The eagle's food is ____ / ಹದ್ದಿನ ಆಹಾರ ____",
+    "options": [
+     "Fruits / ಹಣ್ಣುಗಳು",
+     "Grains / ಕಾಳುಗಳು",
+     "Meat / ಮಾಂಸ",
+     "Grass / ಹುಲ್ಲು"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "The bird that builds a beautiful nest is ____ / ಸುಂದರವಾದ ಗೂಡನ್ನು ಕಟ್ಟುವ ಪಕ್ಷಿ ____",
+    "options": [
+     "Weaver bird / ಗೀಜಗ",
+     "Duck / ಬಾತುಕೋಳಿ",
+     "Owl / ಗೂಬೆ",
+     "Cuckoo / ಕೋಗಿಲೆ"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it / ಸರಿಯಾದ ಉತ್ತರಕ್ಕೆ ಸುತ್ತು ಹಾಕಿ",
+  "ans": "1. Blue whale / ನೀಲಿ ತಿಮಿಂಗಿಲ\n2. Parrot / ಗಿಳಿ\n3. Lizard / ಹಲ್ಲಿ\n4. Meat / ಮಾಂಸ\n5. Weaver bird / ಗೀಜಗ",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_01_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. ತೋಟದಲ್ಲಿ ಒಂದು ದಿನ (A Day in the Garden)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which of the following has the most legs? / ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದಕ್ಕೆ ಹೆಚ್ಚು ಕಾಲುಗಳಿರುತ್ತವೆ?",
+    "options": [
+     "Crab / ಏಡಿ",
+     "Rat / ಇಲಿ",
+     "Shrimp / ಸೀಗಡಿ",
+     "Centipede / ಝರಿ (ಶತಪದಿ)"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "A cuckoo is a ____ bird. / ಕೋಗಿಲೆ ಒಂದು ____ ಪಕ್ಷಿ.",
+    "options": [
+     "fast flying / ವೇಗವಾಗಿ ಹಾರುವ",
+     "melodious / ಇಂಪಾಗಿ ಕೂಗುವ",
+     "very large / ಬಹು ದೊಡ್ಡ",
+     "flightless / ಹಾರಲಾರದ"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The frog lives ____ / ಕಪ್ಪೆ ವಾಸ ಮಾಡುವ ಜಾಗ ____",
+    "options": [
+     "in water / ನೀರಿನಲ್ಲಿ",
+     "on land / ನೆಲದ ಮೇಲೆ",
+     "both in water and on land / ನೀರು ಮತ್ತು ನೆಲ ಎರಡರಲ್ಲೂ",
+     "on a tree / ಮರದ ಮೇಲೆ"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Example of an omnivore / ಮಿಶ್ರಾಹಾರಿ ಪ್ರಾಣಿಗೆ ಉದಾಹರಣೆ",
+    "options": [
+     "Dog / ನಾಯಿ",
+     "Elephant / ಆನೆ",
+     "Lion / ಸಿಂಹ",
+     "Sheep / ಕುರಿ"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it / ಸರಿಯಾದ ಉತ್ತರಕ್ಕೆ ಸುತ್ತು ಹಾಕಿ",
+  "ans": "1. Centipede / ಝರಿ (ಶತಪದಿ)\n2. melodious / ಇಂಪಾಗಿ ಕೂಗುವ\n3. both in water and on land / ನೀರು ಮತ್ತು ನೆಲ ಎರಡರಲ್ಲೂ\n4. Dog / ನಾಯಿ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_01_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. ತೋಟದಲ್ಲಿ ಒಂದು ದಿನ (A Day in the Garden)",
+  "type": "vsa_1m",
+  "q": "Identify the relationship and answer / ಸಂಬಂಧ ಗುರುತಿಸಿ ಉತ್ತರಿಸಿ\n1. Goat : walks :: Frog : ____ / ಮೇಕೆ : ನಡೆಯುತ್ತದೆ :: ಕಪ್ಪೆ : ____ ?\n2. Snake : slithers :: Fish : ____ / ಹಾವು : ಹರಿದಾಡುತ್ತದೆ :: ಮೀನು : ____ ?\n3. Horse : stable :: Lion : ____ / ಕುದುರೆ : ಲಾಯ :: ಸಿಂಹ : ____ ?\n4. Tiger : roars :: Elephant : ____ / ಹುಲಿ : ಘರ್ಜಿಸುತ್ತದೆ :: ಆನೆ : ____ ?\n5. Elephant : big animal :: Rat : ____ / ಆನೆ : ದೊಡ್ಡ ಪ್ರಾಣಿ :: ಇಲಿ : ____ ?\n6. Fast movement : cheetah :: Slow movement : ____ / ವೇಗ ಚಲನೆ : ಚಿರತೆ :: ನಿಧಾನ ಚಲನೆ : ____ ?",
+  "ans": "1. hops (jumps) / ಕುಪ್ಪಳಿಸುತ್ತದೆ (ನೆಗೆಯುತ್ತದೆ)\n2. swims / ಈಜುತ್ತದೆ\n3. cave (den) / ಗುಹೆ\n4. trumpets / ಘೀಳಿಡುತ್ತದೆ\n5. small animal / ಚಿಕ್ಕ ಪ್ರಾಣಿ\n6. tortoise / ಆಮೆ",
+  "marks": 6,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_01_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. ತೋಟದಲ್ಲಿ ಒಂದು ದಿನ (A Day in the Garden)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Birds / ಪಕ್ಷಿಗಳು",
+    "word": "chirp / ಕಲರವ"
+   },
+   {
+    "a": "Duck / ಬಾತುಕೋಳಿ",
+    "word": "quack / ಕ್ವಾಕ್"
+   },
+   {
+    "a": "Cow / ಹಸು",
+    "word": "moo / ಅಂಬಾ"
+   },
+   {
+    "a": "Cat / ಬೆಕ್ಕು",
+    "word": "mew / ಮಿಯಾಂವ್"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → chirp / ಕಲರವ | (2) → quack / ಕ್ವಾಕ್ | (3) → moo / ಅಂಬಾ | (4) → mew / ಮಿಯಾಂವ್",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_01_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. ತೋಟದಲ್ಲಿ ಒಂದು ದಿನ (A Day in the Garden)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. Cockroaches, lizards and houseflies are called ____ (insects / animals / birds) / ಜಿರಳೆ, ಸೊಳ್ಳೆ, ಮತ್ತು ಹಲ್ಲಿಗಳನ್ನು ____ ಎಂದು ಕರೆಯುತ್ತಾರೆ (ಕೀಟಗಳು / ಪ್ರಾಣಿಗಳು / ಪಕ್ಷಿಗಳು) ?\n2. Starfish, jellyfish and whale are ____ animals (aquatic / terrestrial) / ನಕ್ಷತ್ರಮೀನು, ಲೋಳೆಮೀನು ಮತ್ತು ತಿಮಿಂಗಿಲ ____ ಪ್ರಾಣಿಗಳು (ಜಲಚರ / ಭೂಚರ) ?\n3. Animals that eat both plants and animals are called ____ (herbivores / omnivores) / ಸಸ್ಯ ಹಾಗೂ ಪ್ರಾಣಿಗಳು ಎರಡನ್ನೂ ತಿನ್ನುವ ಪ್ರಾಣಿಗಳನ್ನು ____ ಎನ್ನುವರು (ಸಸ್ಯಾಹಾರಿಗಳು / ಮಿಶ್ರಾಹಾರಿಗಳು) ?",
+  "ans": "1. insects / ಕೀಟಗಳು\n2. aquatic / ಜಲಚರ\n3. omnivores / ಮಿಶ್ರಾಹಾರಿಗಳು",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_01_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. ತೋಟದಲ್ಲಿ ಒಂದು ದಿನ (A Day in the Garden)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 38,
+  "q": "What are herbivorous animals? Give two examples. / ಸಸ್ಯಹಾರಿ ಪ್ರಾಣಿಗಳೆಂದರೇನು? ಎರಡು ಉದಾಹರಣೆ ಕೊಡಿ.",
+  "ans": "Animals that eat only plant food like grass, grains, fruits and vegetables are herbivores. Examples: deer, cow. / ಹುಲ್ಲು, ಕಾಳು, ಹಣ್ಣು, ತರಕಾರಿಯಂತಹ ಸಸ್ಯಗಳಿಂದ ಸಿಗುವ ಆಹಾರವನ್ನು ಮಾತ್ರ ತಿನ್ನುವ ಪ್ರಾಣಿಗಳು ಸಸ್ಯಾಹಾರಿ ಪ್ರಾಣಿಗಳು. ಉದಾ: ಜಿಂಕೆ, ಹಸು.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_01_007",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. ತೋಟದಲ್ಲಿ ಒಂದು ದಿನ (A Day in the Garden)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 38,
+  "q": "How can you help birds in the summer? / ಬೇಸಿಗೆ ಕಾಲದಲ್ಲಿ ಪಕ್ಷಿಗಳಿಗೆ ನೀನು ಹೇಗೆ ಸಹಾಯ ಮಾಡಬಲ್ಲೆ?",
+  "ans": "I will keep water and grains in a bowl on the roof for the birds, and make a small shade (house) for them with cardboard. / ನಾನು ಮನೆಯ ಮೇಲೆ ಪಕ್ಷಿಗಳಿಗಾಗಿ ಬಟ್ಟಲಿನಲ್ಲಿ ನೀರು ಮತ್ತು ಕಾಳುಗಳನ್ನು ಇಡುವೆ. ರಟ್ಟಿನಿಂದ ಮನೆ ಮಾಡಿ ನೆರಳಾಗುವಂತೆ ಸಹಾಯ ಮಾಡುವೆ.",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_01_008",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. ತೋಟದಲ್ಲಿ ಒಂದು ದಿನ (A Day in the Garden)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 38,
+  "q": "Classify into herbivores, carnivores and omnivores: cow, vulture, crow, rabbit, bear, deer, chicken, leopard, lion / ಸಸ್ಯಾಹಾರಿ, ಮಾಂಸಾಹಾರಿ ಹಾಗೂ ಮಿಶ್ರಾಹಾರಿಗಳಾಗಿ ವಿಂಗಡಿಸಿ: ಹಸು, ರಣಹದ್ದು, ಕಾಗೆ, ಮೊಲ, ಕರಡಿ, ಜಿಂಕೆ, ಕೋಳಿ, ಚಿರತೆ, ಸಿಂಹ",
+  "ans": "Herbivores: cow, rabbit, deer; Carnivores: vulture, leopard, lion; Omnivores: crow, bear, chicken / ಸಸ್ಯಾಹಾರಿ: ಹಸು, ಮೊಲ, ಜಿಂಕೆ; ಮಾಂಸಾಹಾರಿ: ರಣಹದ್ದು, ಚಿರತೆ, ಸಿಂಹ; ಮಿಶ್ರಾಹಾರಿ: ಕಾಗೆ, ಕರಡಿ, ಕೋಳಿ",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_evsbi_02_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಹಸಿರು ಸಂಪತ್ತು (Green Wealth)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "What colour are plant leaves usually? / ಸಸ್ಯದ ಎಲೆಗಳು ಸಾಮಾನ್ಯವಾಗಿ ಯಾವ ಬಣ್ಣದಲ್ಲಿರುತ್ತವೆ?",
+    "options": [
+     "White / ಬಿಳಿ",
+     "Green / ಹಸಿರು",
+     "Black / ಕಪ್ಪು",
+     "Blue / ನೀಲಿ"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What type of plant is the coconut? / ತೆಂಗು ಯಾವ ವಿಧದ ಸಸ್ಯವರ್ಗಕ್ಕೆ ಸೇರುತ್ತದೆ?",
+    "options": [
+     "Vine / ಬಳ್ಳಿ",
+     "Bush / ಪೊದೆ",
+     "Tree / ಮರ",
+     "Herb / ಗಿಡ-ಮೂಲಿಕೆ"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Which of the following fruits grows on a vine? / ಕೆಳಗಿನ ಯಾವ ಹಣ್ಣು ಬಳ್ಳಿಯಲ್ಲಿ ಬೆಳೆಯುತ್ತದೆ?",
+    "options": [
+     "Mango / ಮಾವು",
+     "Guava / ಪೇರಲೆ",
+     "Jackfruit / ಹಲಸು",
+     "Watermelon / ಕಲ್ಲಂಗಡಿ"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "What colour is a ripe banana? / ಹಣ್ಣಾದ ಬಾಳೆಹಣ್ಣಿನ ಬಣ್ಣ ಯಾವುದು?",
+    "options": [
+     "Yellow / ಹಳದಿ",
+     "Red / ಕೆಂಪು",
+     "Green / ಹಸಿರು",
+     "White / ಬಿಳಿ"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it / ಸರಿಯಾದ ಉತ್ತರಕ್ಕೆ ಸುತ್ತು ಹಾಕಿ",
+  "ans": "1. Green / ಹಸಿರು\n2. Tree / ಮರ\n3. Watermelon / ಕಲ್ಲಂಗಡಿ\n4. Yellow / ಹಳದಿ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_02_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಹಸಿರು ಸಂಪತ್ತು (Green Wealth)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which plant grows in water? / ನೀರಿನಲ್ಲಿ ಬೆಳೆಯುವ ಸಸ್ಯ ಯಾವುದು?",
+    "options": [
+     "Rose / ಗುಲಾಬಿ",
+     "Lotus / ತಾವರೆ",
+     "Jasmine / ಮಲ್ಲಿಗೆ",
+     "Marigold / ಚೆಂಡುಹೂವು"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "A plant that grows tall with a very thick and hard stem is ____ / ಕಾಂಡಗಳು ತುಂಬಾ ದಪ್ಪ ಮತ್ತು ಗಟ್ಟಿಯಾಗಿದ್ದು ಎತ್ತರವಾಗಿ ಬೆಳೆಯುವ ಸಸ್ಯ ____",
+    "options": [
+     "Bush / ಪೊದೆ",
+     "Vine / ಬಳ್ಳಿ",
+     "Tree / ಮರ",
+     "Herb / ಮೂಲಿಕೆ"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Which group of plants has long leaves? / ಉದ್ದವಾದ ಎಲೆಗಳುಳ್ಳ ಸಸ್ಯದ ಗುಂಪು ಯಾವುದು?",
+    "options": [
+     "Lotus - grass / ತಾವರೆ - ಹುಲ್ಲು",
+     "Neem - rose / ಬೇವು - ಗುಲಾಬಿ",
+     "Banana - chrysanthemum / ಬಾಳೆ - ಸೇವಂತಿಗೆ",
+     "Sugarcane - maize / ಕಬ್ಬು - ಜೋಳ"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "Which part of the curry leaf plant do we use for cooking? / ಕರಿಬೇವಿನ ಸಸ್ಯದ ಯಾವ ಭಾಗವನ್ನು ನಾವು ಅಡುಗೆಗೆ ಬಳಸುತ್ತೇವೆ?",
+    "options": [
+     "Leaf / ಎಲೆ",
+     "Stem / ಕಾಂಡ",
+     "Seed / ಬೀಜ",
+     "Root / ಬೇರು"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it / ಸರಿಯಾದ ಉತ್ತರಕ್ಕೆ ಸುತ್ತು ಹಾಕಿ",
+  "ans": "1. Lotus / ತಾವರೆ\n2. Tree / ಮರ\n3. Sugarcane - maize / ಕಬ್ಬು - ಜೋಳ\n4. Leaf / ಎಲೆ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_02_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಹಸಿರು ಸಂಪತ್ತು (Green Wealth)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Peppercorns / ಕಾಳುಮೆಣಸು",
+    "word": "Malnad (hilly region) / ಮಲೆನಾಡು ಪ್ರದೇಶ"
+   },
+   {
+    "a": "Brinjal / ಬದನೆ",
+    "word": "Herb (small plant) / ಗಿಡ-ಮೂಲಿಕೆ ವರ್ಗ"
+   },
+   {
+    "a": "Banana / ಬಾಳೆ",
+    "word": "Broad, long leaf / ಅಗಲವಾದ ಉದ್ದವಾದ ಎಲೆ"
+   },
+   {
+    "a": "Mint / ಪುದೀನ",
+    "word": "Fragrant leaf / ಸುವಾಸನೆಯುಳ್ಳ ಎಲೆ"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → Malnad (hilly region) / ಮಲೆನಾಡು ಪ್ರದೇಶ | (2) → Herb (small plant) / ಗಿಡ-ಮೂಲಿಕೆ ವರ್ಗ | (3) → Broad, long leaf / ಅಗಲವಾದ ಉದ್ದವಾದ ಎಲೆ | (4) → Fragrant leaf / ಸುವಾಸನೆಯುಳ್ಳ ಎಲೆ",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_02_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಹಸಿರು ಸಂಪತ್ತು (Green Wealth)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Hibiscus plant is a bush (shrub). / ದಾಸವಾಳ ಸಸ್ಯವು ಪೊದೆಗಳ ಜಾತಿಗೆ ಸೇರಿದ ಸಸ್ಯ.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The stems of creepers are hard. / ಬಳ್ಳಿಗಳ ಕಾಂಡವು ಗಟ್ಟಿಯಾಗಿರುತ್ತದೆ.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Flower is the beautiful part of a plant. / ಹೂವು ಸಸ್ಯದ ಸುಂದರವಾದ ಭಾಗ.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False / ಸರಿ ಅಥವಾ ತಪ್ಪು ಗುರುತಿಸಿ",
+  "ans": "1. True / ಸರಿ\n2. False / ತಪ್ಪು\n3. True / ಸರಿ",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_02_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಹಸಿರು ಸಂಪತ್ತು (Green Wealth)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 38,
+  "q": "Classify into shrubs, trees and creepers: pumpkin, hibiscus, peepal, bitter gourd, rose, neem, jasmine, watermelon, banyan, cucumber, curry leaf plant, coconut / ಪೊದೆ, ಮರ ಮತ್ತು ಬಳ್ಳಿಗಳಾಗಿ ವಿಂಗಡಿಸಿ: ಕುಂಬಳ, ದಾಸವಾಳ, ಅರಳಿ, ಹಾಗಲಕಾಯಿ, ಗುಲಾಬಿ, ಬೇವು, ಮಲ್ಲಿಗೆ, ಕಲ್ಲಂಗಡಿ, ಆಲ, ಸೌತೆಕಾಯಿ, ಕರಿಬೇವು, ತೆಂಗು",
+  "ans": "Shrubs: hibiscus, rose, jasmine, curry leaf plant; Trees: banyan, neem, peepal, coconut; Creepers: pumpkin, bitter gourd, watermelon, cucumber / ಪೊದೆ: ದಾಸವಾಳ, ಗುಲಾಬಿ, ಮಲ್ಲಿಗೆ, ಕರಿಬೇವು; ಮರ: ಆಲ, ಬೇವು, ಅರಳಿ, ತೆಂಗು; ಬಳ್ಳಿ: ಕುಂಬಳ, ಹಾಗಲಕಾಯಿ, ಕಲ್ಲಂಗಡಿ, ಸೌತೆಕಾಯಿ",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_evsbi_02_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಹಸಿರು ಸಂಪತ್ತು (Green Wealth)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "How do you use the fallen leaves on the school grounds? / ಶಾಲಾ ಆವರಣದಲ್ಲಿ ಉದುರಿದ ಎಲೆಗಳನ್ನು ನೀನು ಹೇಗೆ ಬಳಸಿಕೊಳ್ಳುವೆ?",
+  "ans": "I will put the fallen leaves in a pit and make compost (manure). / ಉದುರಿದ ಎಲೆಗಳನ್ನು ಒಂದು ಗುಂಡಿಗೆ ಹಾಕಿ ಗೊಬ್ಬರ ತಯಾರಿಸುವೆ.",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_02_007",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಹಸಿರು ಸಂಪತ್ತು (Green Wealth)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Which part of the plant is inside the soil? What colour is it? / ಸಸ್ಯದ ಯಾವ ಭಾಗ ಮಣ್ಣಿನ ಒಳಗಿರುತ್ತದೆ? ಅದು ಯಾವ ಬಣ್ಣದಲ್ಲಿರುತ್ತದೆ?",
+  "ans": "The root is inside the soil. It is usually brown in colour. / ಬೇರು ಮಣ್ಣಿನ ಒಳಗಿರುತ್ತದೆ. ಅದು ಸಾಮಾನ್ಯವಾಗಿ ಕಂದು ಬಣ್ಣದಲ್ಲಿರುತ್ತದೆ.",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_02_008",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಹಸಿರು ಸಂಪತ್ತು (Green Wealth)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Name two trees with thick bark. / ದಪ್ಪನಾದ ತೊಗಟೆ ಹೊಂದಿರುವ ಎರಡು ಮರಗಳನ್ನು ಹೆಸರಿಸಿ.",
+  "ans": "Tamarind, mango, neem (any two) / ಹುಣಸೆ, ಮಾವು, ಬೇವು (ಯಾವುದಾದರೂ ಎರಡು)",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_02_009",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಹಸಿರು ಸಂಪತ್ತು (Green Wealth)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "What does the stem of a herb look like? / ಮೂಲಿಕೆಗಳ ಕಾಂಡ ಹೇಗಿರುತ್ತದೆ?",
+  "ans": "The stems of herbs are short, soft and green. / ಮೂಲಿಕೆಗಳ ಕಾಂಡವು ಸಣ್ಣದಾಗಿ, ಮೃದುವಾಗಿ ಮತ್ತು ಹಸಿರಾಗಿರುತ್ತದೆ.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_02_010",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಹಸಿರು ಸಂಪತ್ತು (Green Wealth)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 38,
+  "q": "On which objects have you seen pictures of leaves and flowers? / ನೀನು ಯಾವ ಯಾವ ವಸ್ತುಗಳ ಮೇಲೆ ಎಲೆ-ಹೂವುಗಳಿರುವ ಚಿತ್ರಗಳನ್ನು ನೋಡಿರುವೆ?",
+  "ans": "On sarees, clothes, bed sheets, jugs, floor and wall tiles. / ಸೀರೆ, ಬಟ್ಟೆಗಳು, ಹಾಸಿಗೆ ಬಟ್ಟೆ, ಹೂಜಿ, ನೆಲ ಮತ್ತು ಗೋಡೆಯ ಹಾಸುಗಳ ಮೇಲೆ.",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_02_011",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಹಸಿರು ಸಂಪತ್ತು (Green Wealth)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 38,
+  "q": "What are the benefits of plants? / ಸಸ್ಯಗಳಿಂದಾಗುವ ಉಪಯೋಗಗಳೇನು?",
+  "ans": "Plants give us grains, oilseeds, pulses, fruits and vegetables. They also give medicine and firewood, keep the climate good and bring rain. / ಸಸ್ಯಗಳಿಂದ ಧಾನ್ಯ, ಎಣ್ಣೆಕಾಳು, ಬೇಳೆಕಾಳು, ಹಣ್ಣು ಮತ್ತು ತರಕಾರಿಗಳು ದೊರೆಯುತ್ತವೆ. ಔಷಧಿ, ಸೌದೆ ನೀಡುತ್ತವೆ, ಒಳ್ಳೆಯ ವಾತಾವರಣ ನಿರ್ಮಿಸುತ್ತವೆ ಮತ್ತು ಮಳೆ ತರಿಸುತ್ತವೆ.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_02_012",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಹಸಿರು ಸಂಪತ್ತು (Green Wealth)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 70,
+  "q": "Draw a neat picture of a plant and label its parts. / ಸಸ್ಯದ ಅಂದವಾದ ಚಿತ್ರ ಬರೆದು ಭಾಗಗಳನ್ನು ಗುರುತಿಸಿ.",
+  "ans": "Drawing with parts: root, stem, leaf, flower, fruit / ಚಿತ್ರದಲ್ಲಿ ಬೇರು, ಕಾಂಡ, ಎಲೆ, ಹೂವು, ಹಣ್ಣು ಗುರುತಿಸಿರಬೇಕು",
+  "marks": 3,
+  "obj": "ಕೌಶಲ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_03_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. ಗೂಬೆಯ ತೀರ್ಪು (Judgement of the Owl)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which of the following is not a part of the animal body? / ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಪ್ರಾಣಿಗಳ ದೇಹದ ಭಾಗವಲ್ಲ?",
+    "options": [
+     "Foot / ಕಾಲು",
+     "Head / ತಲೆ",
+     "Root / ಬೇರು",
+     "Stomach / ಹೊಟ್ಟೆ"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Which of the following is non-living? / ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ನಿರ್ಜೀವಿಯಾಗಿದೆ?",
+    "options": [
+     "Cucumber vine / ಸೌತೆಕಾಯಿ ಬಳ್ಳಿ",
+     "Bus / ಬಸ್ಸು",
+     "Owl / ಗೂಬೆ",
+     "Conch / ಶಂಖಹುಳು"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Where do the manure and water needed by a plant come from? / ಸಸ್ಯಕ್ಕೆ ಬೇಕಾದ ಗೊಬ್ಬರ - ನೀರು ಎಲ್ಲಿಂದ ದೊರೆಯುತ್ತದೆ?",
+    "options": [
+     "From the soil / ಮಣ್ಣಿನಿಂದ",
+     "From the air / ಗಾಳಿಯಿಂದ",
+     "It makes them itself / ತಾನೇ ತಯಾರಿಸಿಕೊಳ್ಳುತ್ತದೆ",
+     "None of these / ಯಾವುದೂ ಅಲ್ಲ"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The leaves of all plants are of ____ / ಎಲ್ಲಾ ಸಸ್ಯಗಳ ಎಲೆಗಳು ____ ಆಗಿರುತ್ತವೆ",
+    "options": [
+     "red colour / ಕೆಂಪು",
+     "the same shape / ಒಂದೇ ಆಕಾರ",
+     "the same size / ಒಂದೇ ಗಾತ್ರ",
+     "different shapes / ವಿವಿಧ ಆಕಾರ"
+    ],
+    "ans": 4
+   }
+  ],
+  "q": "Choose the correct answer and circle it / ಸರಿಯಾದ ಉತ್ತರಕ್ಕೆ ಸುತ್ತು ಹಾಕಿ",
+  "ans": "1. Root / ಬೇರು\n2. Bus / ಬಸ್ಸು\n3. From the soil / ಮಣ್ಣಿನಿಂದ\n4. different shapes / ವಿವಿಧ ಆಕಾರ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_03_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. ಗೂಬೆಯ ತೀರ್ಪು (Judgement of the Owl)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Train / ರೈಲು",
+    "word": "It moves, yet it is non-living / ಚಲಿಸುತ್ತದೆ, ಆದರೂ ನಿರ್ಜೀವಿ"
+   },
+   {
+    "a": "Horse / ಕುದುರೆ",
+    "word": "It moves and it is living / ಚಲಿಸುತ್ತದೆ, ಆದರೆ ಸಜೀವಿ"
+   },
+   {
+    "a": "Animals / ಪ್ರಾಣಿಗಳು",
+    "word": "Lay eggs / give birth to young ones / ಮೊಟ್ಟೆ ಇಡುತ್ತವೆ / ಮರಿ ಹಾಕುತ್ತವೆ"
+   },
+   {
+    "a": "Plants / ಸಸ್ಯಗಳು",
+    "word": "A new plant grows from a seed or other parts / ಬೀಜ / ಇತರೆ ಭಾಗಗಳಿಂದ ಹೊಸ ಸಸ್ಯ ಬೆಳೆಯುತ್ತದೆ"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → It moves, yet it is non-living / ಚಲಿಸುತ್ತದೆ, ಆದರೂ ನಿರ್ಜೀವಿ | (2) → It moves and it is living / ಚಲಿಸುತ್ತದೆ, ಆದರೆ ಸಜೀವಿ | (3) → Lay eggs / give birth to young ones / ಮೊಟ್ಟೆ ಇಡುತ್ತವೆ / ಮರಿ ಹಾಕುತ್ತವೆ | (4) → A new plant grows from a seed or other parts / ಬೀಜ / ಇತರೆ ಭಾಗಗಳಿಂದ ಹೊಸ ಸಸ್ಯ ಬೆಳೆಯುತ್ತದೆ",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_03_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. ಗೂಬೆಯ ತೀರ್ಪು (Judgement of the Owl)",
+  "type": "vsa_1m",
+  "q": "Identify the relationship and answer / ಸಂಬಂಧ ಗುರುತಿಸಿ ಉತ್ತರ ಬರೆ\n1. Man : breathes through nose (air) :: Fish : ____ / ಮನುಷ್ಯ : ಗಾಳಿಯಲ್ಲಿ ಉಸಿರಾಡುತ್ತಾನೆ :: ಮೀನು : ____ ?\n2. Animals : get food from plants and animals :: Plants : ____ / ಪ್ರಾಣಿಗಳು : ಸಸ್ಯ-ಪ್ರಾಣಿಗಳಿಂದ ಆಹಾರ ಪಡೆಯುತ್ತವೆ :: ಸಸ್ಯಗಳು : ____ ?\n3. Leaves of a plant : green :: Colour of animals : ____ / ಸಸ್ಯದ ಎಲೆಗಳು : ಹಸಿರು :: ಪ್ರಾಣಿಗಳ ಬಣ್ಣ : ____ ?\n4. Non-living things : do not grow :: Living things : ____ / ನಿರ್ಜೀವಿಗಳು : ಬೆಳೆಯುವುದಿಲ್ಲ :: ಸಜೀವಿಗಳು : ____ ?",
+  "ans": "1. breathes through gills / ಕಿವಿರುಗಳ ಮೂಲಕ ಉಸಿರಾಡುತ್ತದೆ\n2. get food from the soil / ಮಣ್ಣಿನಿಂದ ಆಹಾರ ಪಡೆಯುತ್ತವೆ\n3. different colours / ಬೇರೆ ಬೇರೆ ಬಣ್ಣ\n4. grow / ಬೆಳೆಯುತ್ತವೆ",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_03_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. ಗೂಬೆಯ ತೀರ್ಪು (Judgement of the Owl)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. Fish breathe through ____ / ಮೀನುಗಳು ____ ಮೂಲಕ ಉಸಿರಾಡುತ್ತವೆ ?\n2. An example of a living being is ____ / ಸಜೀವಿಗೆ ಒಂದು ಉದಾಹರಣೆ ____ ?\n3. Living beings need food to ____ / ಸಜೀವಿಗಳಿಗೆ ____ ಆಹಾರ ಬೇಕು ?\n4. An example of a non-living thing is ____ / ನಿರ್ಜೀವಿಗೆ ಒಂದು ಉದಾಹರಣೆ ____ ?",
+  "ans": "1. gills / ಕಿವಿರುಗಳು\n2. dog / ನಾಯಿ\n3. live (grow) / ಬದುಕಲು (ಬೆಳೆಯಲು)\n4. table / ಮೇಜು",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_03_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. ಗೂಬೆಯ ತೀರ್ಪು (Judgement of the Owl)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Soil is non-living. How? / ಮಣ್ಣು ನಿರ್ಜೀವಿ. ಹೇಗೆ?",
+  "ans": "Soil does not grow, does not eat food and does not breathe, so it is non-living. / ಮಣ್ಣು ಬೆಳೆಯುವುದಿಲ್ಲ, ಆಹಾರ ಸೇವಿಸುವುದಿಲ್ಲ, ಉಸಿರಾಡುವುದಿಲ್ಲ. ಹಾಗಾಗಿ ಅದು ನಿರ್ಜೀವಿ.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_03_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. ಗೂಬೆಯ ತೀರ್ಪು (Judgement of the Owl)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "State one difference between plants and animals. / ಸಸ್ಯ ಮತ್ತು ಪ್ರಾಣಿಗಳ ನಡುವಿನ ಒಂದು ವ್ಯತ್ಯಾಸ ತಿಳಿಸಿ.",
+  "ans": "Animals move from place to place, but plants cannot. (Or: plants get food from the soil, animals get food from plants and animals.) / ಪ್ರಾಣಿಗಳು ಒಂದು ಸ್ಥಳದಿಂದ ಇನ್ನೊಂದು ಸ್ಥಳಕ್ಕೆ ಚಲಿಸುತ್ತವೆ, ಸಸ್ಯಗಳು ಚಲಿಸಲಾರವು. (ಅಥವಾ: ಸಸ್ಯಗಳು ಮಣ್ಣಿನಿಂದ ಆಹಾರ ಪಡೆಯುತ್ತವೆ, ಪ್ರಾಣಿಗಳು ಸಸ್ಯ-ಪ್ರಾಣಿಗಳಿಂದ ಪಡೆಯುತ್ತವೆ.)",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_03_007",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. ಗೂಬೆಯ ತೀರ್ಪು (Judgement of the Owl)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 38,
+  "q": "How do you say that a cow is a living being? / ಹಸು ಸಜೀವಿ ಎಂದು ಹೇಗೆ ಹೇಳುವೆ?",
+  "ans": "A cow grows, eats food, breathes, moves and gives birth to young ones like itself. So it is a living being. / ಹಸು ಬೆಳೆಯುತ್ತದೆ, ಆಹಾರ ಸೇವಿಸುತ್ತದೆ, ಉಸಿರಾಡುತ್ತದೆ, ಚಲಿಸುತ್ತದೆ ಮತ್ತು ತನ್ನಂತೆಯೇ ಇರುವ ಮರಿಗೆ ಜನ್ಮ ನೀಡುತ್ತದೆ. ಆದ್ದರಿಂದ ಹಸು ಸಜೀವಿ.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_03_008",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. ಗೂಬೆಯ ತೀರ್ಪು (Judgement of the Owl)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 38,
+  "q": "A cloud moves and grows. Is it a living being? If not, why? / ಮೋಡ ಚಲಿಸುತ್ತದೆ, ಬೆಳೆಯುತ್ತದೆ. ಹಾಗಾದರೆ ಅದು ಜೀವಿಯೇ? ಇಲ್ಲವಾದರೆ ಏಕೆ?",
+  "ans": "No. A cloud does not breathe, does not eat food and does not give birth to young ones. So it is non-living. / ಇಲ್ಲ. ಮೋಡ ಉಸಿರಾಡುವುದಿಲ್ಲ, ಆಹಾರ ಸೇವಿಸುವುದಿಲ್ಲ, ಇನ್ನೊಂದು ಜೀವಿಗೆ ಜನ್ಮ ನೀಡುವುದಿಲ್ಲ. ಆದ್ದರಿಂದ ಮೋಡ ನಿರ್ಜೀವಿ.",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_evsbi_03_009",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. ಗೂಬೆಯ ತೀರ್ಪು (Judgement of the Owl)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 38,
+  "q": "What changes take place in a seed sown in the soil within 15 days? / ಮಣ್ಣಿನಲ್ಲಿ ಬಿತ್ತಿದ ಬೀಜದಲ್ಲಿ 15 ದಿನಗಳಲ್ಲಿ ಆಗುವ ಬದಲಾವಣೆಗಳೇನು?",
+  "ans": "When water is sprinkled daily, the seed swells in 5 to 7 days, it sprouts and comes out of the soil. In 15 days leaves appear and it grows into a small plant. / ಪ್ರತಿದಿನ ನೀರು ಸಿಂಪಡಿಸಿದಾಗ 5 ರಿಂದ 7 ದಿನಗಳಲ್ಲಿ ಬೀಜ ಉಬ್ಬುತ್ತದೆ, ಮೊಳಕೆಯೊಡೆದು ನೆಲದಿಂದ ಮೇಲೆ ಬರುತ್ತದೆ. 15 ದಿನಗಳಲ್ಲಿ ಎಲೆಗಳು ಮೂಡಿ ಸಸಿಯಾಗಿ ಬೆಳೆಯುತ್ತದೆ.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_evsbi_04_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ಒಂದು ಹನಿ ನೀರಿನ ಕಥೆ (The Story of a Drop of Water)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which liquid is called the water of life? / ಜೀವಜಲ ಎಂದು ಕರೆಯಲ್ಪಡುವ ದ್ರವ ಯಾವುದು?",
+    "options": [
+     "Milk / ಹಾಲು",
+     "Water / ನೀರು",
+     "Buttermilk / ಮಜ್ಜಿಗೆ",
+     "Juice / ಜ್ಯೂಸ್"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Which of the following is not a natural source of water? / ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ನೀರಿನ ನೈಸರ್ಗಿಕ ಆಕರವಲ್ಲ?",
+    "options": [
+     "Tap / ನಲ್ಲಿ",
+     "Well / ಬಾವಿ",
+     "River / ನದಿ",
+     "Lake / ಸರೋವರ"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What does sea water taste like? / ಸಮುದ್ರದ ನೀರಿನ ರುಚಿ ಯಾವುದು?",
+    "options": [
+     "Sweet / ಸಿಹಿ",
+     "Bitter / ಕಹಿ",
+     "Salty / ಉಪ್ಪು",
+     "Sour / ಹುಳಿ"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Humans have built ____ to store large amounts of water. / ಮಾನವ ಹೆಚ್ಚಿನ ಪ್ರಮಾಣದ ನೀರನ್ನು ಸಂಗ್ರಹಿಸಲು ____ ನಿರ್ಮಿಸಿದ್ದಾನೆ.",
+    "options": [
+     "Trough / ತೊಟ್ಟಿ",
+     "Water tank / ನೀರಿನ ಟ್ಯಾಂಕ್",
+     "Lake / ಕೆರೆ",
+     "Dam / ಅಣೆಕಟ್ಟು"
+    ],
+    "ans": 4
+   }
+  ],
+  "q": "Choose the correct answer and circle it / ಸರಿಯಾದ ಉತ್ತರಕ್ಕೆ ಸುತ್ತು ಹಾಕಿ",
+  "ans": "1. Water / ನೀರು\n2. Tap / ನಲ್ಲಿ\n3. Salty / ಉಪ್ಪು\n4. Dam / ಅಣೆಕಟ್ಟು",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_04_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ಒಂದು ಹನಿ ನೀರಿನ ಕಥೆ (The Story of a Drop of Water)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Water used to wash fruits and vegetables can be reused ____ / ತರಕಾರಿ, ಹಣ್ಣುಗಳನ್ನು ತೊಳೆದ ನೀರನ್ನು ____ ಮರುಬಳಸಬಹುದು",
+    "options": [
+     "to drink / ಕುಡಿಯಲು",
+     "to cook / ಅಡುಗೆ ಮಾಡಲು",
+     "to take a bath / ಸ್ನಾನ ಮಾಡಲು",
+     "to water plants / ಗಿಡಗಳಿಗೆ ಹಾಕಲು"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "Water is a ____ substance. / ನೀರು ಒಂದು ____ ವಸ್ತುವಾಗಿದೆ.",
+    "options": [
+     "solid / ಘನ",
+     "liquid / ದ್ರವ",
+     "gas / ಅನಿಲ",
+     "plasma / ಪ್ಲಾಸ್ಮಾ"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Which of these holds the least amount of water? / ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಕಡಿಮೆ ನೀರು ಹಿಡಿಯುವ ಪರಿಕರ ಯಾವುದು?",
+    "options": [
+     "Pot / ಕೊಡ",
+     "Filter / ಫಿಲ್ಟರ್",
+     "Glass (tumbler) / ಲೋಟ",
+     "Syntex tank / ಸಿಂಟೆಕ್ಸ್"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "How much water should we drink daily at least? / ಪ್ರತಿ ನಿತ್ಯ ನಾವು ಕನಿಷ್ಠ ಎಷ್ಟು ನೀರು ಕುಡಿಯಬೇಕು?",
+    "options": [
+     "1 litre / 1 ಲೀಟರ್",
+     "6 to 7 litres / 6 ರಿಂದ 7 ಲೀಟರ್",
+     "1.5 to 3 litres / 1.5 ರಿಂದ 3 ಲೀಟರ್",
+     "500 ml / 500 ಮಿ.ಲೀ."
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Choose the correct answer and circle it / ಸರಿಯಾದ ಉತ್ತರಕ್ಕೆ ಸುತ್ತು ಹಾಕಿ",
+  "ans": "1. to water plants / ಗಿಡಗಳಿಗೆ ಹಾಕಲು\n2. liquid / ದ್ರವ\n3. Glass (tumbler) / ಲೋಟ\n4. 1.5 to 3 litres / 1.5 ರಿಂದ 3 ಲೀಟರ್",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_04_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ಒಂದು ಹನಿ ನೀರಿನ ಕಥೆ (The Story of a Drop of Water)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Pot / ಮಡಕೆ",
+    "word": "Soil (clay) / ಮಣ್ಣು"
+   },
+   {
+    "a": "Syntex tank / ಸಿಂಟೆಕ್ಸ್",
+    "word": "Plastic / ಪ್ಲಾಸ್ಟಿಕ್"
+   },
+   {
+    "a": "Bucket / ಬಕೆಟ್",
+    "word": "Steel / ಸ್ಟೀಲ್"
+   },
+   {
+    "a": "Trough / ತೊಟ್ಟಿ",
+    "word": "Brick, sand, cement / ಇಟ್ಟಿಗೆ, ಮರಳು, ಸಿಮೆಂಟ್"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → Soil (clay) / ಮಣ್ಣು | (2) → Plastic / ಪ್ಲಾಸ್ಟಿಕ್ | (3) → Steel / ಸ್ಟೀಲ್ | (4) → Brick, sand, cement / ಇಟ್ಟಿಗೆ, ಮರಳು, ಸಿಮೆಂಟ್",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_04_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ಒಂದು ಹನಿ ನೀರಿನ ಕಥೆ (The Story of a Drop of Water)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. ____ is very essential for every human being to live on the earth. / ಭೂಮಿಯ ಮೇಲೆ ಜೀವಿಸಲು ಪ್ರತಿಯೊಬ್ಬರಿಗೂ ಅತ್ಯಂತ ಅವಶ್ಯಕವಾಗಿರುವುದು ____ ?\n2. We get ____ from the rain. / ಮಳೆಯಿಂದ ನಾವು ____ ಪಡೆಯುತ್ತೇವೆ. ?\n3. We store water in different types of ____ / ನೀರನ್ನು ವಿವಿಧ ____ ಗಳಲ್ಲಿ ಸಂಗ್ರಹಿಸುತ್ತೇವೆ. ?",
+  "ans": "1. Water / ನೀರು\n2. water / ನೀರು\n3. vessels / ಪಾತ್ರೆ",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_04_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ಒಂದು ಹನಿ ನೀರಿನ ಕಥೆ (The Story of a Drop of Water)",
+  "type": "vsa_1m",
+  "q": "Answer the questions / ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರ ಬರೆಯಿರಿ\n1. Where does the rainwater that falls on the ground go? / ಭೂಮಿಯ ಮೇಲೆ ಬಿದ್ದ ಮಳೆ ನೀರು ಎಲ್ಲೆಲ್ಲಿಗೆ ಹೋಗಿ ಸೇರುತ್ತದೆ?\n2. What are the water sources in your town? / ನಿಮ್ಮ ಊರಿನಲ್ಲಿರುವ ನೀರಿನ ಆಕರಗಳಾವುವು?\n3. Who brings water to your house and from where? / ನಿಮ್ಮ ಮನೆಗೆ ನೀರನ್ನು ಯಾರು ಮತ್ತು ಎಲ್ಲಿಂದ ತರುತ್ತಾರೆ?\n4. What do you use water for? / ನೀವು ನೀರನ್ನು ಯಾವುದಕ್ಕಾಗಿ ಬಳಸುತ್ತೀರಿ?",
+  "ans": "1. It flows into lakes, streams, rivers, wells and the sea. / ಕೆರೆ, ಹಳ್ಳ, ನದಿ, ಬಾವಿ, ಸಮುದ್ರಕ್ಕೆ ಹೋಗಿ ಸೇರುತ್ತದೆ.\n2. River, lake, well, hand pump, stream, pond (any) / ನದಿ, ಕೆರೆ, ಬಾವಿ, ಕೈಪಂಪು, ಹೊಳೆ, ಕೊಳ (ಯಾವುದಾದರೂ)\n3. Sample: My mother brings water from the well. / ಮಾದರಿ: ನನ್ನ ತಾಯಿ ಬಾವಿಯಿಂದ ನೀರನ್ನು ತರುತ್ತಾರೆ.\n4. Drinking, bathing, toilet, washing hands and face, watering plants, washing vessels / ಕುಡಿಯಲು, ಸ್ನಾನ, ಶೌಚ, ಕೈಕಾಲು-ಮುಖ ತೊಳೆಯಲು, ಗಿಡಗಳಿಗೆ ಹಾಕಲು, ಪಾತ್ರೆ ತೊಳೆಯಲು",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_04_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ಒಂದು ಹನಿ ನೀರಿನ ಕಥೆ (The Story of a Drop of Water)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 38,
+  "q": "What are the steps to safely store and use drinking water at home? / ನಿಮ್ಮ ಮನೆಯಲ್ಲಿ ಕುಡಿಯುವ ನೀರನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಸಂಗ್ರಹಿಸಲು ಮತ್ತು ಬಳಸಲು ಯಾವ ಕ್ರಮಗಳಿವೆ?",
+  "ans": "We store clean water in a clean vessel with a tap and keep it always covered. We wash our hands before taking water. We use a long-handled ladle to take water. We wash the vessel regularly. / ಶುದ್ಧ ನೀರನ್ನು ನಲ್ಲಿಯಿರುವ ಶುದ್ಧ ಪಾತ್ರೆಯಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ ಯಾವಾಗಲೂ ಮುಚ್ಚಿಡುತ್ತೇವೆ. ನೀರು ತೆಗೆಯುವ ಮೊದಲು ಕೈ ತೊಳೆಯುತ್ತೇವೆ. ಉದ್ದ ಹಿಡಿಯ ಸೌಟು ಬಳಸುತ್ತೇವೆ. ಪಾತ್ರೆಯನ್ನು ಪ್ರತಿದಿನ ತೊಳೆಯುತ್ತೇವೆ.",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_evsbi_04_007",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ಒಂದು ಹನಿ ನೀರಿನ ಕಥೆ (The Story of a Drop of Water)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 60,
+  "q": "Draw the pictures of vessels used to store water in your home and colour them. / ನೀರನ್ನು ಸಂಗ್ರಹಿಸುವ ವಿವಿಧ ಪಾತ್ರೆಗಳ ಚಿತ್ರ ಬರೆದು ಬಣ್ಣ ತುಂಬಿರಿ.",
+  "ans": "Drawing of pot, bucket, drum, tank etc. / ಕೊಡ, ಬಕೆಟ್, ಡ್ರಮ್, ಟ್ಯಾಂಕ್ ಇತ್ಯಾದಿ ಚಿತ್ರ",
+  "marks": 3,
+  "obj": "ಕೌಶಲ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_05_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. ನೀರಿನ ಕುಟುಂಬ (The Family of Water)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Identify the smallest aquatic animal among the following. / ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಚಿಕ್ಕ ಜಲಚರ ಗುರುತಿಸು.",
+    "options": [
+     "Crocodile / ಮೊಸಳೆ",
+     "Whale / ತಿಮಿಂಗಿಲ",
+     "Frog / ಕಪ್ಪೆ",
+     "Dolphin / ಡಾಲ್ಫಿನ್"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "In which season do plants and trees bloom (look fresh) the most? / ಗಿಡ-ಮರಗಳು ತುಂಬಾ ಚೆನ್ನಾಗಿ ನಳನಳಿಸುವ ಕಾಲ ಯಾವುದು?",
+    "options": [
+     "Rainy season / ಮಳೆಗಾಲ",
+     "Summer / ಬೇಸಿಗೆಕಾಲ",
+     "Winter / ಚಳಿಗಾಲ",
+     "Never / ಯಾವಾಗಲೂ ಇಲ್ಲ"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the water level in a river during the rainy season? / ಮಳೆಗಾಲದಲ್ಲಿ ನದಿಯಲ್ಲಿ ನೀರಿನ ಮಟ್ಟ ಹೇಗಿರುತ್ತದೆ?",
+    "options": [
+     "Less / ಕಡಿಮೆ",
+     "More / ಹೆಚ್ಚು",
+     "Average / ಸಾಧಾರಣ",
+     "Dried up / ಬತ್ತಿ ಹೋಗಿರುತ್ತದೆ"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Where does most of the overflowing river water finally go in the rainy season? / ಮಳೆಗಾಲದಲ್ಲಿ ನದಿಗಳು ತುಂಬಿ ಹರಿದು ಹೆಚ್ಚಿನ ನೀರು ಕೊನೆಗೆ ಎಲ್ಲಿ ಸೇರುತ್ತದೆ?",
+    "options": [
+     "To the lake / ಕೆರೆಗೆ",
+     "To the stream / ಝರಿಗೆ",
+     "To the sea / ಸಮುದ್ರಕ್ಕೆ",
+     "It sinks into the ground / ಭೂಮಿಯಲ್ಲಿ ಇಂಗುತ್ತದೆ"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "How do frogs react when it rains? / ಮಳೆ ಬಂದಾಗ ಕಪ್ಪೆಗಳ ಪ್ರತಿಕ್ರಿಯೆ ಹೇಗಿರುತ್ತದೆ?",
+    "options": [
+     "They croak with joy / ಖುಷಿಯಿಂದ ಕೂಗುತ್ತವೆ",
+     "They just sleep / ಸುಮ್ಮನೆ ಮಲಗುತ್ತವೆ",
+     "They groan / ನರಳುತ್ತವೆ",
+     "They do not respond / ಪ್ರತಿಕ್ರಿಯಿಸುವುದಿಲ್ಲ"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it / ಸರಿಯಾದ ಉತ್ತರಕ್ಕೆ ಸುತ್ತು ಹಾಕಿ",
+  "ans": "1. Frog / ಕಪ್ಪೆ\n2. Rainy season / ಮಳೆಗಾಲ\n3. More / ಹೆಚ್ಚು\n4. To the sea / ಸಮುದ್ರಕ್ಕೆ\n5. They croak with joy / ಖುಷಿಯಿಂದ ಕೂಗುತ್ತವೆ",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_05_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. ನೀರಿನ ಕುಟುಂಬ (The Family of Water)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Whale / ತಿಮಿಂಗಿಲ",
+    "word": "Sea / ಸಮುದ್ರ"
+   },
+   {
+    "a": "Crocodile / ಮೊಸಳೆ",
+    "word": "River / ನದಿ"
+   },
+   {
+    "a": "Stork / ಕೊಕ್ಕರೆ",
+    "word": "Lake / ಕೆರೆ"
+   },
+   {
+    "a": "Turtle / ಆಮೆ",
+    "word": "Well, pond / ಬಾವಿ-ಕೊಳ"
+   }
+  ],
+  "q": "Match the animals to the places where they live / ಜೀವಿಗಳನ್ನು ಅವು ವಾಸಿಸುವ ಸ್ಥಳಕ್ಕೆ ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → Sea / ಸಮುದ್ರ | (2) → River / ನದಿ | (3) → Lake / ಕೆರೆ | (4) → Well, pond / ಬಾವಿ-ಕೊಳ",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_05_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. ನೀರಿನ ಕುಟುಂಬ (The Family of Water)",
+  "type": "vsa_1m",
+  "q": "Answer the questions / ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರ ಬರೆಯಿರಿ\n1. Why do rivers, streams and lakes overflow in the rainy season? / ಮಳೆಗಾಲದಲ್ಲಿ ನದಿ, ಹಳ್ಳಕೊಳ್ಳ, ಕೆರೆಗಳು ತುಂಬಿ ಹರಿಯುತ್ತವೆ ಏಕೆ?\n2. How do plants and trees look in summer? / ಬೇಸಿಗೆಯಲ್ಲಿ ಗಿಡ-ಮರಗಳು ಹೇಗಿರುತ್ತವೆ?\n3. Name two animals you see in a river. / ನದಿಯಲ್ಲಿ ನೀನು ನೋಡಿರುವ 2 ಪ್ರಾಣಿಗಳಾವುವು?\n4. Name the aquatic animals that live in a pond (lake). / ಕೆರೆಗಳಲ್ಲಿ ವಾಸಿಸುವ ಜಲಚರ ಪ್ರಾಣಿಗಳಾವುವು?\n5. When it rains all living beings become happy. Why? / ಮಳೆ ಬಂದಾಗ ಎಲ್ಲಾ ಜೀವಿಗಳು ಸಂತೋಷಪಡುತ್ತವೆ. ಏಕೆ?",
+  "ans": "1. Because it rains a lot in the rainy season. / ಮಳೆಗಾಲದಲ್ಲಿ ಮಳೆ ಹೆಚ್ಚಾಗಿ ಬರುವುದರಿಂದ.\n2. There is less water, so plants and trees wither (dry up). / ನೀರು ಕಡಿಮೆಯಾಗಿ ಗಿಡ-ಮರಗಳು ಬಾಡಿರುತ್ತವೆ.\n3. Fish, crocodile / ಮೀನು, ಮೊಸಳೆ\n4. Fish, frog, crab, snake, stork etc. / ಮೀನು, ಕಪ್ಪೆ, ಏಡಿ, ಹಾವು, ಕೊಕ್ಕರೆ ಇತ್ಯಾದಿ\n5. Rain gives drinking water, helps plants grow, fills rivers and ponds and makes the weather cool. / ಮಳೆ ಕುಡಿಯುವ ನೀರು ನೀಡುತ್ತದೆ, ಗಿಡಗಳು ಬೆಳೆಯುತ್ತವೆ, ನದಿ-ಕೆರೆಗಳು ತುಂಬುತ್ತವೆ, ವಾತಾವರಣ ತಂಪಾಗುತ್ತದೆ.",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_05_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. ನೀರಿನ ಕುಟುಂಬ (The Family of Water)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "What are the aquatic animals that live in the sea? / ಸಮುದ್ರದಲ್ಲಿ ವಾಸಿಸುವ ಜಲಚರಗಳಾವುವು?",
+  "ans": "Whale, dolphin, sea horse, crab, octopus, starfish, sea turtle, seal / ತಿಮಿಂಗಿಲ, ಡಾಲ್ಫಿನ್, ಕಡಲಕುದುರೆ, ಏಡಿ, ಆಕ್ಟೋಪಸ್, ನಕ್ಷತ್ರಮೀನು, ಕಡಲಾಮೆ, ನೀರುನಾಯಿ",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_05_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. ನೀರಿನ ಕುಟುಂಬ (The Family of Water)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "How do plants and animals react when it rains? / ಮಳೆ ಬಂದಾಗ ಗಿಡಮರಗಳು ಮತ್ತು ಪ್ರಾಣಿಗಳು ಹೇಗೆ ಪ್ರತಿಕ್ರಿಯಿಸುತ್ತವೆ?",
+  "ans": "Plants and trees become fresh and green. Fish, frogs and crabs dance and jump with joy. / ಗಿಡ-ಮರಗಳೆಲ್ಲಾ ನಳನಳಿಸುತ್ತವೆ. ಮೀನು, ಕಪ್ಪೆ, ಏಡಿಗಳೆಲ್ಲಾ ಕುಣಿದು ಕುಪ್ಪಳಿಸಿ ಸಂತೋಷಪಡುತ್ತವೆ.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_05_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. ನೀರಿನ ಕುಟುಂಬ (The Family of Water)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "What do you do when it rains? / ಮಳೆ ಬಂದಾಗ ನೀನೇನು ಮಾಡುವೆ?",
+  "ans": "Sample: I sing and dance happily. When it rains a little, I play in the rain and enjoy. / ಮಾದರಿ: ಖುಷಿಯಿಂದ ಹಾಡುತ್ತಾ ಕುಣಿದು ಕುಪ್ಪಳಿಸುವೆ. ಮಳೆ ಕಡಿಮೆ ಇದ್ದಾಗ ಮಳೆಯಲ್ಲಿ ನೆನೆದು ಆಡಿ ಸಂತೋಷಪಡುವೆ.",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_05_007",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. ನೀರಿನ ಕುಟುಂಬ (The Family of Water)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 38,
+  "q": "Why do water sources dry up in summer? How will you save water? / ಬೇಸಿಗೆಯಲ್ಲಿ ನೀರಿನ ಆಕರಗಳು ಬತ್ತಿ ಹೋಗುತ್ತವೆ ಏಕೆ? ನೀರನ್ನು ನೀನು ಹೇಗೆ ಮಿತವ್ಯಯ ಮಾಡುವೆ?",
+  "ans": "In summer there is a lot of sunshine and very little rain, so rivers and lakes dry up. I will use only as much water as needed, reuse water, stop wastage and create awareness. / ಬೇಸಿಗೆಯಲ್ಲಿ ಬಿಸಿಲು ಹೆಚ್ಚು, ಮಳೆ ತುಂಬಾ ಕಡಿಮೆ. ಆದ್ದರಿಂದ ನದಿ-ಕೆರೆಗಳು ಬತ್ತುತ್ತವೆ. ಅಗತ್ಯವಿದ್ದಷ್ಟು ಮಾತ್ರ ನೀರು ಬಳಸುವೆ, ಮರುಬಳಕೆ ಮಾಡುವೆ, ನೀರು ಪೋಲಾಗುವುದನ್ನು ತಡೆಯುವೆ, ಅರಿವು ಮೂಡಿಸುವೆ.",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_evsbi_06_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ಆಹಾರದ ವೈವಿಧ್ಯತೆ (Variety of Food)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "What do people who live by the sea usually eat the most? / ಸಮುದ್ರದ ತೀರದಲ್ಲಿ ವಾಸಿಸುವ ಜನರು ಸಾಮಾನ್ಯವಾಗಿ ಏನನ್ನು ಹೆಚ್ಚಾಗಿ ತಿನ್ನುತ್ತಾರೆ?",
+    "options": [
+     "Mutton / ಮಾಂಸ",
+     "Fish / ಮೀನು",
+     "Jowar / ಜೋಳ",
+     "Ragi / ರಾಗಿ"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Which of the following foods is important for energy? / ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಶಕ್ತಿಗಾಗಿ ಯಾವ ಆಹಾರ ಪ್ರಮುಖವಾಗಿದೆ?",
+    "options": [
+     "Wheat / ಗೋಧಿ",
+     "Toor dal / ತೊಗರಿ",
+     "Fruit / ಹಣ್ಣು",
+     "Vegetable / ತರಕಾರಿ"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Pulses help us in ____ / ಬೇಳೆಕಾಳುಗಳು ನಮಗೆ ____ ಗೆ ಸಹಾಯ ಮಾಡುತ್ತವೆ.",
+    "options": [
+     "growth / ಬೆಳವಣಿಗೆ",
+     "energy / ಶಕ್ತಿ",
+     "protection from disease / ರೋಗ ರಕ್ಷಣೆ",
+     "excretion / ಮಲವಿಸರ್ಜನೆ"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which of the following food items comes from plants? / ಕೆಳಗಿನ ಆಹಾರ ಪದಾರ್ಥಗಳಲ್ಲಿ ಸಸ್ಯ ಮೂಲ ಯಾವುದು?",
+    "options": [
+     "Egg / ಮೊಟ್ಟೆ",
+     "Meat / ಮಾಂಸ",
+     "Milk / ಹಾಲು",
+     "Rice / ಅಕ್ಕಿ"
+    ],
+    "ans": 4
+   }
+  ],
+  "q": "Choose the correct answer and circle it / ಸರಿಯಾದ ಉತ್ತರಕ್ಕೆ ಸುತ್ತು ಹಾಕಿ",
+  "ans": "1. Fish / ಮೀನು\n2. Wheat / ಗೋಧಿ\n3. growth / ಬೆಳವಣಿಗೆ\n4. Rice / ಅಕ್ಕಿ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_06_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ಆಹಾರದ ವೈವಿಧ್ಯತೆ (Variety of Food)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which of these is not a plant-based food? / ಇದರಲ್ಲಿ ಯಾವುದು ಸಸ್ಯಮೂಲ ಆಹಾರ ಪದಾರ್ಥ ಅಲ್ಲ?",
+    "options": [
+     "Ghee / ತುಪ್ಪ",
+     "Fruit / ಹಣ್ಣು",
+     "Beans / ಕಾಳುಗಳು",
+     "Greens / ಸೊಪ್ಪು"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Identify the important and complete food for young children. / ಚಿಕ್ಕಮಕ್ಕಳ ಪ್ರಮುಖ ಹಾಗೂ ಸಂಪೂರ್ಣ ಆಹಾರ ಗುರುತಿಸು.",
+    "options": [
+     "Rice / ಅನ್ನ",
+     "Chapati / ಚಪಾತಿ",
+     "Meat / ಮಾಂಸ",
+     "Milk / ಹಾಲು"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "Why should we eat vegetables and fruits? / ನಾವು ತರಕಾರಿಗಳು ಮತ್ತು ಹಣ್ಣುಗಳನ್ನು ಏಕೆ ತಿನ್ನಬೇಕು?",
+    "options": [
+     "To stay healthy / ಆರೋಗ್ಯ ಕಾಪಾಡಿಕೊಳ್ಳಲು",
+     "Only for energy / ಶಕ್ತಿಗಾಗಿ ಮಾತ್ರ",
+     "Only for taste / ಬಾಯಿ ರುಚಿಗೆ ಮಾತ್ರ",
+     "Only for growth / ಬೆಳವಣಿಗೆಗೆ ಮಾತ್ರ"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it / ಸರಿಯಾದ ಉತ್ತರಕ್ಕೆ ಸುತ್ತು ಹಾಕಿ",
+  "ans": "1. Ghee / ತುಪ್ಪ\n2. Milk / ಹಾಲು\n3. To stay healthy / ಆರೋಗ್ಯ ಕಾಪಾಡಿಕೊಳ್ಳಲು",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_06_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ಆಹಾರದ ವೈವಿಧ್ಯತೆ (Variety of Food)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Sambar / ಸಾರು (ಸಾಂಬಾರು)",
+    "word": "Toor dal / ತೊಗರಿಬೇಳೆ"
+   },
+   {
+    "a": "Roti / ರೊಟ್ಟಿ",
+    "word": "Jowar / wheat / ಜೋಳ / ಗೋಧಿ"
+   },
+   {
+    "a": "Cooked rice / ಅನ್ನ",
+    "word": "Rice / ಅಕ್ಕಿ"
+   },
+   {
+    "a": "Pulav / ಪಲಾವು",
+    "word": "Vegetables / ತರಕಾರಿ"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → Toor dal / ತೊಗರಿಬೇಳೆ | (2) → Jowar / wheat / ಜೋಳ / ಗೋಧಿ | (3) → Rice / ಅಕ್ಕಿ | (4) → Vegetables / ತರಕಾರಿ",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_06_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ಆಹಾರದ ವೈವಿಧ್ಯತೆ (Variety of Food)",
+  "type": "vsa_1m",
+  "q": "Give two examples for each / ಪ್ರತಿಯೊಂದಕ್ಕೂ ಎರಡು ಉದಾಹರಣೆಗಳನ್ನು ನೀಡಿ\n1. Foods that give us strength (energy) / ನಮ್ಮನ್ನು ಬಲಶಾಲಿಯಾಗಿಸುವ ಆಹಾರ ಪದಾರ್ಥಗಳು ?\n2. Foods that help us grow / ನಮಗೆ ಬೆಳೆಯಲು ಸಹಾಯ ಮಾಡುವ ಆಹಾರ ಪದಾರ್ಥಗಳು ?\n3. Foods that keep us healthy / ನಮ್ಮನ್ನು ಆರೋಗ್ಯವಾಗಿಡುವ ಆಹಾರ ಪದಾರ್ಥಗಳು ?\n4. Foods we get from plants / ಸಸ್ಯಗಳಿಂದ ಸಿಗುವ ಆಹಾರ ಪದಾರ್ಥಗಳು ?",
+  "ans": "1. Wheat, jowar, potato, rice (any two) / ಗೋಧಿ, ಜೋಳ, ಆಲೂಗಡ್ಡೆ, ಅಕ್ಕಿ (ಯಾವುದಾದರೂ ಎರಡು)\n2. Milk, egg, fish, pulses (any two) / ಹಾಲು, ಮೊಟ್ಟೆ, ಮೀನು, ಬೇಳೆಕಾಳು (ಯಾವುದಾದರೂ ಎರಡು)\n3. Fruits and vegetables / ಹಣ್ಣು ಮತ್ತು ತರಕಾರಿಗಳು\n4. Pulses, cereals, fruits, vegetables (any two) / ಬೇಳೆಕಾಳು, ಧಾನ್ಯ, ಹಣ್ಣು, ತರಕಾರಿ (ಯಾವುದಾದರೂ ಎರಡು)",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_06_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ಆಹಾರದ ವೈವಿಧ್ಯತೆ (Variety of Food)",
+  "type": "vsa_1m",
+  "q": "Identify the relationship and answer / ಸಂಬಂಧ ಗುರುತಿಸಿ ಉತ್ತರಿಸಿ\n1. Tiger : deer :: Cat : ____ / ಹುಲಿ : ಜಿಂಕೆ :: ಬೆಕ್ಕು : ____ ?\n2. Deer : grass, leaves :: Hen : ____ / ಜಿಂಕೆ : ಹುಲ್ಲು-ಸೊಪ್ಪು :: ಕೋಳಿ : ____ ?\n3. Frog : insects :: Mosquito : ____ / ಕಪ್ಪೆ : ಕೀಟಗಳು :: ಸೊಳ್ಳೆ : ____ ?\n4. Hawk : meat :: Parrot : ____ / ಗಿಡುಗ : ಮಾಂಸ :: ಗಿಳಿ : ____ ?",
+  "ans": "1. rat / ಇಲಿ\n2. grains, worms / ಕಾಳು-ಹುಳು\n3. blood / ರಕ್ತ\n4. fruits and grains / ಹಣ್ಣು-ಕಾಳುಗಳು",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_06_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ಆಹಾರದ ವೈವಿಧ್ಯತೆ (Variety of Food)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. ____ is the food of a baby. / ಮಗುವಿನ ಆಹಾರ ____ ?\n2. Animals that eat plants and plant products are called ____ / ಸಸ್ಯ ಮತ್ತು ಸಸ್ಯದ ಉತ್ಪನ್ನಗಳನ್ನು ತಿನ್ನುವ ಪ್ರಾಣಿಗಳನ್ನು ____ ಎನ್ನುವರು ?\n3. The cow is grazing ____ / ಹಸು ____ ಮೇಯುತ್ತದೆ ?\n4. The tiger is an example of a ____ animal. / ಹುಲಿಯು ____ ಪ್ರಾಣಿಗೆ ಉದಾಹರಣೆ ?",
+  "ans": "1. Milk / ಹಾಲು\n2. herbivores / ಸಸ್ಯಾಹಾರಿಗಳು\n3. grass / ಹುಲ್ಲು\n4. carnivorous / ಮಾಂಸಾಹಾರಿ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_06_007",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ಆಹಾರದ ವೈವಿಧ್ಯತೆ (Variety of Food)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Classify into herbivores, carnivores and omnivores: tiger, dog, cow, cat, deer, leopard, buffalo, bear / ಸಸ್ಯಾಹಾರಿ, ಮಾಂಸಾಹಾರಿ ಮತ್ತು ಮಿಶ್ರಾಹಾರಿಗಳಾಗಿ ವಿಂಗಡಿಸಿ: ಹುಲಿ, ನಾಯಿ, ಹಸು, ಬೆಕ್ಕು, ಜಿಂಕೆ, ಚಿರತೆ, ಎಮ್ಮೆ, ಕರಡಿ",
+  "ans": "Herbivores: cow, deer, buffalo; Carnivores: tiger, leopard, cat; Omnivores: dog, bear / ಸಸ್ಯಾಹಾರಿ: ಹಸು, ಜಿಂಕೆ, ಎಮ್ಮೆ; ಮಾಂಸಾಹಾರಿ: ಹುಲಿ, ಚಿರತೆ, ಬೆಕ್ಕು; ಮಿಶ್ರಾಹಾರಿ: ನಾಯಿ, ಕರಡಿ",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_evsbi_06_008",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ಆಹಾರದ ವೈವಿಧ್ಯತೆ (Variety of Food)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Your friend is not growing well. What food does he need? / ನಿನ್ನ ಸ್ನೇಹಿತನ ಬೆಳವಣಿಗೆ ಕುಂಠಿತವಾಗಿದೆ. ಅವನಿಗೆ ಯಾವ ಆಹಾರ ಅಗತ್ಯವಿದೆ ಹೇಳು.",
+  "ans": "He needs pulses like toor dal, urad dal and peas, and milk, eggs and meat. / ತೊಗರಿ, ಉದ್ದು, ಅವರೆಯಂತಹ ಬೇಳೆಕಾಳುಗಳು ಹಾಗೂ ಹಾಲು, ಮೊಟ್ಟೆ, ಮಾಂಸ ತಿನ್ನುವ ಅಗತ್ಯವಿದೆ.",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_06_009",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ಆಹಾರದ ವೈವಿಧ್ಯತೆ (Variety of Food)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "People who are weak and get tired easily may lack which food? / ದುರ್ಬಲರಾದ ಮತ್ತು ಸುಲಭವಾಗಿ ಆಯಾಸಗೊಳ್ಳುವವರಲ್ಲಿ ಯಾವ ಆಹಾರದ ಕೊರತೆ ಇರಬಹುದು?",
+  "ans": "They may lack energy-giving foods like rice, ragi, wheat, oil, ghee and sugar. / ಅಕ್ಕಿ, ರಾಗಿ, ಗೋಧಿ, ಎಣ್ಣೆ, ತುಪ್ಪ, ಸಕ್ಕರೆಯಂತಹ ಶಕ್ತಿ ನೀಡುವ ಆಹಾರದ ಕೊರತೆ ಇರಬಹುದು.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_evsbi_06_010",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ಆಹಾರದ ವೈವಿಧ್ಯತೆ (Variety of Food)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 38,
+  "q": "We should eat a variety of foods. Why? / ನಾವು ವಿವಿಧ ಬಗೆಯ ಆಹಾರವನ್ನು ಸೇವಿಸಬೇಕು. ಏಕೆ?",
+  "ans": "Some foods give us energy, some help us grow and some keep us healthy and protect us from diseases. / ಕೆಲವು ಆಹಾರಗಳು ಶಕ್ತಿ ನೀಡುತ್ತವೆ, ಕೆಲವು ಬೆಳವಣಿಗೆಗೆ ಸಹಾಯ ಮಾಡುತ್ತವೆ, ಕೆಲವು ಆರೋಗ್ಯ ಕಾಪಾಡಿ ರೋಗಗಳಿಂದ ರಕ್ಷಿಸುತ್ತವೆ.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_07_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ನಮ್ಮ ಅಡುಗೆಮನೆ (Our Kitchen)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "Lemon / ನಿಂಬೆಹಣ್ಣು",
+     "Water / ನೀರು",
+     "Sugar / ಸಕ್ಕರೆ",
+     "Cooker / ಕುಕ್ಕರ್"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Stone / ಕಲ್ಲು",
+     "Rice / ಅಕ್ಕಿ",
+     "Water / ನೀರು",
+     "Salt / ಉಪ್ಪು"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "",
+    "options": [
+     "Wheat flour / ಗೋಧಿಹಿಟ್ಟು",
+     "Water / ನೀರು",
+     "Salt / ಉಪ್ಪು",
+     "Kerosene / ಸೀಮೆಎಣ್ಣೆ"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Coffee powder / ಕಾಫೀಪುಡಿ",
+     "Rice / ಅಕ್ಕಿ",
+     "Sugar / ಸಕ್ಕರೆ",
+     "Milk / ಹಾಲು"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Circle the word that does not belong to the group / ಗುಂಪಿಗೆ ಸೇರದ ಪದಕ್ಕೆ ಸುತ್ತು ಹಾಕಿ",
+  "ans": "1. Cooker / ಕುಕ್ಕರ್\n2. Stone / ಕಲ್ಲು\n3. Kerosene / ಸೀಮೆಎಣ್ಣೆ\n4. Rice / ಅಕ್ಕಿ",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_07_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ನಮ್ಮ ಅಡುಗೆಮನೆ (Our Kitchen)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Spoon / ಚಮಚ",
+    "word": "to serve food / ಆಹಾರ ಬಡಿಸಲು"
+   },
+   {
+    "a": "Rolling pin and board / ಲಟ್ಟಣಿಗೆ ಹಾಗೂ ಮಣೆ",
+    "word": "to make chapatis and rotis / ಚಪಾತಿ ಹಾಗೂ ರೊಟ್ಟಿ ತಯಾರಿಸಲು"
+   },
+   {
+    "a": "Knife / ಚಾಕು",
+    "word": "to cut vegetables / ತರಕಾರಿ ಕತ್ತರಿಸಲು"
+   },
+   {
+    "a": "Cooker / ಕುಕ್ಕರ್",
+    "word": "to cook food / ಆಹಾರ ಬೇಯಿಸಲು"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → to serve food / ಆಹಾರ ಬಡಿಸಲು | (2) → to make chapatis and rotis / ಚಪಾತಿ ಹಾಗೂ ರೊಟ್ಟಿ ತಯಾರಿಸಲು | (3) → to cut vegetables / ತರಕಾರಿ ಕತ್ತರಿಸಲು | (4) → to cook food / ಆಹಾರ ಬೇಯಿಸಲು",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_07_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ನಮ್ಮ ಅಡುಗೆಮನೆ (Our Kitchen)",
+  "type": "vsa_1m",
+  "q": "Write the utensils needed for the following / ಕೆಳಗಿನ ಕೆಲಸಕ್ಕೆ ಬೇಕಾದ ಪರಿಕರಗಳನ್ನು ಬರೆಯಿರಿ\n1. To eat / ಊಟ ಮಾಡಲು ?\n2. To cook / ಅಡುಗೆ ಬೇಯಿಸಲು ?\n3. To make chapati / ಚಪಾತಿ ಮಾಡಲು ?",
+  "ans": "1. plate, glass / ತಟ್ಟೆ, ಲೋಟ\n2. cooker, stove, gas / ಕುಕ್ಕರ್, ಒಲೆ, ಗ್ಯಾಸ್\n3. rolling pin, board, pan (tawa) / ಲಟ್ಟಣಿಗೆ, ಮಣೆ, ಕಾವಲಿ",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_07_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ನಮ್ಮ ಅಡುಗೆಮನೆ (Our Kitchen)",
+  "type": "vsa_1m",
+  "q": "Answer in one or two sentences / ಒಂದು ಅಥವಾ ಎರಡು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರಿಸಿ\n1. Who cooks food in your home? / ನಿಮ್ಮ ಮನೆಯಲ್ಲಿ ಆಹಾರ ತಯಾರಿಸುವವರು ಯಾರು?\n2. How do you help your mother in the kitchen? / ಅಡುಗೆಮನೆಯಲ್ಲಿ ನಿಮ್ಮ ತಾಯಿಗೆ ನೀವು ಹೇಗೆ ಸಹಾಯ ಮಾಡುತ್ತೀರಿ?\n3. What things are needed to prepare lemon juice? / ನಿಂಬೆಹಣ್ಣಿನ ಪಾನಕ ತಯಾರಿಸಲು ಬೇಕಾಗುವ ವಸ್ತುಗಳು ಯಾವುವು?",
+  "ans": "1. Sample: My mother cooks food. / ಮಾದರಿ: ಅಮ್ಮ ಆಹಾರ ತಯಾರಿಸುತ್ತಾರೆ.\n2. I bring water, clean vessels and wipe the floor. / ನೀರು ತರುತ್ತೇನೆ, ಪಾತ್ರೆ ತೊಳೆಯುತ್ತೇನೆ, ನೆಲ ಒರೆಸುತ್ತೇನೆ.\n3. Lemon, sugar, a little salt, water (cardamom, ice if needed) / ನಿಂಬೆಹಣ್ಣು, ಸಕ್ಕರೆ, ಸ್ವಲ್ಪ ಉಪ್ಪು, ನೀರು (ಏಲಕ್ಕಿ, ಬೇಕಾದರೆ ಐಸ್)",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_07_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ನಮ್ಮ ಅಡುಗೆಮನೆ (Our Kitchen)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 20,
+  "q": "Name three vegetables that are eaten raw (without cooking). / ಬೇಯಿಸದೇ ತಿನ್ನುವ ಮೂರು ತರಕಾರಿಗಳನ್ನು ಹೆಸರಿಸಿ.",
+  "ans": "Carrot, cucumber, tomato / ಕ್ಯಾರೆಟ್, ಸೌತೆಕಾಯಿ, ಟೊಮೊಟೊ",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_07_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ನಮ್ಮ ಅಡುಗೆಮನೆ (Our Kitchen)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 20,
+  "q": "Name three fuels used for cooking. / ಅಡುಗೆಗೆ ಬಳಸುವ ಮೂರು ಇಂಧನಗಳನ್ನು ಹೆಸರಿಸಿ.",
+  "ans": "Firewood, electricity, gas / ಸೌದೆ, ವಿದ್ಯುತ್, ಗ್ಯಾಸ್",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_07_007",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ನಮ್ಮ ಅಡುಗೆಮನೆ (Our Kitchen)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 24,
+  "q": "Write the names of 5 things used for cooking in your home. / ನಿಮ್ಮ ಮನೆಯಲ್ಲಿ ಅಡುಗೆ ಮಾಡಲು ಬಳಸುವ 5 ವಸ್ತುಗಳ ಹೆಸರು ಬರೆಯಿರಿ.",
+  "ans": "Rice, sugar, salt, pulses, semolina (rava) / ಅಕ್ಕಿ, ಸಕ್ಕರೆ, ಉಪ್ಪು, ಬೇಳೆ, ರವೆ",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_07_008",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ನಮ್ಮ ಅಡುಗೆಮನೆ (Our Kitchen)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 50,
+  "q": "Write any tips you know about preparing food. / ಆಹಾರ ತಯಾರಿಕೆಗೆ ಸಂಬಂಧಿಸಿದ ನಿಮಗೆ ತಿಳಿದಿರುವ ಸಲಹೆಗಳನ್ನು ಬರೆಯಿರಿ.",
+  "ans": "Sample: Wash hands before cooking. Wash vegetables before cutting. Use clean vessels and water. Keep food covered. / ಮಾದರಿ: ಅಡುಗೆಗೆ ಮೊದಲು ಕೈ ತೊಳೆಯಬೇಕು. ತರಕಾರಿಯನ್ನು ಕತ್ತರಿಸುವ ಮೊದಲು ತೊಳೆಯಬೇಕು. ಶುದ್ಧ ಪಾತ್ರೆ ಮತ್ತು ನೀರು ಬಳಸಬೇಕು. ಆಹಾರವನ್ನು ಮುಚ್ಚಿಡಬೇಕು.",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_evsbi_08_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "8. ನಾವು ಒಂದು ಮನೆಯನ್ನು ಕಟ್ಟೋಣ (Let Us Build a House)",
+  "type": "vsa_1m",
+  "q": "Name the materials used to build the following houses / ಕೆಳಗಿನ ಮನೆಗಳನ್ನು ನಿರ್ಮಿಸಲು ಬಳಕೆಯಾಗುವ ಸಾಮಗ್ರಿಗಳನ್ನು ಹೆಸರಿಸಿ\n1. Hut / ಗುಡಿಸಲು ?\n2. Tent / ಟೆಂಟ್ ?\n3. Tiled house / ಹೆಂಚಿನ ಮನೆ ?\n4. Terrace house / ತಾರಸಿ ಮನೆ ?",
+  "ans": "1. coconut leaves, bamboo, mud / ತೆಂಗಿನ ಗರಿ, ಬಿದಿರು, ಮಣ್ಣು\n2. tarpaulin, nails (pegs), rope / ಟಾರ್ಪಾಲ್, ಮೊಳೆ, ಹಗ್ಗ\n3. tiles, bricks, cement, wood / ಹೆಂಚು, ಇಟ್ಟಿಗೆ, ಸಿಮೆಂಟ್, ಮರ\n4. iron, cement, bricks, sand / ಕಬ್ಬಿಣ, ಸಿಮೆಂಟ್, ಇಟ್ಟಿಗೆ, ಮರಳು",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_08_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "8. ನಾವು ಒಂದು ಮನೆಯನ್ನು ಕಟ್ಟೋಣ (Let Us Build a House)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Cement / ಸಿಮೆಂಟ್",
+    "word": "to build a wall / ಗೋಡೆ ಕಟ್ಟಲು"
+   },
+   {
+    "a": "Tree (wood) / ಮರ",
+    "word": "to make a door / ಬಾಗಿಲು ಮಾಡಲು"
+   },
+   {
+    "a": "Tiles / ಹೆಂಚು",
+    "word": "roof / ಮೇಲ್ಛಾವಣಿ"
+   }
+  ],
+  "q": "Match the objects with their uses / ವಸ್ತುಗಳ ಉಪಯೋಗವನ್ನು ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → to build a wall / ಗೋಡೆ ಕಟ್ಟಲು | (2) → to make a door / ಬಾಗಿಲು ಮಾಡಲು | (3) → roof / ಮೇಲ್ಛಾವಣಿ",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_08_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "8. ನಾವು ಒಂದು ಮನೆಯನ್ನು ಕಟ್ಟೋಣ (Let Us Build a House)",
+  "type": "vsa_1m",
+  "q": "Who am I? / ನಾನು ಯಾರು?\n1. I am not a permanent home. It is easy to move me from one place to another. / ನಾನು ಶಾಶ್ವತ ಮನೆ ಅಲ್ಲ. ನನ್ನನ್ನು ಒಂದೆಡೆಯಿಂದ ಮತ್ತೊಂದೆಡೆಗೆ ಸಾಗಿಸುವುದು ಸುಲಭ. ?\n2. I do not need many things to build me. I am very simple. / ನನ್ನನ್ನು ಕಟ್ಟಲು ಹೆಚ್ಚಿನ ವಸ್ತುಗಳು ಬೇಡ, ನಾನು ಬಲು ಸರಳ. ?\n3. I can withstand sun, rain and wind. Most people like me. / ನಾನು ಬಿಸಿಲು, ಮಳೆ, ಗಾಳಿ ತಡೆದುಕೊಳ್ಳುವೆ. ನನ್ನನ್ನು ಹೆಚ್ಚು ಜನರು ಇಷ್ಟಪಡುತ್ತಾರೆ. ?",
+  "ans": "1. Tent / ಗುಡಾರ (ಟೆಂಟ್)\n2. Hut / ಗುಡಿಸಲು\n3. Terrace house / ತಾರಸಿ ಮನೆ",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_08_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "8. ನಾವು ಒಂದು ಮನೆಯನ್ನು ಕಟ್ಟೋಣ (Let Us Build a House)",
+  "type": "vsa_1m",
+  "q": "Answer in one or two sentences / ಒಂದು ಅಥವಾ ಎರಡು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರಿಸಿ\n1. Why do we need a house? / ಮನೆ ನಮಗೆ ಏಕೆ ಬೇಕು?\n2. What materials are needed to build a house? / ಮನೆ ಕಟ್ಟಲು ಯಾವ ಯಾವ ಸಾಮಗ್ರಿಗಳು ಬೇಕು?\n3. Write three types of houses you have seen. / ನೀವು ನೋಡಿರುವ 3 ಮನೆಯ ವಿಧಗಳನ್ನು ಬರೆಯಿರಿ. ?",
+  "ans": "1. To protect us from sun, rain, wind, animals and thieves. / ಬಿಸಿಲು, ಮಳೆ, ಗಾಳಿ, ಪ್ರಾಣಿ, ಕಳ್ಳರಿಂದ ರಕ್ಷಣೆ ಪಡೆಯಲು ಮನೆ ಬೇಕು.\n2. Cement, bricks, iron, sand, wood / ಸಿಮೆಂಟ್, ಇಟ್ಟಿಗೆ, ಕಬ್ಬಿಣ, ಮರಳು, ಮರ\n3. Hut, tiled house, terrace house (tent) / ಗುಡಿಸಲು, ಹೆಂಚಿನ ಮನೆ, ತಾರಸಿ ಮನೆ (ಟೆಂಟ್)",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_08_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "8. ನಾವು ಒಂದು ಮನೆಯನ್ನು ಕಟ್ಟೋಣ (Let Us Build a House)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. A house with a roof made of tiles is called a ____ house. / ಮೇಲ್ಛಾವಣಿಗೆ ಹೆಂಚನ್ನು ಬಳಸಿರುವ ಮನೆಗಳಿಗೆ ____ ಮನೆ ಎನ್ನುವರು. ?\n2. A tent is not a ____ house. / ಗುಡಾರ (ಡೇರೆ) ಮನೆಗಳು ____ ಮನೆ ಅಲ್ಲ. ?\n3. Skyscrapers are ____ buildings. / ಗಗನಚುಂಬಿ ಕಟ್ಟಡಗಳು ____ ಕಟ್ಟಡಗಳು. ?",
+  "ans": "1. tiled / ಹೆಂಚಿನ\n2. permanent / ಶಾಶ್ವತ\n3. multi-storeyed / ಬಹುಮಹಡಿ",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_09_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "9. ನಮ್ಮ ಸುಂದರ ಮನೆ (Our Pretty House)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The house should be swept every day. / ಮನೆಯನ್ನು ಪ್ರತಿ ದಿನ ಗುಡಿಸಬೇಕು.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We should spill food everywhere in the house while eating. / ಮನೆಯಲ್ಲಿ ಎಲ್ಲೆಂದರಲ್ಲಿ ಆಹಾರ ಚೆಲ್ಲುತ್ತಾ ಊಟ ಮಾಡಬೇಕು.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The windows and doors of the house should always be closed. / ಮನೆಯ ಕಿಟಕಿ ಬಾಗಿಲು ಸದಾ ಮುಚ್ಚಿರಬೇಕು.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Write True or False / ಸರಿ ಅಥವಾ ತಪ್ಪು ಗುರುತಿಸಿ",
+  "ans": "1. True / ಸರಿ\n2. False / ತಪ್ಪು\n3. False / ತಪ್ಪು",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_09_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "9. ನಮ್ಮ ಸುಂದರ ಮನೆ (Our Pretty House)",
+  "type": "vsa_1m",
+  "q": "Answer in one or two sentences / ಒಂದು ಅಥವಾ ಎರಡು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರಿಸಿ\n1. Write three characteristics of a good home. / ಉತ್ತಮ ಮನೆಯ ಮೂರು ಲಕ್ಷಣಗಳನ್ನು ಬರೆಯಿರಿ. ?\n2. Why do we need a house? / ನಮಗೆ ಮನೆ ಏಕೆ ಬೇಕು?\n3. Write the names of 3 things used for home decoration. / ಮನೆಯ ಅಲಂಕಾರಕ್ಕೆ ಬಳಸುವ 3 ವಸ್ತುಗಳ ಹೆಸರನ್ನು ಬರೆಯಿರಿ. ?\n4. Name 3 occasions when you decorate your home. / ನೀವು ಮನೆಯನ್ನು ಅಲಂಕರಿಸುವ ಮೂರು ಸಂದರ್ಭಗಳನ್ನು ಹೆಸರಿಸಿ. ?",
+  "ans": "1. It should get fresh air and light; it should protect from rain, wind and sun; it should have a garden. / ಶುದ್ಧಗಾಳಿ-ಬೆಳಕು ಬರುವಂತಿರಬೇಕು; ಮಳೆ, ಗಾಳಿ, ಬಿಸಿಲಿನಿಂದ ರಕ್ಷಣೆ ನೀಡಬೇಕು; ಕೈತೋಟ ಇರಬೇಕು.\n2. For protection from sun, rain, wind, animals and thieves. / ಬಿಸಿಲು, ಮಳೆ, ಗಾಳಿ, ಪ್ರಾಣಿ, ಕಳ್ಳರಿಂದ ರಕ್ಷಣೆ ಪಡೆಯಲು.\n3. Flowers, mango leaves, balloons, coloured paper, flower vase (any three) / ಹೂವು, ಮಾವಿನ ಎಲೆ, ಬಲೂನ್, ಬಣ್ಣದ ಕಾಗದ, ಹೂದಾನಿ (ಯಾವುದಾದರೂ ಮೂರು)\n4. Festivals, birthdays, special functions / ಹಬ್ಬಗಳು, ಹುಟ್ಟುಹಬ್ಬ, ವಿಶೇಷ ಸಮಾರಂಭಗಳು",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_09_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "9. ನಮ್ಮ ಸುಂದರ ಮನೆ (Our Pretty House)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 75,
+  "q": "Draw a beautiful picture of a house and colour it. / ಮನೆಯ ಅಂದವಾದ ಚಿತ್ರ ಬರೆದು ಬಣ್ಣ ಹಾಕಿರಿ.",
+  "ans": "Picture of a house with roof, door and windows / ಮೇಲ್ಛಾವಣಿ, ಬಾಗಿಲು, ಕಿಟಕಿ ಇರುವ ಮನೆಯ ಚಿತ್ರ",
+  "marks": 4,
+  "obj": "ಕೌಶಲ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_09_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "9. ನಮ್ಮ ಸುಂದರ ಮನೆ (Our Pretty House)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Windows and doors / ಕಿಟಕಿ ಹಾಗೂ ಬಾಗಿಲುಗಳು",
+    "word": "to get fresh air and light / ಸ್ವಚ್ಛಗಾಳಿ ಮತ್ತು ಬೆಳಕು ಪಡೆಯಲು"
+   },
+   {
+    "a": "Roof / ಮೇಲ್ಛಾವಣಿ",
+    "word": "to protect from sunlight / ಸೂರ್ಯನ ಬೆಳಕಿನಿಂದ ರಕ್ಷಣೆ ಪಡೆಯಲು"
+   },
+   {
+    "a": "Garden / ಉದ್ಯಾನವನ",
+    "word": "to grow plants / ಗಿಡಗಳನ್ನು ಬೆಳೆಸಲು"
+   },
+   {
+    "a": "Drainage / ಚರಂಡಿ",
+    "word": "to let out used water / ಬಳಸಿದ ನೀರು ಹೊರ ಹಾಕಲು"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → to get fresh air and light / ಸ್ವಚ್ಛಗಾಳಿ ಮತ್ತು ಬೆಳಕು ಪಡೆಯಲು | (2) → to protect from sunlight / ಸೂರ್ಯನ ಬೆಳಕಿನಿಂದ ರಕ್ಷಣೆ ಪಡೆಯಲು | (3) → to grow plants / ಗಿಡಗಳನ್ನು ಬೆಳೆಸಲು | (4) → to let out used water / ಬಳಸಿದ ನೀರು ಹೊರ ಹಾಕಲು",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_09_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "9. ನಮ್ಮ ಸುಂದರ ಮನೆ (Our Pretty House)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. On festivals we decorate our house doors with ____ / ಹಬ್ಬದ ದಿನದಂದು ನಮ್ಮ ಮನೆಗಳನ್ನು ____ ಗಳಿಂದ ಸಿಂಗರಿಸುತ್ತೇವೆ. ?\n2. We put ____ every day in front of our house. / ನಮ್ಮ ಮನೆಯ ಮುಂದೆ ನಾವು ಪ್ರತಿನಿತ್ಯ ____ ಹಾಕುತ್ತೇವೆ. ?\n3. ____ and ____ should not be left around your house. / ನಿಮ್ಮ ಮನೆಯ ಸುತ್ತ-ಮುತ್ತ ____ ಮತ್ತು ____ ಇರದಂತೆ ನೋಡಿಕೊಳ್ಳಬೇಕು. ?\n4. We put waste in the ____ / ನಾವು ಕಸವನ್ನು ____ ನಲ್ಲಿ ಹಾಕಬೇಕು. ?",
+  "ans": "1. mango leaf festoons and flower garlands / ಮಾವಿನ ತೋರಣ ಮತ್ತು ಹೂವಿನ ಹಾರ\n2. rangoli / ರಂಗೋಲಿ\n3. dust, garbage / ಧೂಳು, ಕಸ\n4. dustbin / ಕಸದ ಬುಟ್ಟಿ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_10_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "10. ನಮ್ಮ ಜ್ಞಾನೇಂದ್ರಿಯಗಳು (Our Sense Organs)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Eye / ಕಣ್ಣು",
+    "word": "to see / ನೋಡಲು"
+   },
+   {
+    "a": "Ear / ಕಿವಿ",
+    "word": "to hear sounds / ಶಬ್ದ ತಿಳಿಯಲು"
+   },
+   {
+    "a": "Nose / ಮೂಗು",
+    "word": "to smell / ವಾಸನೆ ಗುರುತಿಸಲು"
+   },
+   {
+    "a": "Tongue / ನಾಲಿಗೆ",
+    "word": "to taste / ರುಚಿ ನೋಡಲು"
+   },
+   {
+    "a": "Skin / ಚರ್ಮ",
+    "word": "to feel touch / ಸ್ಪರ್ಶ ತಿಳಿಯಲು"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → to see / ನೋಡಲು | (2) → to hear sounds / ಶಬ್ದ ತಿಳಿಯಲು | (3) → to smell / ವಾಸನೆ ಗುರುತಿಸಲು | (4) → to taste / ರುಚಿ ನೋಡಲು | (5) → to feel touch / ಸ್ಪರ್ಶ ತಿಳಿಯಲು",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_10_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "10. ನಮ್ಮ ಜ್ಞಾನೇಂದ್ರಿಯಗಳು (Our Sense Organs)",
+  "type": "vsa_1m",
+  "q": "Name the sense organ used in these situations / ಈ ಸನ್ನಿವೇಶಗಳನ್ನು ಗುರುತಿಸಲು ಬಳಸುವ ಅಂಗದ ಹೆಸರನ್ನು ತಿಳಿಸಿ\n1. To know if the food is hot (by touching) / ಊಟ ಬಿಸಿಯಾಗಿದೆ ಎಂದು ಮುಟ್ಟಿ ತಿಳಿಯಲು ?\n2. To identify the sound of vehicles / ವಾಹನಗಳ ಶಬ್ದ ಗುರುತಿಸಲು ?\n3. To recognise the smell of a flower / ಹೂವಿನ ವಾಸನೆ ಗುರುತಿಸಲು ?",
+  "ans": "1. Skin / ಚರ್ಮ\n2. Ear / ಕಿವಿ\n3. Nose / ಮೂಗು",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_10_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "10. ನಮ್ಮ ಜ್ಞಾನೇಂದ್ರಿಯಗಳು (Our Sense Organs)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "We should read while watching TV. / ಟಿ.ವಿ ನೋಡುತ್ತಾ ಓದಬೇಕು.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Eating fruits and vegetables helps keep the skin healthy. / ಹಣ್ಣು, ತರಕಾರಿ ತಿನ್ನುವುದರಿಂದ ಚರ್ಮದ ಆರೋಗ್ಯ ಕಾಪಾಡಿಕೊಳ್ಳಬಹುದು.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Ears should be cleaned with a stick or pin. / ಕಿವಿಯನ್ನು ಕಡ್ಡಿ / ಪಿನ್ನಿನಿಂದ ಸ್ವಚ್ಛ ಮಾಡಬೇಕು.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "We should not eat food that is too hot. / ಅತಿಯಾಗಿ ಸುಡುವ ಆಹಾರ ಪದಾರ್ಥಗಳನ್ನು ಸೇವಿಸಬಾರದು.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We can make loud noises in the ears of friends. / ಗೆಳೆಯರ ಕಿವಿಯಲ್ಲಿ ಜೋರಾಗಿ ಶಬ್ದ ಮಾಡಬಹುದು.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Write True or False / ಸರಿ ಅಥವಾ ತಪ್ಪು ಗುರುತಿಸಿ",
+  "ans": "1. False / ತಪ್ಪು\n2. True / ಸರಿ\n3. False / ತಪ್ಪು\n4. True / ಸರಿ\n5. False / ತಪ್ಪು",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_10_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "10. ನಮ್ಮ ಜ್ಞಾನೇಂದ್ರಿಯಗಳು (Our Sense Organs)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "How many sense organs are there? Name them. / ಜ್ಞಾನೇಂದ್ರಿಯಗಳು ಎಷ್ಟು? ಅವು ಯಾವುವು?",
+  "ans": "There are five: eyes, ears, nose, tongue, skin. / ಐದು: ಕಣ್ಣು, ಕಿವಿ, ಮೂಗು, ನಾಲಿಗೆ, ಚರ್ಮ.",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_10_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "10. ನಮ್ಮ ಜ್ಞಾನೇಂದ್ರಿಯಗಳು (Our Sense Organs)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Write the work (function) of each sense organ. / ಜ್ಞಾನೇಂದ್ರಿಯಗಳ ಕಾರ್ಯಗಳನ್ನು ಬರೆಯಿರಿ.",
+  "ans": "Eye - to see; Ear - to hear; Nose - to smell; Tongue - to taste; Skin - to feel touch / ಕಣ್ಣು - ನೋಡಲು; ಕಿವಿ - ಕೇಳಲು; ಮೂಗು - ವಾಸನೆ ಗುರುತಿಸಲು; ನಾಲಿಗೆ - ರುಚಿ ನೋಡಲು; ಚರ್ಮ - ಸ್ಪರ್ಶ ತಿಳಿಯಲು",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_10_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "10. ನಮ್ಮ ಜ್ಞಾನೇಂದ್ರಿಯಗಳು (Our Sense Organs)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "What are sense organs? / ಜ್ಞಾನೇಂದ್ರಿಯಗಳು ಎಂದರೇನು?",
+  "ans": "The eyes, ears, nose, tongue and skin help us to see, hear, smell, taste and feel. So these five organs are called sense organs. / ಕಣ್ಣು, ಕಿವಿ, ಮೂಗು, ನಾಲಿಗೆ, ಚರ್ಮ ಇವು ನೋಡಲು, ಕೇಳಲು, ವಾಸನೆ ಗುರುತಿಸಲು, ರುಚಿ ನೋಡಲು, ಸ್ಪರ್ಶ ತಿಳಿಯಲು ಸಹಾಯಕ. ಆದ್ದರಿಂದ ಇವುಗಳನ್ನು ಜ್ಞಾನೇಂದ್ರಿಯಗಳು ಎನ್ನುವರು.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_10_007",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "10. ನಮ್ಮ ಜ್ಞಾನೇಂದ್ರಿಯಗಳು (Our Sense Organs)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. We have ____ sense organs. / ನಮಗೆ ____ ಜ್ಞಾನೇಂದ್ರಿಯಗಳು ಇವೆ. ?\n2. The ____ is the sense organ used to hear sounds. / ಶಬ್ದವನ್ನು ಆಲಿಸುವ ಜ್ಞಾನೇಂದ್ರಿಯ ____ ?\n3. Through our skin we feel ____ and ____ / ನಮ್ಮ ಚರ್ಮದಿಂದ ನಾವು ____ ಮತ್ತು ____ ನ್ನು ತಿಳಿಯುತ್ತೇವೆ. ?\n4. The ____ help us to see our surroundings. / ನಮ್ಮ ಪರಿಸರವನ್ನು ನೋಡಲು ____ ಸಹಾಯ ಮಾಡುತ್ತವೆ. ?",
+  "ans": "1. five / ಐದು\n2. ear / ಕಿವಿ\n3. touch, heat (hot and cold) / ಸ್ಪರ್ಶ, ಬಿಸಿ-ತಂಪು\n4. eyes / ಕಣ್ಣುಗಳು",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_11_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "11. ಹಲ್ಲುಗಳ ಮಹತ್ವ (Importance of Teeth)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Incisors / ಬಾಚಿಹಲ್ಲು",
+    "word": "to cut food / ಆಹಾರವನ್ನು ಕತ್ತರಿಸಲು"
+   },
+   {
+    "a": "Canines / ಕೋರೆಹಲ್ಲು",
+    "word": "to tear food / ಆಹಾರವನ್ನು ಸಿಗಿಯಲು"
+   },
+   {
+    "a": "Molars / ದವಡೆಹಲ್ಲು",
+    "word": "to grind food / ಆಹಾರವನ್ನು ಅರೆಯಲು"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → to cut food / ಆಹಾರವನ್ನು ಕತ್ತರಿಸಲು | (2) → to tear food / ಆಹಾರವನ್ನು ಸಿಗಿಯಲು | (3) → to grind food / ಆಹಾರವನ್ನು ಅರೆಯಲು",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_11_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "11. ಹಲ್ಲುಗಳ ಮಹತ್ವ (Importance of Teeth)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks (permanent teeth, 32, milk teeth) / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ (ಶಾಶ್ವತ ಹಲ್ಲು, 32, ಹಾಲು ಹಲ್ಲು)\n1. ____ teeth are found in children between one and six years of age. / ಒಂದು ವರ್ಷದಿಂದ 6 ವರ್ಷ ವಯಸ್ಸಿನ ಮಕ್ಕಳಲ್ಲಿ ____ ಹಲ್ಲುಗಳು ಕಂಡುಬರುತ್ತವೆ. ?\n2. The teeth that come in place of milk teeth are ____ / ಹಾಲು ಹಲ್ಲುಗಳ ಜಾಗದಲ್ಲಿ ಹುಟ್ಟುವ ಹಲ್ಲುಗಳೇ ____ ?\n3. Adults have a total of ____ teeth. / ವಯಸ್ಕರಿಗೆ ಒಟ್ಟು ____ ಹಲ್ಲುಗಳಿರುತ್ತವೆ. ?",
+  "ans": "1. Milk (deciduous) / ಹಾಲು\n2. permanent teeth / ಶಾಶ್ವತ ಹಲ್ಲುಗಳು\n3. 32 / 32",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_11_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "11. ಹಲ್ಲುಗಳ ಮಹತ್ವ (Importance of Teeth)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Teeth should be cleaned twice a day. / ದಿನಕ್ಕೆರಡು ಬಾರಿ ಹಲ್ಲುಗಳನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಬೇಕು.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Teeth spoil the beauty of the face. / ಹಲ್ಲುಗಳು ಮುಖದ ಸೌಂದರ್ಯವನ್ನು ಹಾಳು ಮಾಡುತ್ತವೆ.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Teeth should be cleaned after eating sweets. / ಸಿಹಿ ಪದಾರ್ಥ ತಿಂದ ನಂತರ ಹಲ್ಲುಗಳನ್ನು ಸ್ವಚ್ಛ ಮಾಡಬೇಕು.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The gaps between teeth should be cleaned with a stick or pin. / ಹಲ್ಲುಗಳ ಸಂದುಗಳನ್ನು ಕಡ್ಡಿ ಅಥವಾ ಪಿನ್ನಿನಿಂದ ಸ್ವಚ್ಛಗೊಳಿಸಬೇಕು.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Write True or False / ಸರಿ ಅಥವಾ ತಪ್ಪು ಗುರುತಿಸಿ",
+  "ans": "1. True / ಸರಿ\n2. False / ತಪ್ಪು\n3. True / ಸರಿ\n4. False / ತಪ್ಪು",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_11_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "11. ಹಲ್ಲುಗಳ ಮಹತ್ವ (Importance of Teeth)",
+  "type": "vsa_1m",
+  "q": "Which teeth help to eat these foods? / ಈ ಆಹಾರವನ್ನು ಅಗಿಯಲು ಯಾವ ಹಲ್ಲುಗಳು ಸಹಾಯ ಮಾಡುತ್ತವೆ?\n1. To chew dry coconut / ಕೊಬ್ಬರಿಯನ್ನು ಅಗಿಯಲು ?\n2. To tear (peel) sugarcane / ಕಬ್ಬನ್ನು ಸಿಗಿಯಲು ?\n3. To bite an apple / ಸೇಬು ಹಣ್ಣು ಕಚ್ಚಲು ?",
+  "ans": "1. Molars / ದವಡೆಹಲ್ಲು\n2. Canines / ಕೋರೆಹಲ್ಲು\n3. Incisors / ಬಾಚಿಹಲ್ಲು",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_11_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "11. ಹಲ್ಲುಗಳ ಮಹತ್ವ (Importance of Teeth)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "How many types of teeth are there? Name them and write their work. / ಹಲ್ಲುಗಳಲ್ಲಿ ಎಷ್ಟು ವಿಧಗಳಿವೆ? ಅವುಗಳ ಹೆಸರು ಮತ್ತು ಕಾರ್ಯ ತಿಳಿಸಿ.",
+  "ans": "Three types: incisors - to cut food; canines - to tear food; molars - to grind (chew) food. / ಮೂರು ವಿಧ: ಬಾಚಿಹಲ್ಲು - ಆಹಾರ ಕತ್ತರಿಸಲು; ಕೋರೆಹಲ್ಲು - ಆಹಾರ ಸಿಗಿಯಲು; ದವಡೆಹಲ್ಲು - ಆಹಾರ ಅರೆಯಲು.",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_11_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "11. ಹಲ್ಲುಗಳ ಮಹತ್ವ (Importance of Teeth)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Why do we need teeth? / ನಮಗೆ ಹಲ್ಲುಗಳು ಏಕೆ ಬೇಕು?",
+  "ans": "To chew food and to look beautiful (and to speak clearly). / ಆಹಾರ ಅಗಿಯಲು ಮತ್ತು ಸುಂದರವಾಗಿ ಕಾಣಲು (ಸ್ಪಷ್ಟವಾಗಿ ಮಾತನಾಡಲು) ಹಲ್ಲುಗಳು ಬೇಕು.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_11_007",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "11. ಹಲ್ಲುಗಳ ಮಹತ್ವ (Importance of Teeth)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "What are permanent teeth? / ಶಾಶ್ವತ ಹಲ್ಲುಗಳು ಎಂದರೇನು?",
+  "ans": "The teeth that come after the milk teeth fall are permanent teeth. They last for the whole life. / ಹಾಲು ಹಲ್ಲುಗಳು ಬಿದ್ದ ನಂತರ ಬರುವ ಹಲ್ಲುಗಳು ಶಾಶ್ವತ ಹಲ್ಲುಗಳು. ಇವು ಜೀವನಪೂರ್ತಿ ಉಳಿಯುತ್ತವೆ.",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_11_008",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "11. ಹಲ್ಲುಗಳ ಮಹತ್ವ (Importance of Teeth)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Why do carnivorous animals have canines? / ಮಾಂಸಾಹಾರಿ ಪ್ರಾಣಿಗಳಲ್ಲಿ ಕೋರೆ ಹಲ್ಲುಗಳಿರುತ್ತವೆ ಏಕೆ?",
+  "ans": "They use their sharp canines to catch and hold their prey and tear the flesh. / ಬೇಟೆಯನ್ನು ಹಿಡಿಯಲು, ಕೊಲ್ಲಲು ಮತ್ತು ಮಾಂಸ ಸಿಗಿಯಲು ಚೂಪಾದ ಕೋರೆಹಲ್ಲುಗಳನ್ನು ಬಳಸುತ್ತವೆ.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_evsbi_12_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "12. ಅಪಾಯ - ಅಪಘಾತ (Danger - Accident)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "We should stand in a queue while boarding the bus. / ಬಸ್ ಹತ್ತುವಾಗ ಸರತಿ ಸಾಲಿನಲ್ಲಿ ನಿಲ್ಲಬೇಕು.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Do not put your hands outside the window while travelling in vehicles. / ವಾಹನಗಳಲ್ಲಿ ಪ್ರಯಾಣಿಸುವಾಗ ಕಿಟಕಿಯ ಹೊರಗೆ ಕೈ ಹಾಕಬಾರದು.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We can put a matchstick in the ear. / ಬೆಂಕಿ ಕಡ್ಡಿಯನ್ನು ಕಿವಿಯಲ್ಲಿ ಹಾಕಬಹುದು.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "We can make loud noise while travelling in vehicles. / ವಾಹನಗಳಲ್ಲಿ ಪ್ರಯಾಣಿಸುವಾಗ ಜೋರಾಗಿ ಗಲಾಟೆ ಮಾಡಬಹುದು.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Write True or False / ಸರಿ ಅಥವಾ ತಪ್ಪು ಗುರುತಿಸಿ",
+  "ans": "1. True / ಸರಿ\n2. True / ಸರಿ\n3. False / ತಪ್ಪು\n4. False / ತಪ್ಪು",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_12_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "12. ಅಪಾಯ - ಅಪಘಾತ (Danger - Accident)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks (vessel holder, accidents, being careful, open, elders) / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ (ಇಕ್ಕಳ, ಅಪಘಾತಕ್ಕೆ, ಎಚ್ಚರಿಕೆಯಿಂದಿದ್ದರೆ, ಬಯಲು, ಹಿರಿಯರ)\n1. Hurry is the reason for ____ / ಅವಸರವೇ ____ ಕಾರಣ. ?\n2. Accidents can be avoided by ____ / ____ ಅಪಘಾತಗಳನ್ನು ತಪ್ಪಿಸಬಹುದು. ?\n3. Hot vessels should be removed using a ____ / ಬಿಸಿ ಪಾತ್ರೆಗಳನ್ನು ____ ಉಪಯೋಗಿಸಿ ತೆಗೆಯಬೇಕು. ?\n4. We should take the help of ____ to learn swimming. / ಈಜು ಕಲಿಯಲು ____ ರ ಸಹಾಯ ಪಡೆಯಬೇಕು. ?\n5. A kite should be flown in an ____ area. / ಗಾಳಿಪಟವನ್ನು ____ ಪ್ರದೇಶದಲ್ಲಿ ಹಾರಿಸಬೇಕು. ?",
+  "ans": "1. accidents / ಅಪಘಾತಕ್ಕೆ\n2. being careful / ಎಚ್ಚರಿಕೆಯಿಂದಿದ್ದರೆ\n3. vessel holder (tongs) / ಇಕ್ಕಳ\n4. elders / ಹಿರಿಯ\n5. open / ಬಯಲು",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_12_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "12. ಅಪಾಯ - ಅಪಘಾತ (Danger - Accident)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Playing / ಆಟವಾಡುವುದು",
+    "word": "Ground / ಮೈದಾನ"
+   },
+   {
+    "a": "Movement of vehicles / ವಾಹನ ಸಂಚಾರ",
+    "word": "Road / ರಸ್ತೆ"
+   },
+   {
+    "a": "Queue / ಸರತಿ ಸಾಲು",
+    "word": "at the bank / ಬ್ಯಾಂಕು"
+   },
+   {
+    "a": "Crossing the road / ರಸ್ತೆ ದಾಟುವುದು",
+    "word": "Zebra crossing / ಝೀಬ್ರಾ ಪಟ್ಟಿ"
+   },
+   {
+    "a": "Fireworks / ಪಟಾಕಿ",
+    "word": "help of elders / ಹಿರಿಯರ ಸಹಾಯ"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → Ground / ಮೈದಾನ | (2) → Road / ರಸ್ತೆ | (3) → at the bank / ಬ್ಯಾಂಕು | (4) → Zebra crossing / ಝೀಬ್ರಾ ಪಟ್ಟಿ | (5) → help of elders / ಹಿರಿಯರ ಸಹಾಯ",
+  "marks": 5,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_12_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "12. ಅಪಾಯ - ಅಪಘಾತ (Danger - Accident)",
+  "type": "vsa_1m",
+  "q": "Answer in a word or sentence / ಪದ ಅಥವಾ ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ\n1. What will you do when cooking oil is spilled on the floor? / ನೆಲದ ಮೇಲೆ ಅಡುಗೆ ಎಣ್ಣೆ ಚೆಲ್ಲಿದಾಗ ನೀನೇನು ಮಾಡುವೆ?\n2. Why should we not sharpen a pencil with a blade? / ಬ್ಲೇಡಿನಿಂದ ಪೆನ್ಸಿಲ್ಲನ್ನು ಚೂಪುಗೊಳಿಸಬಾರದು ಏಕೆ?\n3. Why should we not board a moving vehicle? / ಚಲಿಸುತ್ತಿರುವ ವಾಹನವನ್ನು ಹತ್ತಬಾರದು ಏಕೆ?",
+  "ans": "1. I will wipe it with a cloth and clean it. / ಬಟ್ಟೆಯಿಂದ ಒರೆಸಿ ಸ್ವಚ್ಛಗೊಳಿಸುವೆ.\n2. Because the hand may get cut (injured). / ಕೈಗೆ ಗಾಯವಾಗುವ ಸಾಧ್ಯತೆ ಇರುತ್ತದೆ.\n3. Because we may fall down and get hurt. / ಕೆಳಗೆ ಬಿದ್ದು ಗಾಯವಾಗುವ ಸಾಧ್ಯತೆ ಇರುತ್ತದೆ.",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ }
+]

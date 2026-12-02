@@ -1,0 +1,2228 @@
+[
+ {
+  "id": "q_3_evsbi_13_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ನಮ್ಮ ಬಳಕೆಗೆ ಇರುವ ಸೌಲಭ್ಯಗಳು (Facilities for Our Use)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks choosing the correct answer / ಸರಿಯಾದ ಉತ್ತರ ಆರಿಸಿ ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. ____ are arranged neatly on the shelves in a library. (vegetables, books, fruits, snakes) / ಗ್ರಂಥಾಲಯದಲ್ಲಿ ____ ಗಳನ್ನು ವ್ಯವಸ್ಥಿತವಾಗಿ ಕಪಾಟಿನಲ್ಲಿ ಜೋಡಿಸಿರುತ್ತಾರೆ. (ತರಕಾರಿ, ಪುಸ್ತಕ, ಹಣ್ಣು, ಹಾವು) ?\n2. The place where a bus stops is called a ____ (bus stand, railway station, airport, auto stand) / ಬಸ್ಸು ಬಂದು ನಿಲ್ಲುವ ಸ್ಥಳವನ್ನು ____ ಎಂದು ಕರೆಯುವರು. (ಬಸ್ ನಿಲ್ದಾಣ, ರೈಲ್ವೆ ನಿಲ್ದಾಣ, ವಿಮಾನ ನಿಲ್ದಾಣ, ಆಟೋ ನಿಲ್ದಾಣ) ?\n3. ____ cannot be called a public facility. (park, bank, home, library) / ____ ಅನ್ನು ಸಾರ್ವಜನಿಕ ಸೌಲಭ್ಯವೆಂದು ಕರೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ. (ಉದ್ಯಾನವನ, ಬ್ಯಾಂಕ್, ಮನೆ, ಗ್ರಂಥಾಲಯ) ?\n4. When we are unwell we visit the ____ (bank, hospital, post office, police station) / ಆರೋಗ್ಯ ಹದಗೆಟ್ಟಾಗ ನಾವು ____ ಗೆ ಭೇಟಿ ನೀಡುತ್ತೇವೆ. (ಬ್ಯಾಂಕ್, ಆಸ್ಪತ್ರೆ, ಅಂಚೆಕಚೇರಿ, ಪೊಲೀಸ್ ಸ್ಟೇಷನ್) ?",
+  "ans": "1. Books / ಪುಸ್ತಕ\n2. bus stand / ಬಸ್ ನಿಲ್ದಾಣ\n3. Home / ಮನೆ\n4. hospital / ಆಸ್ಪತ್ರೆ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_13_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ನಮ್ಮ ಬಳಕೆಗೆ ಇರುವ ಸೌಲಭ್ಯಗಳು (Facilities for Our Use)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Library / ಗ್ರಂಥಾಲಯ",
+    "word": "Books, newspapers / ಪುಸ್ತಕ, ವಾರ್ತಾಪತ್ರಿಕೆ"
+   },
+   {
+    "a": "Bus stand / ಬಸ್ ನಿಲ್ದಾಣ",
+    "word": "Buses, passengers, driver / ಬಸ್ಸುಗಳು, ಪ್ರಯಾಣಿಕರು, ಡ್ರೈವರ್"
+   },
+   {
+    "a": "Post office / ಅಂಚೆಕಚೇರಿ",
+    "word": "Postmaster, letters / ಪೋಸ್ಟ್ ಮಾಸ್ಟರ್, ಪತ್ರಗಳು"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → Books, newspapers / ಪುಸ್ತಕ, ವಾರ್ತಾಪತ್ರಿಕೆ | (2) → Buses, passengers, driver / ಬಸ್ಸುಗಳು, ಪ್ರಯಾಣಿಕರು, ಡ್ರೈವರ್ | (3) → Postmaster, letters / ಪೋಸ್ಟ್ ಮಾಸ್ಟರ್, ಪತ್ರಗಳು",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_13_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ನಮ್ಮ ಬಳಕೆಗೆ ಇರುವ ಸೌಲಭ್ಯಗಳು (Facilities for Our Use)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Hospital / ಆಸ್ಪತ್ರೆ",
+    "word": "Doctors, nurses, patients / ವೈದ್ಯರು, ನರ್ಸ್, ರೋಗಿಗಳು"
+   },
+   {
+    "a": "Market / ಮಾರುಕಟ್ಟೆ",
+    "word": "Vegetables, fruits, shops / ತರಕಾರಿ, ಹಣ್ಣುಗಳು, ಅಂಗಡಿಗಳು"
+   },
+   {
+    "a": "Park / ಉದ್ಯಾನವನ",
+    "word": "Children, swing, slide / ಮಕ್ಕಳು, ಜೋಕಾಲಿ, ಜಾರುಬಂಡಿ"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → Doctors, nurses, patients / ವೈದ್ಯರು, ನರ್ಸ್, ರೋಗಿಗಳು | (2) → Vegetables, fruits, shops / ತರಕಾರಿ, ಹಣ್ಣುಗಳು, ಅಂಗಡಿಗಳು | (3) → Children, swing, slide / ಮಕ್ಕಳು, ಜೋಕಾಲಿ, ಜಾರುಬಂಡಿ",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_13_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ನಮ್ಮ ಬಳಕೆಗೆ ಇರುವ ಸೌಲಭ್ಯಗಳು (Facilities for Our Use)",
+  "type": "vsa_1m",
+  "q": "What would you do in these situations? / ಈ ಸಂದರ್ಭಗಳಲ್ಲಿ ನೀವು ಏನು ಮಾಡುತ್ತೀರಿ?\n1. Water is continuously flowing from the tap. / ನೀರಿನ ಕೊಳವೆಯಿಂದ ನೀರು ನಿರಂತರವಾಗಿ ಹರಿಯುತ್ತಿದೆ. ?\n2. The street light is still burning at 9 in the morning. / ಬೆಳಿಗ್ಗೆ 9 ಗಂಟೆಯಾದರೂ ಬೀದಿ ದೀಪ ಇನ್ನೂ ಉರಿಯುತ್ತಿದೆ. ?\n3. Someone is throwing garbage near your school. / ನಿಮ್ಮ ಶಾಲೆಯ ಬಳಿ ಯಾರಾದರೂ ಕಸ ಎಸೆಯುತ್ತಿದ್ದಾರೆ. ?\n4. Someone is damaging the temple in your village. / ನಿಮ್ಮ ಊರಿನ ದೇವಾಲಯವನ್ನು ಯಾರಾದರೂ ಹಾಳು ಮಾಡುತ್ತಿದ್ದಾರೆ. ?",
+  "ans": "1. I will close the tap (and inform elders if it is broken). / ನಲ್ಲಿಯನ್ನು ನಿಲ್ಲಿಸುತ್ತೇನೆ (ಹಾಳಾಗಿದ್ದರೆ ಹಿರಿಯರಿಗೆ ತಿಳಿಸುತ್ತೇನೆ).\n2. I will inform the Gram Panchayat / elders to switch it off. / ಗ್ರಾಮ ಪಂಚಾಯಿತಿಗೆ / ಹಿರಿಯರಿಗೆ ತಿಳಿಸಿ ಆರಿಸುವಂತೆ ಮಾಡುತ್ತೇನೆ.\n3. I will politely tell them to put it in the dustbin. / ಕಸವನ್ನು ಕಸದ ಬುಟ್ಟಿಗೆ ಹಾಕುವಂತೆ ವಿನಯದಿಂದ ತಿಳಿಸುತ್ತೇನೆ.\n4. I will tell elders / the panchayat to stop them. / ಹಿರಿಯರಿಗೆ / ಪಂಚಾಯಿತಿಗೆ ತಿಳಿಸಿ ತಡೆಯುವಂತೆ ಮಾಡುತ್ತೇನೆ.",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_13_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ನಮ್ಮ ಬಳಕೆಗೆ ಇರುವ ಸೌಲಭ್ಯಗಳು (Facilities for Our Use)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Public facilities should be destroyed. / ಸಾರ್ವಜನಿಕ ಸೌಲಭ್ಯಗಳನ್ನು ಹಾಳು ಮಾಡಬೇಕು.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Books should be read silently in the library. / ಗ್ರಂಥಾಲಯದಲ್ಲಿ ಪುಸ್ತಕಗಳನ್ನು ಮೌನವಾಗಿ ಓದಬೇಕು.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The hospital premises should not be made dirty. / ಆಸ್ಪತ್ರೆಯ ಆವರಣವನ್ನು ಕಲುಷಿತಗೊಳಿಸಬಾರದು.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The post office is an example of a personal facility. / ಅಂಚೆಕಚೇರಿಯು ವೈಯಕ್ತಿಕ ಸೌಲಭ್ಯದ ಉದಾಹರಣೆಯಾಗಿದೆ.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Protecting public facilities is the responsibility of all of us. / ಸಾರ್ವಜನಿಕ ಸೌಲಭ್ಯಗಳನ್ನು ರಕ್ಷಿಸುವುದು ನಮ್ಮೆಲ್ಲರ ಜವಾಬ್ದಾರಿಯಾಗಿದೆ.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False / ಸರಿ ಅಥವಾ ತಪ್ಪು ಗುರುತಿಸಿ",
+  "ans": "1. False / ತಪ್ಪು\n2. True / ಸರಿ\n3. True / ಸರಿ\n4. False / ತಪ್ಪು\n5. True / ಸರಿ",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_13_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ನಮ್ಮ ಬಳಕೆಗೆ ಇರುವ ಸೌಲಭ್ಯಗಳು (Facilities for Our Use)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "Street light / ಬೀದಿದೀಪ",
+     "House light / ಮನೆದೀಪ"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "",
+    "options": [
+     "Park / ಉದ್ಯಾನವನ",
+     "Garden in the house / ಮನೆಯ ತೋಟ"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "",
+    "options": [
+     "Your cycle / ನಿಮ್ಮ ಸೈಕಲ್",
+     "Government bus / ಸರ್ಕಾರಿ ಬಸ್"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "",
+    "options": [
+     "Police station / ಪೊಲೀಸ್ ಠಾಣೆ",
+     "House / ಮನೆ"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "",
+    "options": [
+     "Field near the house / ಮನೆಯ ಹೊಲ",
+     "Road / ರಸ್ತೆ"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Circle the public facility / ಸಾರ್ವಜನಿಕ ಸೌಲಭ್ಯಕ್ಕೆ ಸುತ್ತು ಹಾಕಿ",
+  "ans": "1. Street light / ಬೀದಿದೀಪ\n2. Park / ಉದ್ಯಾನವನ\n3. Government bus / ಸರ್ಕಾರಿ ಬಸ್\n4. Police station / ಪೊಲೀಸ್ ಠಾಣೆ\n5. Road / ರಸ್ತೆ",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_13_007",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ನಮ್ಮ ಬಳಕೆಗೆ ಇರುವ ಸೌಲಭ್ಯಗಳು (Facilities for Our Use)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Write the rules to be followed in a library. / ಗ್ರಂಥಾಲಯದಲ್ಲಿ ಪಾಲಿಸಬೇಕಾದ ನಿಯಮಗಳನ್ನು ಬರೆಯಿರಿ.",
+  "ans": "Keep silence, handle books carefully, do not tear pages, put books back in their place. / ಮೌನ ಕಾಪಾಡಬೇಕು, ಪುಸ್ತಕಗಳನ್ನು ಜಾಗರೂಕತೆಯಿಂದ ಬಳಸಬೇಕು, ಪುಟ ಹರಿಯಬಾರದು, ಓದಿದ ನಂತರ ಪುಸ್ತಕವನ್ನು ಅದರ ಜಾಗದಲ್ಲಿ ಇಡಬೇಕು.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_13_008",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ನಮ್ಮ ಬಳಕೆಗೆ ಇರುವ ಸೌಲಭ್ಯಗಳು (Facilities for Our Use)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "What facilities are available at your local bus stand? / ನಿಮ್ಮ ಸ್ಥಳೀಯ ಬಸ್ ನಿಲ್ದಾಣದಲ್ಲಿ ಯಾವ ಸೌಲಭ್ಯಗಳು ಲಭ್ಯವಿವೆ?",
+  "ans": "Sample: seating, drinking water, toilets, shops, hotels, enquiry counter. / ಮಾದರಿ: ಕುಳಿತುಕೊಳ್ಳುವ ವ್ಯವಸ್ಥೆ, ಕುಡಿಯುವ ನೀರು, ಶೌಚಾಲಯ, ಅಂಗಡಿಗಳು, ಹೋಟೆಲ್, ವಿಚಾರಣಾ ಕೇಂದ್ರ.",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_13_009",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ನಮ್ಮ ಬಳಕೆಗೆ ಇರುವ ಸೌಲಭ್ಯಗಳು (Facilities for Our Use)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "How do you and your friends keep your school clean? / ನೀವು ಮತ್ತು ನಿಮ್ಮ ಸ್ನೇಹಿತರು ಶಾಲೆಯನ್ನು ಹೇಗೆ ಸ್ವಚ್ಛವಾಗಿಡುತ್ತೀರಿ?",
+  "ans": "We sweep the classroom, put waste in the dustbin, do not spit or litter and keep the toilets clean. / ತರಗತಿ ಗುಡಿಸುತ್ತೇವೆ, ಕಸವನ್ನು ಕಸದ ಬುಟ್ಟಿಗೆ ಹಾಕುತ್ತೇವೆ, ಎಲ್ಲೆಂದರಲ್ಲಿ ಉಗುಳುವುದಿಲ್ಲ, ಶೌಚಾಲಯ ಸ್ವಚ್ಛವಾಗಿಡುತ್ತೇವೆ.",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_13_010",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ನಮ್ಮ ಬಳಕೆಗೆ ಇರುವ ಸೌಲಭ್ಯಗಳು (Facilities for Our Use)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Why should we protect public facilities? / ನಾವು ಸಾರ್ವಜನಿಕ ಸೌಲಭ್ಯಗಳನ್ನು ಏಕೆ ರಕ್ಷಿಸಬೇಕು?",
+  "ans": "Public facilities are for everyone. They are built with public money. If we protect them, all people can use them for a long time. / ಸಾರ್ವಜನಿಕ ಸೌಲಭ್ಯಗಳು ಎಲ್ಲರಿಗಾಗಿ ಇವೆ, ಸಾರ್ವಜನಿಕರ ಹಣದಿಂದ ನಿರ್ಮಿಸಲಾಗಿದೆ. ರಕ್ಷಿಸಿದರೆ ಎಲ್ಲರೂ ಬಹುಕಾಲ ಬಳಸಬಹುದು.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_evsbi_13_011",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ನಮ್ಮ ಬಳಕೆಗೆ ಇರುವ ಸೌಲಭ್ಯಗಳು (Facilities for Our Use)",
+  "type": "vsa_1m",
+  "activity": "picword",
+  "items": [
+   {
+    "img": "images/e3_l13_watertank.jpg",
+    "ans": "Water tank / ನೀರಿನ ಟ್ಯಾಂಕ್"
+   },
+   {
+    "img": "images/e3_l13_school.jpg",
+    "ans": "Government school / ಸರ್ಕಾರಿ ಶಾಲೆ"
+   },
+   {
+    "img": "images/e3_l13_library.jpg",
+    "ans": "Library / ಗ್ರಂಥಾಲಯ"
+   },
+   {
+    "img": "images/e3_l13_hospital.jpg",
+    "ans": "Hospital / ಆಸ್ಪತ್ರೆ"
+   },
+   {
+    "img": "images/e3_l13_park.jpg",
+    "ans": "Park / ಉದ್ಯಾನವನ"
+   }
+  ],
+  "q": "Look at the pictures and write the names of the public facilities / ಚಿತ್ರ ನೋಡಿ ಸಾರ್ವಜನಿಕ ಸೌಲಭ್ಯಗಳ ಹೆಸರು ಬರೆಯಿರಿ",
+  "ans": "1. Water tank / ನೀರಿನ ಟ್ಯಾಂಕ್\n2. Government school / ಸರ್ಕಾರಿ ಶಾಲೆ\n3. Library / ಗ್ರಂಥಾಲಯ\n4. Hospital / ಆಸ್ಪತ್ರೆ\n5. Park / ಉದ್ಯಾನವನ",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_14_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "14. ಸಾರಿಗೆ ವಿಧಾನಗಳು (Modes of Transport)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Bus / ಬಸ್ಸು",
+    "word": "moves on road / ರಸ್ತೆಯ ಮೇಲೆ ಚಲಿಸುತ್ತದೆ"
+   },
+   {
+    "a": "Train / ರೈಲು",
+    "word": "moves on rails / ಹಳಿಗಳ ಮೇಲೆ ಚಲಿಸುತ್ತದೆ"
+   },
+   {
+    "a": "Aeroplane / ವಿಮಾನ",
+    "word": "moves in air / ಗಾಳಿಯಲ್ಲಿ ಚಲಿಸುತ್ತದೆ"
+   },
+   {
+    "a": "Ship / ಹಡಗು",
+    "word": "moves on water / ನೀರಿನ ಮೇಲೆ ಚಲಿಸುತ್ತದೆ"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → moves on road / ರಸ್ತೆಯ ಮೇಲೆ ಚಲಿಸುತ್ತದೆ | (2) → moves on rails / ಹಳಿಗಳ ಮೇಲೆ ಚಲಿಸುತ್ತದೆ | (3) → moves in air / ಗಾಳಿಯಲ್ಲಿ ಚಲಿಸುತ್ತದೆ | (4) → moves on water / ನೀರಿನ ಮೇಲೆ ಚಲಿಸುತ್ತದೆ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_14_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "14. ಸಾರಿಗೆ ವಿಧಾನಗಳು (Modes of Transport)",
+  "type": "vsa_1m",
+  "q": "Answer in a word or a sentence / ಒಂದು ಪದ ಅಥವಾ ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ\n1. Name a vehicle which can run without fuel. / ಇಂಧನವಿಲ್ಲದೆ ಚಲಿಸುವ ಒಂದು ವಾಹನದ ಹೆಸರು ಬರೆ. ?\n2. How do we travel from India to another country (e.g. Japan)? / ನಾವು ಭಾರತದಿಂದ ಬೇರೆ ದೇಶಕ್ಕೆ (ಉದಾ: ಜಪಾನ್) ಹೇಗೆ ಪ್ರಯಾಣಿಸುತ್ತೇವೆ?\n3. Ramu wants to shift his household things to his new house. Which vehicle will you suggest? / ರಾಮು ಮನೆಯ ವಸ್ತುಗಳನ್ನು ಹೊಸ ಮನೆಗೆ ಸಾಗಿಸಲು ಬಯಸುತ್ತಾನೆ. ಯಾವ ವಾಹನ ಸಲಹೆ ನೀಡುವಿರಿ?\n4. You and your friend want to go to a nearby temple without spending money. How will you go? / ನೀನು ಮತ್ತು ನಿನ್ನ ಗೆಳೆಯ ಹಣ ಖರ್ಚು ಮಾಡದೆ ಹತ್ತಿರದ ದೇವಸ್ಥಾನಕ್ಕೆ ಹೇಗೆ ಹೋಗುವಿರಿ?",
+  "ans": "1. Bicycle (bullock cart) / ಸೈಕಲ್ (ಎತ್ತಿನಗಾಡಿ)\n2. By aeroplane or ship / ವಿಮಾನ ಅಥವಾ ಹಡಗಿನ ಮೂಲಕ\n3. Lorry (goods auto / tempo) / ಲಾರಿ (ಲಗೇಜ್ ಆಟೋ / ಟೆಂಪೋ)\n4. On foot (walking) or by bicycle / ನಡೆದುಕೊಂಡು ಅಥವಾ ಸೈಕಲ್‌ನಲ್ಲಿ",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_14_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "14. ಸಾರಿಗೆ ವಿಧಾನಗಳು (Modes of Transport)",
+  "type": "vsa_1m",
+  "q": "Solve the riddles / ಒಗಟುಗಳನ್ನು ಬಿಡಿಸಿ\n1. I am a land vehicle. I carry people. I run on rails. Who am I? / ನಾನು ನೆಲದ ಮೇಲೆ ಚಲಿಸುವೆ, ಜನರನ್ನು ಸಾಗಿಸುವೆ, ಹಳಿಗಳ ಮೇಲೆ ಚಲಿಸುವೆ. ನಾನು ಯಾರು?\n2. I am a vehicle with 4 wheels. I take patients to hospital in an emergency. Who am I? / ನಾನು 4 ಚಕ್ರದ ವಾಹನ, ರೋಗಿಗಳನ್ನು ತುರ್ತಾಗಿ ಆಸ್ಪತ್ರೆಗೆ ಸಾಗಿಸುವೆ. ನಾನು ಯಾರು?",
+  "ans": "1. Train / ರೈಲು\n2. Ambulance / ಆಂಬುಲೆನ್ಸ್",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_14_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "14. ಸಾರಿಗೆ ವಿಧಾನಗಳು (Modes of Transport)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks (T.T.E., engine driver, safai karmachari, porter) / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ (ಟಿ.ಟಿ.ಇ., ಎಂಜಿನ್ ಚಾಲಕ, ಸಫಾಯಿ ಕರ್ಮಚಾರಿ, ಕೂಲಿ)\n1. ____ cleans the railway station. / ____ ರೈಲು ನಿಲ್ದಾಣವನ್ನು ಸ್ವಚ್ಛ ಮಾಡುತ್ತಾನೆ. ?\n2. ____ carries luggage. / ____ ಸಾಮಾನುಗಳನ್ನು ಹೊರುತ್ತಾನೆ. ?\n3. ____ drives the train. / ____ ರೈಲನ್ನು ನಡೆಸುತ್ತಾನೆ. ?\n4. ____ checks the tickets. / ____ ಟಿಕೆಟ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸುತ್ತಾನೆ. ?",
+  "ans": "1. Safai karmachari (cleaner) / ಸಫಾಯಿ ಕರ್ಮಚಾರಿ\n2. Porter / ಕೂಲಿ\n3. Engine driver / ಎಂಜಿನ್ ಚಾಲಕ\n4. T.T.E. / ಟಿ.ಟಿ.ಇ.",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_14_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "14. ಸಾರಿಗೆ ವಿಧಾನಗಳು (Modes of Transport)",
+  "type": "vsa_1m",
+  "activity": "picword",
+  "items": [
+   {
+    "img": "images/e3_l14_cycle.jpg",
+    "ans": "Bicycle - short distance / ಸೈಕಲ್ - ಸಮೀಪದ ಪ್ರಯಾಣ"
+   },
+   {
+    "img": "images/e3_l14_ship.jpg",
+    "ans": "Ship - long distance / ಹಡಗು - ದೂರದ ಪ್ರಯಾಣ"
+   },
+   {
+    "img": "images/e3_l14_plane.jpg",
+    "ans": "Aeroplane - long distance / ವಿಮಾನ - ದೂರದ ಪ್ರಯಾಣ"
+   },
+   {
+    "img": "images/e3_l14_auto.jpg",
+    "ans": "Auto rickshaw - short distance / ಆಟೋ - ಸಮೀಪದ ಪ್ರಯಾಣ"
+   }
+  ],
+  "q": "Name the vehicle and write whether it is for short or long distance travel / ವಾಹನದ ಹೆಸರು ಬರೆದು ಸಮೀಪದ ಅಥವಾ ದೂರದ ಪ್ರಯಾಣಕ್ಕೆ ಎಂದು ಬರೆಯಿರಿ",
+  "ans": "1. Bicycle - short distance / ಸೈಕಲ್ - ಸಮೀಪದ ಪ್ರಯಾಣ\n2. Ship - long distance / ಹಡಗು - ದೂರದ ಪ್ರಯಾಣ\n3. Aeroplane - long distance / ವಿಮಾನ - ದೂರದ ಪ್ರಯಾಣ\n4. Auto rickshaw - short distance / ಆಟೋ - ಸಮೀಪದ ಪ್ರಯಾಣ",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_14_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "14. ಸಾರಿಗೆ ವಿಧಾನಗಳು (Modes of Transport)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 45,
+  "q": "Classify into ancient and modern modes of transport: car, bus, camel cart, donkey, train, truck, horse cart, aeroplane, bullock cart, mules / ಪ್ರಾಚೀನ ಮತ್ತು ಆಧುನಿಕ ಸಾರಿಗೆಗಳಾಗಿ ವಿಂಗಡಿಸಿ: ಕಾರು, ಬಸ್ಸು, ಒಂಟೆಗಾಡಿ, ಕತ್ತೆ, ರೈಲು, ಲಾರಿ, ಕುದುರೆಗಾಡಿ, ವಿಮಾನ, ಎತ್ತಿನಗಾಡಿ, ಹೇಸರಗತ್ತೆ",
+  "ans": "Ancient: camel cart, donkey, horse cart, bullock cart, mules; Modern: car, bus, train, truck, aeroplane / ಪ್ರಾಚೀನ: ಒಂಟೆಗಾಡಿ, ಕತ್ತೆ, ಕುದುರೆಗಾಡಿ, ಎತ್ತಿನಗಾಡಿ, ಹೇಸರಗತ್ತೆ; ಆಧುನಿಕ: ಕಾರು, ಬಸ್ಸು, ರೈಲು, ಲಾರಿ, ವಿಮಾನ",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_14_007",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "14. ಸಾರಿಗೆ ವಿಧಾನಗಳು (Modes of Transport)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 70,
+  "q": "Draw a picture of your favourite vehicle and colour it. / ನಿಮ್ಮ ಮೆಚ್ಚಿನ ವಾಹನದ ಚಿತ್ರ ಬರೆದು ಬಣ್ಣ ಹಾಕಿ.",
+  "ans": "Picture of any vehicle / ಯಾವುದಾದರೂ ವಾಹನದ ಚಿತ್ರ",
+  "marks": 5,
+  "obj": "ಕೌಶಲ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_14_008",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "14. ಸಾರಿಗೆ ವಿಧಾನಗಳು (Modes of Transport)",
+  "type": "vsa_1m",
+  "activity": "picword",
+  "items": [
+   {
+    "img": "images/e3_l14_driver.jpg",
+    "ans": "Driver - drives the vehicle / ಚಾಲಕಿ - ವಾಹನ ಚಲಾಯಿಸುತ್ತಾರೆ"
+   },
+   {
+    "img": "images/e3_l14_autodriver.jpg",
+    "ans": "Auto driver - drives the auto / ಆಟೋ ಚಾಲಕ - ಆಟೋ ಓಡಿಸುತ್ತಾರೆ"
+   },
+   {
+    "img": "images/e3_l14_conductor.jpg",
+    "ans": "Conductor - gives tickets / ಕಂಡಕ್ಟರ್ - ಟಿಕೆಟ್ ನೀಡುತ್ತಾರೆ"
+   },
+   {
+    "img": "images/e3_l14_cleaner.jpg",
+    "ans": "Cleaner - cleans the place / ಸ್ವಚ್ಛತಾ ಕರ್ಮಿ - ಸ್ವಚ್ಛ ಮಾಡುತ್ತಾರೆ"
+   },
+   {
+    "img": "images/e3_l14_porter.jpg",
+    "ans": "Porter - carries luggage / ಕೂಲಿ - ಸಾಮಾನು ಹೊರುತ್ತಾರೆ"
+   }
+  ],
+  "q": "Look at the pictures and write who does what work / ಚಿತ್ರದಲ್ಲಿ ಯಾರು ಯಾವ ಕೆಲಸ ಮಾಡುತ್ತಾರೆ ಬರೆಯಿರಿ",
+  "ans": "1. Driver - drives the vehicle / ಚಾಲಕಿ - ವಾಹನ ಚಲಾಯಿಸುತ್ತಾರೆ\n2. Auto driver - drives the auto / ಆಟೋ ಚಾಲಕ - ಆಟೋ ಓಡಿಸುತ್ತಾರೆ\n3. Conductor - gives tickets / ಕಂಡಕ್ಟರ್ - ಟಿಕೆಟ್ ನೀಡುತ್ತಾರೆ\n4. Cleaner - cleans the place / ಸ್ವಚ್ಛತಾ ಕರ್ಮಿ - ಸ್ವಚ್ಛ ಮಾಡುತ್ತಾರೆ\n5. Porter - carries luggage / ಕೂಲಿ - ಸಾಮಾನು ಹೊರುತ್ತಾರೆ",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_14_009",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "14. ಸಾರಿಗೆ ವಿಧಾನಗಳು (Modes of Transport)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Why are workers needed at bus and train stations? / ಬಸ್ಸು ಮತ್ತು ರೈಲು ನಿಲ್ದಾಣಗಳಲ್ಲಿ ಕೆಲಸಗಾರರು ಏಕೆ ಬೇಕು?",
+  "ans": "Many tasks like driving, giving and checking tickets, cleaning and carrying luggage are done there. We need their help to travel safely. / ಚಾಲನೆ, ಟಿಕೆಟ್ ನೀಡುವುದು-ಪರಿಶೀಲಿಸುವುದು, ಸ್ವಚ್ಛತೆ, ಸಾಮಾನು ಸಾಗಿಸುವಂತಹ ಕೆಲಸಗಳಿಗೆ ಅವರು ಬೇಕು. ಸುರಕ್ಷಿತ ಪ್ರಯಾಣಕ್ಕೆ ಅವರ ಸಹಕಾರ ಅಗತ್ಯ.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_14_010",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "14. ಸಾರಿಗೆ ವಿಧಾನಗಳು (Modes of Transport)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "What have you seen at the bus stand in your town? / ನಿಮ್ಮ ಊರಿನ ಬಸ್ ನಿಲ್ದಾಣದಲ್ಲಿ ನೀನು ಏನೇನು ನೋಡಿದ್ದೀಯ?",
+  "ans": "Sample: buses, passengers, shops, hotels, vendors, toilets. / ಮಾದರಿ: ಬಸ್ಸುಗಳು, ಪ್ರಯಾಣಿಕರು, ಅಂಗಡಿಗಳು, ಹೋಟೆಲ್, ವ್ಯಾಪಾರಿಗಳು, ಶೌಚಾಲಯ.",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_15_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "15. ಪತ್ರಗಳ ಮೂಲಕ ಸಂವಹನ (Communicating through Letters)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "What did the children in Sanjayan's house watch on TV? / ಸಂಜಯನ ಮನೆಯಲ್ಲಿ ಮಕ್ಕಳು ಟಿವಿಯಲ್ಲಿ ಏನನ್ನು ನೋಡಲು ಸೇರಿದ್ದರು?",
+    "options": [
+     "Cricket / ಕ್ರಿಕೆಟ್",
+     "Movie / ಚಲನಚಿತ್ರ",
+     "Serial / ಧಾರಾವಾಹಿ",
+     "News / ವಾರ್ತೆ"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What does the umpire mean by raising both his hands? / ಅಂಪೈರ್ ತನ್ನ ಎರಡೂ ಕೈ ಮೇಲಕ್ಕೆ ಎತ್ತಿ ಏನು ಸನ್ನೆ ಮಾಡಿದರು?",
+    "options": [
+     "Out / ಔಟ್",
+     "4 runs / 4 ರನ್",
+     "Wide / ವೈಡ್",
+     "6 runs / 6 ರನ್"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "Who delivers letters to people? / ಪತ್ರಗಳನ್ನು ಜನರಿಗೆ ಯಾರು ತಲುಪಿಸುತ್ತಾರೆ?",
+    "options": [
+     "Postman / ಅಂಚೆಯಣ್ಣ",
+     "Driver / ಡ್ರೈವರ್",
+     "Police / ಪೊಲೀಸ್",
+     "Doctor / ಡಾಕ್ಟರ್"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it / ಸರಿಯಾದ ಉತ್ತರಕ್ಕೆ ಸುತ್ತು ಹಾಕಿ",
+  "ans": "1. Cricket / ಕ್ರಿಕೆಟ್\n2. 6 runs / 6 ರನ್\n3. Postman / ಅಂಚೆಯಣ್ಣ",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_15_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "15. ಪತ್ರಗಳ ಮೂಲಕ ಸಂವಹನ (Communicating through Letters)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. Letters are sorted on the basis of their ____ / ಪತ್ರಗಳನ್ನು ____ ಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ವಿಂಗಡಿಸಲಾಗುತ್ತದೆ. ?\n2. Sending money through post is called ____ / ಅಂಚೆ ಮೂಲಕ ಹಣ ಕಳುಹಿಸುವುದಕ್ಕೆ ____ ಎನ್ನುತ್ತಾರೆ. ?",
+  "ans": "1. address (PIN code) / ವಿಳಾಸ (ಪಿನ್ ಕೋಡ್)\n2. money order / ಮನಿ ಆರ್ಡರ್",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_15_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "15. ಪತ್ರಗಳ ಮೂಲಕ ಸಂವಹನ (Communicating through Letters)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "We write letters to communicate with others. / ನಾವು ಇತರರೊಡನೆ ಸಂವಹನ ಮಾಡಲು ಪತ್ರ ಬರೆಯುತ್ತೇವೆ.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We get post cards in the post office. / ಪೋಸ್ಟ್ ಕಾರ್ಡ್ ಪೋಸ್ಟ್ ಆಫೀಸ್‌ನಲ್ಲಿ ದೊರೆಯುತ್ತದೆ.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We can send parcels through courier. / ನಾವು ಕೊರಿಯರ್ ಮೂಲಕ ಪಾರ್ಸೆಲ್‌ಗಳನ್ನು ಕಳುಹಿಸಬಹುದು.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Collecting postal stamps is not a hobby. / ಅಂಚೆಚೀಟಿಗಳ ಸಂಗ್ರಹ ಮಾಡುವುದು ಒಂದು ಹವ್ಯಾಸವಲ್ಲ.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Write True or False / ಸರಿ ಅಥವಾ ತಪ್ಪು ಗುರುತಿಸಿ",
+  "ans": "1. True / ಸರಿ\n2. True / ಸರಿ\n3. True / ಸರಿ\n4. False / ತಪ್ಪು",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_15_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "15. ಪತ್ರಗಳ ಮೂಲಕ ಸಂವಹನ (Communicating through Letters)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "No language / ಭಾಷೆ ಬಳಕೆ ಇಲ್ಲ",
+    "word": "Use signs / ಸನ್ನೆ ಬಳಸಿ"
+   },
+   {
+    "a": "To / ಗೆ",
+    "word": "Receiver's address / ಪಡೆಯುವವರ ವಿಳಾಸ"
+   },
+   {
+    "a": "From / ಇಂದ",
+    "word": "Sender's address / ಕಳುಹಿಸುವವರ ವಿಳಾಸ"
+   },
+   {
+    "a": "Speed post / ಮಿಂಚಂಚೆ",
+    "word": "Quick message / ವೇಗದ ಮಾಹಿತಿ"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → Use signs / ಸನ್ನೆ ಬಳಸಿ | (2) → Receiver's address / ಪಡೆಯುವವರ ವಿಳಾಸ | (3) → Sender's address / ಕಳುಹಿಸುವವರ ವಿಳಾಸ | (4) → Quick message / ವೇಗದ ಮಾಹಿತಿ",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_15_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "15. ಪತ್ರಗಳ ಮೂಲಕ ಸಂವಹನ (Communicating through Letters)",
+  "type": "vsa_1m",
+  "q": "Answer the questions / ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ\n1. Who collects letters from the post box? / ಅಂಚೆಪೆಟ್ಟಿಗೆಯಿಂದ ಪತ್ರಗಳನ್ನು ಯಾರು ಸಂಗ್ರಹಿಸುತ್ತಾರೆ?\n2. Where are letters sealed and sorted according to address? / ಪತ್ರಗಳನ್ನು ಸೀಲ್ ಮಾಡಿ ವಿಳಾಸಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಎಲ್ಲಿ ವಿಂಗಡಿಸಲಾಗುತ್ತದೆ?\n3. How much time does a letter by ordinary post take to reach your friend? / ಸಾಮಾನ್ಯ ಅಂಚೆ ಮೂಲಕ ಗೆಳೆಯನಿಗೆ ಪತ್ರ ತಲುಪಲು ಎಷ್ಟು ಸಮಯ ಬೇಕು?\n4. Which postal service will you choose to send an urgent message? / ತುರ್ತು ವಿಷಯ ತಿಳಿಸಲು ಅಂಚೆಯ ಯಾವ ಸೇವೆ ಆಯ್ದುಕೊಳ್ಳುವೆ?",
+  "ans": "1. The postman / ಅಂಚೆಯಣ್ಣ\n2. In the post office / ಅಂಚೆ ಕಚೇರಿಯಲ್ಲಿ\n3. About 2 to 3 days / ಸುಮಾರು 2 ರಿಂದ 3 ದಿನಗಳು\n4. Speed post / ಸ್ಪೀಡ್ ಪೋಸ್ಟ್ (ಮಿಂಚಂಚೆ)",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_15_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "15. ಪತ್ರಗಳ ಮೂಲಕ ಸಂವಹನ (Communicating through Letters)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 70,
+  "q": "Write a letter to your friend / grandfather / grandmother. / ನಿನ್ನ ಗೆಳೆಯನಿಗೆ / ಅಜ್ಜ-ಅಜ್ಜಿಗೆ ಪತ್ರ ಬರೆಯಿರಿ.",
+  "ans": "Letter with place and date, greeting, body (news, enquiry about health), ending, name, and To/From addresses. / ಸ್ಥಳ-ದಿನಾಂಕ, ಸಂಬೋಧನೆ, ವಿಷಯ (ಸುದ್ದಿ, ಆರೋಗ್ಯ ವಿಚಾರಣೆ), ಮುಕ್ತಾಯ, ಹೆಸರು ಹಾಗೂ ಗೆ/ಇಂದ ವಿಳಾಸ ಇರುವ ಪತ್ರ.",
+  "marks": 4,
+  "obj": "ಕೌಶಲ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_evsbi_15_007",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "15. ಪತ್ರಗಳ ಮೂಲಕ ಸಂವಹನ (Communicating through Letters)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 60,
+  "q": "Draw a picture of a post box and colour it. / ಅಂಚೆಪೆಟ್ಟಿಗೆಯ ಚಿತ್ರ ಬಿಡಿಸಿ ಬಣ್ಣ ಹಾಕಿ.",
+  "ans": "Picture of a red post box / ಕೆಂಪು ಅಂಚೆಪೆಟ್ಟಿಗೆಯ ಚಿತ್ರ",
+  "marks": 4,
+  "obj": "ಕೌಶಲ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_15_008",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "15. ಪತ್ರಗಳ ಮೂಲಕ ಸಂವಹನ (Communicating through Letters)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 50,
+  "q": "Write 3-4 lines about a postman. / ಅಂಚೆಯಣ್ಣನ ಬಗ್ಗೆ 3-4 ವಾಕ್ಯ ಬರೆ.",
+  "ans": "The postman works in the post office. He collects letters from the post box. He delivers letters, parcels and money orders to our houses. He works in sun and rain. / ಅಂಚೆಯಣ್ಣ ಅಂಚೆ ಕಚೇರಿಯಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಾರೆ. ಅಂಚೆಪೆಟ್ಟಿಗೆಯಿಂದ ಪತ್ರ ಸಂಗ್ರಹಿಸುತ್ತಾರೆ. ಪತ್ರ, ಪಾರ್ಸೆಲ್, ಮನಿ ಆರ್ಡರ್‌ಗಳನ್ನು ಮನೆಗೆ ತಲುಪಿಸುತ್ತಾರೆ. ಬಿಸಿಲು-ಮಳೆಯಲ್ಲೂ ಕೆಲಸ ಮಾಡುತ್ತಾರೆ.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_15_009",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "15. ಪತ್ರಗಳ ಮೂಲಕ ಸಂವಹನ (Communicating through Letters)",
+  "type": "vsa_1m",
+  "activity": "picword",
+  "items": [
+   {
+    "img": "images/e3_l15_posting.jpg",
+    "ans": "Putting a letter in the post box / ಅಂಚೆಪೆಟ್ಟಿಗೆಯಲ್ಲಿ ಪತ್ರ ಹಾಕುತ್ತಿದ್ದಾಳೆ"
+   },
+   {
+    "img": "images/e3_l15_collecting.jpg",
+    "ans": "Postman taking letters out of the post box / ಅಂಚೆಪೆಟ್ಟಿಗೆಯಿಂದ ಪತ್ರ ಹೊರತೆಗೆಯುತ್ತಿದ್ದಾರೆ"
+   },
+   {
+    "img": "images/e3_l15_sealing.jpg",
+    "ans": "Sealing (stamping) the letters / ಪತ್ರಗಳಿಗೆ ಮೊಹರು ಹಾಕುತ್ತಿದ್ದಾರೆ"
+   },
+   {
+    "img": "images/e3_l15_transport.jpg",
+    "ans": "Letters sent to other places by plane and van / ಪತ್ರಗಳನ್ನು ವಿಮಾನ, ವಾಹನಗಳಲ್ಲಿ ಬೇರೆ ಊರಿಗೆ ಸಾಗಿಸುವುದು"
+   },
+   {
+    "img": "images/e3_l15_delivering.jpg",
+    "ans": "Postman delivering a letter / ಅಂಚೆಯಣ್ಣ ಪತ್ರ ತಲುಪಿಸುತ್ತಿದ್ದಾರೆ"
+   }
+  ],
+  "q": "Look at the pictures and write what work is being done / ಚಿತ್ರಗಳನ್ನು ನೋಡಿ ಅವರ ಕೆಲಸ ಬರೆಯಿರಿ",
+  "ans": "1. Putting a letter in the post box / ಅಂಚೆಪೆಟ್ಟಿಗೆಯಲ್ಲಿ ಪತ್ರ ಹಾಕುತ್ತಿದ್ದಾಳೆ\n2. Postman taking letters out of the post box / ಅಂಚೆಪೆಟ್ಟಿಗೆಯಿಂದ ಪತ್ರ ಹೊರತೆಗೆಯುತ್ತಿದ್ದಾರೆ\n3. Sealing (stamping) the letters / ಪತ್ರಗಳಿಗೆ ಮೊಹರು ಹಾಕುತ್ತಿದ್ದಾರೆ\n4. Letters sent to other places by plane and van / ಪತ್ರಗಳನ್ನು ವಿಮಾನ, ವಾಹನಗಳಲ್ಲಿ ಬೇರೆ ಊರಿಗೆ ಸಾಗಿಸುವುದು\n5. Postman delivering a letter / ಅಂಚೆಯಣ್ಣ ಪತ್ರ ತಲುಪಿಸುತ್ತಿದ್ದಾರೆ",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_16_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "16. ದೀಪಳ ತಲೆಮಾರು (Deepa's Generation)",
+  "type": "vsa_1m",
+  "q": "Answer in one sentence / ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ\n1. What needs does a mother fulfil for her child? / ತಾಯಿ ತನ್ನ ಮಗುವಿಗೆ ಯಾವ ಅವಶ್ಯಕತೆಗಳನ್ನು ಪೂರೈಸುತ್ತಾಳೆ?\n2. What is a family tree? What does it look like? / ವಂಶವೃಕ್ಷ ಎಂದರೇನು? ಅದು ಯಾವ ರೀತಿ ಕಾಣುತ್ತದೆ?\n3. Who all are there in your house? / ನಿನ್ನ ಮನೆಯಲ್ಲಿ ಯಾರು ಯಾರು ಇದ್ದೀರಿ?\n4. How did Radha pacify the child? / ರಾಧಾ ಮಗುವನ್ನು ಹೇಗೆ ಸಮಾಧಾನ ಮಾಡಿದಳು?\n5. What similarities can you see between family members? / ಕುಟುಂಬದ ಸದಸ್ಯರ ನಡುವೆ ನೀವು ಯಾವ ಹೋಲಿಕೆಗಳನ್ನು ಕಾಣಬಹುದು?",
+  "ans": "1. Love, care, protection and food / ಪ್ರೀತಿ, ಆರೈಕೆ, ರಕ್ಷಣೆ ಮತ್ತು ಆಹಾರ\n2. A family tree shows the members of a family over generations. It looks like a tree. / ಕುಟುಂಬದ ತಲೆಮಾರುಗಳ ಸದಸ್ಯರನ್ನು ತೋರಿಸುವ ಚಿತ್ರವೇ ವಂಶವೃಕ್ಷ. ಅದು ಮರದಂತೆ ಕಾಣುತ್ತದೆ.\n3. Sample: I, father, mother, brother, sister, grandfather, grandmother / ಮಾದರಿ: ನಾನು, ಅಪ್ಪ, ಅಮ್ಮ, ಅಣ್ಣ, ಅಕ್ಕ, ತಾತ, ಅಜ್ಜಿ\n4. She sang a lullaby to the child. / ಮಗುವಿಗೆ ಲಾಲಿಹಾಡು ಹೇಳಿ ಸಮಾಧಾನ ಮಾಡಿದಳು.\n5. Hair, skin colour, eyes, ears, nose, way of walking and smile / ಕೂದಲು, ದೇಹದ ಬಣ್ಣ, ಕಣ್ಣು, ಕಿವಿ, ಮೂಗು, ನಡಿಗೆ, ನಗುವ ರೀತಿ",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_16_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "16. ದೀಪಳ ತಲೆಮಾರು (Deepa's Generation)",
+  "type": "vsa_1m",
+  "activity": "picword",
+  "items": [
+   {
+    "img": "images/e3_l16_grandfather.jpg",
+    "ans": "Grandfather / ತಾತ (ಅಜ್ಜ)"
+   },
+   {
+    "img": "images/e3_l16_father.jpg",
+    "ans": "Father / ತಂದೆ"
+   },
+   {
+    "img": "images/e3_l16_sister.jpg",
+    "ans": "Sister (girl) / ಅಕ್ಕ / ತಂಗಿ"
+   },
+   {
+    "img": "images/e3_l16_brother.jpg",
+    "ans": "Brother (boy) / ಅಣ್ಣ / ತಮ್ಮ"
+   }
+  ],
+  "q": "Identify the family members in the pictures / ಚಿತ್ರದಲ್ಲಿರುವ ಕುಟುಂಬದ ಸದಸ್ಯರನ್ನು ಗುರುತಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "1. Grandfather / ತಾತ (ಅಜ್ಜ)\n2. Father / ತಂದೆ\n3. Sister (girl) / ಅಕ್ಕ / ತಂಗಿ\n4. Brother (boy) / ಅಣ್ಣ / ತಮ್ಮ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_16_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "16. ದೀಪಳ ತಲೆಮಾರು (Deepa's Generation)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Your father's father / ನಿನ್ನ ಅಪ್ಪನ ಅಪ್ಪ",
+    "word": "grandfather / ಅಜ್ಜ"
+   },
+   {
+    "a": "Your father's mother / ನಿನ್ನ ಅಪ್ಪನ ಅಮ್ಮ",
+    "word": "grandmother / ಅಜ್ಜಿ"
+   },
+   {
+    "a": "Your boy sibling / ನಿನ್ನ ಒಡಹುಟ್ಟಿದ ಹುಡುಗ",
+    "word": "brother / ಸಹೋದರ"
+   },
+   {
+    "a": "Your girl sibling / ನಿನ್ನ ಒಡಹುಟ್ಟಿದ ಹುಡುಗಿ",
+    "word": "sister / ಸಹೋದರಿ (ಅಕ್ಕ / ತಂಗಿ)"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → grandfather / ಅಜ್ಜ | (2) → grandmother / ಅಜ್ಜಿ | (3) → brother / ಸಹೋದರ | (4) → sister / ಸಹೋದರಿ (ಅಕ್ಕ / ತಂಗಿ)",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_16_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "16. ದೀಪಳ ತಲೆಮಾರು (Deepa's Generation)",
+  "type": "sa_2m",
+  "img": "images/e3_l16_familytree.jpg",
+  "q": "Look at the family tree. How many generations are there in it? Name them. / ಕೊಟ್ಟಿರುವ ವಂಶವೃಕ್ಷದಲ್ಲಿ ಎಷ್ಟು ತಲೆಮಾರುಗಳಿವೆ? ಹೆಸರಿಸಿ.",
+  "ans": "3 generations: 1st - grandfather, grandmother; 2nd - father, mother; 3rd - Deepa, Raju / 3 ತಲೆಮಾರುಗಳು: 1ನೇ - ಅಜ್ಜ, ಅಜ್ಜಿ; 2ನೇ - ತಂದೆ, ತಾಯಿ; 3ನೇ - ದೀಪಾ, ರಾಜು",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_16_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "16. ದೀಪಳ ತಲೆಮಾರು (Deepa's Generation)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 70,
+  "q": "Draw your family tree. / ನಿನ್ನ ಕುಟುಂಬದ ವಂಶವೃಕ್ಷದ ಚಿತ್ರ ಬರೆ.",
+  "ans": "Tree with grandparents (1st), parents (2nd), children (3rd) / ಅಜ್ಜ-ಅಜ್ಜಿ (1ನೇ), ಅಪ್ಪ-ಅಮ್ಮ (2ನೇ), ಮಕ್ಕಳು (3ನೇ) ಇರುವ ವಂಶವೃಕ್ಷ",
+  "marks": 4,
+  "obj": "ಕೌಶಲ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_evsbi_16_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "16. ದೀಪಳ ತಲೆಮಾರು (Deepa's Generation)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 50,
+  "q": "Write a short note on how your mother loves and cares for you. / ನಿನ್ನ ತಾಯಿ ನಿನ್ನ ಬಗ್ಗೆ ತೋರುವ ಪ್ರೀತಿ ಮತ್ತು ಕಾಳಜಿಯ ಬಗ್ಗೆ ಸಂಕ್ಷಿಪ್ತವಾಗಿ ಬರೆ.",
+  "ans": "Sample: My mother wakes me up, gets me ready for school and gives me tasty food. She helps me study and takes care of me when I am ill. She loves me very much. / ಮಾದರಿ: ಅಮ್ಮ ನನ್ನನ್ನು ಎಬ್ಬಿಸಿ ಶಾಲೆಗೆ ಸಿದ್ಧಪಡಿಸುತ್ತಾರೆ, ರುಚಿಯಾದ ಊಟ ಕೊಡುತ್ತಾರೆ. ಓದಲು ಸಹಾಯ ಮಾಡುತ್ತಾರೆ, ಹುಷಾರಿಲ್ಲದಾಗ ಆರೈಕೆ ಮಾಡುತ್ತಾರೆ. ನನ್ನನ್ನು ತುಂಬಾ ಪ್ರೀತಿಸುತ್ತಾರೆ.",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_16_007",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "16. ದೀಪಳ ತಲೆಮಾರು (Deepa's Generation)",
+  "type": "la_4m",
+  "img": "images/e3_l16_birdfamily.jpg",
+  "q": "Look at the picture and write a short note on this bird's family. / ಚಿತ್ರವನ್ನು ನೋಡಿ, ಈ ಹಕ್ಕಿಯ ಕುಟುಂಬದ ಬಗ್ಗೆ ಸಣ್ಣ ಟಿಪ್ಪಣಿ ಬರೆಯಿರಿ.",
+  "ans": "The mother bird has built a nest on a tree. Her young ones are in the nest. She brings food and feeds them. She protects her babies with love. / ತಾಯಿ ಹಕ್ಕಿ ಮರದ ಮೇಲೆ ಗೂಡು ಕಟ್ಟಿದೆ. ಗೂಡಿನಲ್ಲಿ ಮರಿಗಳಿವೆ. ತಾಯಿ ಹಕ್ಕಿ ಆಹಾರ ತಂದು ಮರಿಗಳಿಗೆ ತಿನ್ನಿಸುತ್ತದೆ ಮತ್ತು ಪ್ರೀತಿಯಿಂದ ಅವುಗಳ ಆರೈಕೆ ಮಾಡುತ್ತದೆ.",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_17_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "17. ನನ್ನ ಹವ್ಯಾಸ (My Hobby)",
+  "type": "vsa_1m",
+  "activity": "picword",
+  "items": [
+   {
+    "img": "images/e3_l17_newspaper.jpg",
+    "ans": "Reading the newspaper / ಪತ್ರಿಕೆ ಓದುತ್ತಿದ್ದಾರೆ"
+   },
+   {
+    "img": "images/e3_l17_watering.jpg",
+    "ans": "Watering the plant / ಗಿಡಕ್ಕೆ ನೀರು ಹಾಕುತ್ತಿದ್ದಾರೆ"
+   },
+   {
+    "img": "images/e3_l17_cow.jpg",
+    "ans": "Feeding the cow / ಹಸುವಿಗೆ ಹುಲ್ಲು ತಿನಿಸುತ್ತಿದ್ದಾರೆ"
+   },
+   {
+    "img": "images/e3_l17_singing.jpg",
+    "ans": "Singing / ಹಾಡುತ್ತಿದ್ದಾಳೆ"
+   },
+   {
+    "img": "images/e3_l17_cricket.jpg",
+    "ans": "Playing cricket / ಕ್ರಿಕೆಟ್ ಆಡುತ್ತಿದ್ದಾರೆ"
+   }
+  ],
+  "q": "Look at the pictures and write what they are doing / ಚಿತ್ರಗಳನ್ನು ಗಮನಿಸಿ ಅವರು ಏನು ಮಾಡುತ್ತಿದ್ದಾರೆ ಎಂದು ಬರೆ",
+  "ans": "1. Reading the newspaper / ಪತ್ರಿಕೆ ಓದುತ್ತಿದ್ದಾರೆ\n2. Watering the plant / ಗಿಡಕ್ಕೆ ನೀರು ಹಾಕುತ್ತಿದ್ದಾರೆ\n3. Feeding the cow / ಹಸುವಿಗೆ ಹುಲ್ಲು ತಿನಿಸುತ್ತಿದ್ದಾರೆ\n4. Singing / ಹಾಡುತ್ತಿದ್ದಾಳೆ\n5. Playing cricket / ಕ್ರಿಕೆಟ್ ಆಡುತ್ತಿದ್ದಾರೆ",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_17_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "17. ನನ್ನ ಹವ್ಯಾಸ (My Hobby)",
+  "type": "vsa_1m",
+  "q": "Read the paragraph and answer the questions. \"Good habits help us live a better life. Waking up early is a good habit. Brushing our teeth every day keeps us healthy. Saying please and thank you shows good manners. We should eat healthy food and sleep on time. Helping others is a kind habit.\" / ಕೆಳಗಿನ ಸಾರಾಂಶವನ್ನು ಓದಿ ಉತ್ತರಿಸಿ. \"ಉತ್ತಮ ಹವ್ಯಾಸಗಳು ನಾವು ಉತ್ತಮವಾಗಿ ಜೀವಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತವೆ. ಬೆಳಿಗ್ಗೆ ಬೇಗನೆ ಏಳುವುದು, ಪ್ರತಿದಿನ ಹಲ್ಲುಜ್ಜುವುದು, ಉತ್ತಮ ಆಹಾರ ಸೇವಿಸುವುದು ಆರೋಗ್ಯ ಹೆಚ್ಚಿಸುತ್ತವೆ. ಸೌಜನ್ಯದಿಂದ ಮಾತನಾಡುವುದು ಮತ್ತು ಬೇರೆಯವರಿಗೆ ಸಹಾಯ ಮಾಡುವುದು ಉತ್ತಮ ಹವ್ಯಾಸಗಳು.\"\n1. Which helps us to live a better life? / ನಾವು ಉತ್ತಮವಾಗಿ ಜೀವಿಸಲು ಯಾವುದು ಸಹಾಯ ಮಾಡುತ್ತದೆ?\n2. What are the two polite words we use when speaking with others (in English)? / ಇತರರೊಂದಿಗೆ ಮಾತನಾಡುವಾಗ ಬಳಸುವ 2 ಸೌಜನ್ಯಯುತ ಪದಗಳು (English ನಲ್ಲಿ) ಯಾವುವು?\n3. Which habit keeps our teeth healthy? / ಯಾವ ಹವ್ಯಾಸ ನಮ್ಮ ಹಲ್ಲುಗಳನ್ನು ಆರೋಗ್ಯವಾಗಿಡುತ್ತದೆ?",
+  "ans": "1. Good habits / ಉತ್ತಮ ಹವ್ಯಾಸಗಳು\n2. Please, Thank you / ಪ್ಲೀಸ್, ಥ್ಯಾಂಕ್ ಯೂ\n3. Brushing teeth every day / ಪ್ರತಿದಿನ ಹಲ್ಲುಜ್ಜುವುದು",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_17_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "17. ನನ್ನ ಹವ್ಯಾಸ (My Hobby)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Fighting with friends / ಗೆಳೆಯರೊಂದಿಗೆ ಜಗಳವಾಡುವುದು",
+    "options": [
+     "Good habit / ಉತ್ತಮ ಹವ್ಯಾಸ",
+     "Bad habit / ಕೆಟ್ಟ ಅಭ್ಯಾಸ"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Sharing food with others / ಆಹಾರವನ್ನು ಹಂಚಿಕೊಂಡು ತಿನ್ನುವುದು",
+    "options": [
+     "Good habit / ಉತ್ತಮ ಹವ್ಯಾಸ",
+     "Bad habit / ಕೆಟ್ಟ ಅಭ್ಯಾಸ"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Keeping the classroom clean and quiet / ತರಗತಿಯನ್ನು ಸ್ವಚ್ಛ ಮತ್ತು ನಿಶ್ಯಬ್ದವಾಗಿ ಇಡುವುದು",
+    "options": [
+     "Good habit / ಉತ್ತಮ ಹವ್ಯಾಸ",
+     "Bad habit / ಕೆಟ್ಟ ಅಭ್ಯಾಸ"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Copying from others in tests / ಪರೀಕ್ಷೆಗಳಲ್ಲಿ ಇತರರಿಂದ ನಕಲು ಮಾಡುವುದು",
+    "options": [
+     "Good habit / ಉತ್ತಮ ಹವ್ಯಾಸ",
+     "Bad habit / ಕೆಟ್ಟ ಅಭ್ಯಾಸ"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Respecting others / ಇತರರಿಗೆ ಗೌರವ ಕೊಡುವುದು",
+    "options": [
+     "Good habit / ಉತ್ತಮ ಹವ್ಯಾಸ",
+     "Bad habit / ಕೆಟ್ಟ ಅಭ್ಯಾಸ"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Mark good habits and bad habits / ಉತ್ತಮ ಹವ್ಯಾಸ ಮತ್ತು ಕೆಟ್ಟ ಅಭ್ಯಾಸಗಳನ್ನು ಗುರುತಿಸಿ",
+  "ans": "1. Bad habit / ಕೆಟ್ಟ ಅಭ್ಯಾಸ\n2. Good habit / ಉತ್ತಮ ಹವ್ಯಾಸ\n3. Good habit / ಉತ್ತಮ ಹವ್ಯಾಸ\n4. Bad habit / ಕೆಟ್ಟ ಅಭ್ಯಾಸ\n5. Good habit / ಉತ್ತಮ ಹವ್ಯಾಸ",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_17_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "17. ನನ್ನ ಹವ್ಯಾಸ (My Hobby)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Helping needy people / ಅಗತ್ಯವಿರುವವರಿಗೆ ಸಹಾಯ ಮಾಡುವುದು",
+    "options": [
+     "Good habit / ಉತ್ತಮ ಹವ್ಯಾಸ",
+     "Bad habit / ಕೆಟ್ಟ ಅಭ್ಯಾಸ"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Wasting water, electricity and food / ನೀರು, ವಿದ್ಯುತ್, ಆಹಾರ ವ್ಯರ್ಥ ಮಾಡುವುದು",
+    "options": [
+     "Good habit / ಉತ್ತಮ ಹವ್ಯಾಸ",
+     "Bad habit / ಕೆಟ್ಟ ಅಭ್ಯಾಸ"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Planting and watering trees / ಗಿಡಮರಗಳನ್ನು ನೆಡುವುದು ಮತ್ತು ನೀರು ಹಾಕುವುದು",
+    "options": [
+     "Good habit / ಉತ್ತಮ ಹವ್ಯಾಸ",
+     "Bad habit / ಕೆಟ್ಟ ಅಭ್ಯಾಸ"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Beating animals / ಪ್ರಾಣಿಗಳನ್ನು ಹಿಂಸಿಸುವುದು",
+    "options": [
+     "Good habit / ಉತ್ತಮ ಹವ್ಯಾಸ",
+     "Bad habit / ಕೆಟ್ಟ ಅಭ್ಯಾಸ"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Mark good habits and bad habits / ಉತ್ತಮ ಹವ್ಯಾಸ ಮತ್ತು ಕೆಟ್ಟ ಅಭ್ಯಾಸಗಳನ್ನು ಗುರುತಿಸಿ",
+  "ans": "1. Good habit / ಉತ್ತಮ ಹವ್ಯಾಸ\n2. Bad habit / ಕೆಟ್ಟ ಅಭ್ಯಾಸ\n3. Good habit / ಉತ್ತಮ ಹವ್ಯಾಸ\n4. Bad habit / ಕೆಟ್ಟ ಅಭ್ಯಾಸ",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_17_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "17. ನನ್ನ ಹವ್ಯಾಸ (My Hobby)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 50,
+  "q": "Write any five good things you have done. / ನೀನು ಮಾಡಿರುವ 5 ಉತ್ತಮ ಕೆಲಸಗಳನ್ನು ಪಟ್ಟಿ ಮಾಡು.",
+  "ans": "Sample: cleaned the front of my house; gave my seat to an elderly person in the bus; watered plants; helped my friend in studies; shared my food. / ಮಾದರಿ: ಮನೆಯ ಮುಂದಿನ ಕಸ ಗುಡಿಸಿ ಸ್ವಚ್ಛಗೊಳಿಸಿದೆ; ಬಸ್ಸಿನಲ್ಲಿ ವಯಸ್ಕರಿಗೆ ಆಸನ ಬಿಟ್ಟುಕೊಟ್ಟೆ; ಗಿಡಗಳಿಗೆ ನೀರು ಹಾಕಿದೆ; ಗೆಳೆಯನಿಗೆ ಓದಲು ಸಹಾಯ ಮಾಡಿದೆ; ಆಹಾರ ಹಂಚಿಕೊಂಡೆ.",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_17_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "17. ನನ್ನ ಹವ್ಯಾಸ (My Hobby)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 50,
+  "q": "Write the names of 2 persons who made their hobby their profession and became famous. Write two sentences about each. / ಹವ್ಯಾಸವನ್ನೇ ವೃತ್ತಿಯನ್ನಾಗಿ ಮಾಡಿಕೊಂಡು ಖ್ಯಾತಿ ಗಳಿಸಿದ ಇಬ್ಬರ ಹೆಸರು ಬರೆದು ಪ್ರತಿಯೊಬ್ಬರ ಬಗ್ಗೆ ಎರಡು ವಾಕ್ಯ ಬರೆಯಿರಿ.",
+  "ans": "Sample: Sachin Tendulkar loved playing cricket from childhood. He became a world-famous cricketer. Lata Mangeshkar loved singing. She became a famous singer of India. / ಮಾದರಿ: ಸಚಿನ್ ತೆಂಡೂಲ್ಕರ್ ಬಾಲ್ಯದಿಂದಲೇ ಕ್ರಿಕೆಟ್ ಆಡಲು ಇಷ್ಟಪಡುತ್ತಿದ್ದರು. ಅವರು ವಿಶ್ವಪ್ರಸಿದ್ಧ ಕ್ರಿಕೆಟಿಗರಾದರು. ಲತಾ ಮಂಗೇಶ್ಕರ್ ಹಾಡಲು ಇಷ್ಟಪಡುತ್ತಿದ್ದರು. ಅವರು ಭಾರತದ ಪ್ರಸಿದ್ಧ ಗಾಯಕಿಯಾದರು.",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_evsbi_18_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "18. ಈ ಜನರು ಕೂಡ ನಮ್ಮಂತೆಯೇ ಇದ್ದಾರೆ (These People Are Also Like Us)",
+  "type": "vsa_1m",
+  "activity": "picword",
+  "items": [
+   {
+    "img": "images/e3_l18_blind.jpg",
+    "ans": "I will help the blind person cross the road. / ಕುರುಡರಿಗೆ ರಸ್ತೆ ದಾಟಲು ಸಹಾಯ ಮಾಡುತ್ತೇನೆ."
+   },
+   {
+    "img": "images/e3_l18_wheelchair.jpg",
+    "ans": "I will help the person in the wheelchair. / ಗಾಲಿಕುರ್ಚಿಯಲ್ಲಿರುವವರಿಗೆ ಸಹಾಯ ಮಾಡುತ್ತೇನೆ."
+   },
+   {
+    "img": "images/e3_l18_fallen.jpg",
+    "ans": "I will help the fallen person to get up. / ಕೆಳಗೆ ಬಿದ್ದವರನ್ನು ಎಬ್ಬಿಸುತ್ತೇನೆ."
+   }
+  ],
+  "q": "What would you do if you were in these situations? / ಈ ಸಂದರ್ಭಗಳಲ್ಲಿ ನೀನು ಇದ್ದರೆ ಏನು ಮಾಡುವೆ?",
+  "ans": "1. I will help the blind person cross the road. / ಕುರುಡರಿಗೆ ರಸ್ತೆ ದಾಟಲು ಸಹಾಯ ಮಾಡುತ್ತೇನೆ.\n2. I will help the person in the wheelchair. / ಗಾಲಿಕುರ್ಚಿಯಲ್ಲಿರುವವರಿಗೆ ಸಹಾಯ ಮಾಡುತ್ತೇನೆ.\n3. I will help the fallen person to get up. / ಕೆಳಗೆ ಬಿದ್ದವರನ್ನು ಎಬ್ಬಿಸುತ್ತೇನೆ.",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_18_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "18. ಈ ಜನರು ಕೂಡ ನಮ್ಮಂತೆಯೇ ಇದ್ದಾರೆ (These People Are Also Like Us)",
+  "type": "vsa_1m",
+  "q": "Answer in one sentence / ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ\n1. Who made a name through art, literature, music and drama? / ಕಲೆ, ಸಾಹಿತ್ಯ, ಸಂಗೀತ ಮತ್ತು ನಾಟಕದ ಮೂಲಕ ತಮ್ಮದೇ ಛಾಪು ಮೂಡಿಸಿದ ವ್ಯಕ್ತಿ ಯಾರು?\n2. Who lost his eyesight in childhood? / ಯಾರು ಬಾಲ್ಯದಲ್ಲಿಯೇ ಕಣ್ಣುಗಳನ್ನು ಕಳೆದುಕೊಂಡರು?\n3. Which script did Puttaraja Gavai learn? / ಪುಟ್ಟರಾಜ ಗವಾಯಿಯವರು ಯಾವ ಲಿಪಿ ಕಲಿತಿದ್ದರು?\n4. When did Puttaraja Gavai die? / ಪುಟ್ಟರಾಜ ಗವಾಯಿಯವರು ಯಾವ ಇಸವಿಯಲ್ಲಿ ನಿಧನರಾದರು?",
+  "ans": "1. Dr. Puttaraja Gavai / ಡಾ /  / ಪುಟ್ಟರಾಜ ಗವಾಯಿ\n2. Dr. Puttaraja Gavai / ಡಾ /  / ಪುಟ್ಟರಾಜ ಗವಾಯಿ\n3. Braille script / ಬ್ರೈಲ್ ಲಿಪಿ\n4. In 2010 / 2010 ರಲ್ಲಿ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_18_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "18. ಈ ಜನರು ಕೂಡ ನಮ್ಮಂತೆಯೇ ಇದ್ದಾರೆ (These People Are Also Like Us)",
+  "type": "vsa_1m",
+  "q": "Read the story and answer. \"One day, I (a boy) saw a blind man trying to cross a busy road. He looked worried and scared. I quickly ran to him and offered my hand. Together we crossed safely. He smiled and thanked me. That day I realised that small acts of kindness can make a big difference.\" / ಕಥೆಯನ್ನು ಓದಿ ಉತ್ತರಿಸಿ. \"ಒಂದು ದಿನ ನಾನು (ಒಬ್ಬ ಹುಡುಗ) ಒಬ್ಬ ಕುರುಡ ವ್ಯಕ್ತಿ ವಾಹನ ದಟ್ಟಣೆಯ ರಸ್ತೆ ದಾಟಲು ಕಷ್ಟಪಡುತ್ತಿರುವುದನ್ನು ನೋಡಿದೆ. ಅವರು ಬಹಳ ಭಯಪಟ್ಟಿದ್ದರು. ನಾನು ಬೇಗನೆ ಓಡಿಹೋಗಿ ನನ್ನ ಕೈ ಹಿಡಿದುಕೊಳ್ಳಲು ಹೇಳಿದೆ. ನಾವಿಬ್ಬರು ಆರಾಮವಾಗಿ ರಸ್ತೆ ದಾಟಿದೆವು. ಅವರು ನಗುಮೊಗದಿಂದ ಧನ್ಯವಾದ ಹೇಳಿದರು. ಸಣ್ಣ ಕರುಣೆಯ ಕೆಲಸಗಳು ದೊಡ್ಡ ವ್ಯತ್ಯಾಸ ತರಬಲ್ಲವು ಎಂದು ಆ ದಿನ ನನಗೆ ಅರ್ಥವಾಯಿತು.\"\n1. Who looked worried and scared? Why? / ಯಾರು ಭಯಭೀತರಾಗಿದ್ದರು? ಏಕೆ?\n2. What did the boy realise that day? / ಆ ಹುಡುಗನಿಗೆ ಆ ದಿನ ಯಾವ ಸತ್ಯ ತಿಳಿಯಿತು?\n3. What will you do if you are in that situation? / ನೀವು ಆ ಸಂದರ್ಭದಲ್ಲಿ ಇದ್ದಿದ್ದರೆ ಏನು ಮಾಡುತ್ತಿದ್ದಿರಿ?\n4. If you have a classmate with a vision problem, what will you do? / ನಿನ್ನ ತರಗತಿಯಲ್ಲಿ ದೃಷ್ಟಿದೋಷವಿರುವ ಸಹಪಾಠಿ ಇದ್ದರೆ ಏನು ಮಾಡುವೆ?",
+  "ans": "1. The blind man, because he could not cross the busy road. / ಕುರುಡ ವ್ಯಕ್ತಿ, ವಾಹನ ದಟ್ಟಣೆಯ ರಸ್ತೆ ದಾಟಲು ಆಗದ ಕಾರಣ.\n2. Small acts of kindness can make a big difference. / ಸಣ್ಣ ಕರುಣೆಯ ಕೆಲಸಗಳು ದೊಡ್ಡ ವ್ಯತ್ಯಾಸ ತರಬಲ್ಲವು.\n3. I would hold his hand and help him cross the road safely. / ಅವರ ಕೈ ಹಿಡಿದು ಸುರಕ್ಷಿತವಾಗಿ ರಸ್ತೆ ದಾಟಿಸುತ್ತಿದ್ದೆ.\n4. I will make him sit in the front, read aloud for him and help him move around. / ಮುಂದಿನ ಸಾಲಿನಲ್ಲಿ ಕೂರಿಸುತ್ತೇನೆ, ಓದಿ ಹೇಳುತ್ತೇನೆ, ಓಡಾಡಲು ಸಹಾಯ ಮಾಡುತ್ತೇನೆ.",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_18_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "18. ಈ ಜನರು ಕೂಡ ನಮ್ಮಂತೆಯೇ ಇದ್ದಾರೆ (These People Are Also Like Us)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Louis Braille / ಲೂಯಿಸ್ ಬ್ರೈಲ್",
+    "word": "invented the Braille script / ಬ್ರೈಲ್ ಲಿಪಿಯನ್ನು ಕಂಡುಹಿಡಿದವರು"
+   },
+   {
+    "a": "Dr. Puttaraja Gavai / ಡಾ /  / ಪುಟ್ಟರಾಜ ಗವಾಯಿ",
+    "word": "famous for art, literature, music / ಕಲೆ, ಸಾಹಿತ್ಯ, ಸಂಗೀತದಲ್ಲಿ ಪ್ರಸಿದ್ಧರು"
+   },
+   {
+    "a": "Dr. K. S. Rajanna / ಡಾ /  / ಕೆ. ಎಸ್. ರಾಜಣ್ಣ",
+    "word": "Paralympic gold medalist / ಪ್ಯಾರಾಲಿಂಪಿಕ್ ಚಿನ್ನದ ಪದಕ ವಿಜೇತ"
+   },
+   {
+    "a": "Sudha Chandran / ಸುಧಾ ಚಂದ್ರನ್",
+    "word": "classical dancer (Bharatanatyam) / ಶಾಸ್ತ್ರೀಯ ನೃತ್ಯಗಾರ್ತಿ"
+   },
+   {
+    "a": "Arunima Sinha / ಅರುಣಿಮಾ ಸಿನ್ಹಾ",
+    "word": "first woman amputee to climb Mount Everest / ಮೌಂಟ್ ಎವರೆಸ್ಟ್ ಏರಿದ ಮೊದಲ ಅಂಗವಿಕಲ ಮಹಿಳೆ"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → invented the Braille script / ಬ್ರೈಲ್ ಲಿಪಿಯನ್ನು ಕಂಡುಹಿಡಿದವರು | (2) → famous for art, literature, music / ಕಲೆ, ಸಾಹಿತ್ಯ, ಸಂಗೀತದಲ್ಲಿ ಪ್ರಸಿದ್ಧರು | (3) → Paralympic gold medalist / ಪ್ಯಾರಾಲಿಂಪಿಕ್ ಚಿನ್ನದ ಪದಕ ವಿಜೇತ | (4) → classical dancer (Bharatanatyam) / ಶಾಸ್ತ್ರೀಯ ನೃತ್ಯಗಾರ್ತಿ | (5) → first woman amputee to climb Mount Everest / ಮೌಂಟ್ ಎವರೆಸ್ಟ್ ಏರಿದ ಮೊದಲ ಅಂಗವಿಕಲ ಮಹಿಳೆ",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_19_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "19. ಹಬ್ಬಗಳು ಮತ್ತು ಜಾತ್ರೆಗಳು (Festivals and Fairs)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Deepavali / ದೀಪಾವಳಿ",
+    "word": "Hindus / ಹಿಂದೂಗಳು"
+   },
+   {
+    "a": "Ramzan / ರಂಜಾನ್",
+    "word": "Muslims / ಮುಸಲ್ಮಾನರು"
+   },
+   {
+    "a": "Christmas / ಕ್ರಿಸ್ಮಸ್",
+    "word": "Christians / ಕ್ರೈಸ್ತರು"
+   },
+   {
+    "a": "Festivals and fairs / ಹಬ್ಬಗಳು ಮತ್ತು ಜಾತ್ರೆಗಳು",
+    "word": "bring joy / ಸಂತಸ ತರುತ್ತವೆ"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → Hindus / ಹಿಂದೂಗಳು | (2) → Muslims / ಮುಸಲ್ಮಾನರು | (3) → Christians / ಕ್ರೈಸ್ತರು | (4) → bring joy / ಸಂತಸ ತರುತ್ತವೆ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_19_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "19. ಹಬ್ಬಗಳು ಮತ್ತು ಜಾತ್ರೆಗಳು (Festivals and Fairs)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. We celebrate Deepavali by lighting ____ and sharing ____ / ನಾವು ____ ಹಚ್ಚಿ, ____ ಹಂಚಿ ತಿಂದು ದೀಪಾವಳಿ ಆಚರಿಸುತ್ತೇವೆ. ?\n2. People fast during the day in the month of ____ festival. / ____ ಹಬ್ಬದ ತಿಂಗಳಲ್ಲಿ ಜನರು ಹಗಲಿನ ವೇಳೆ ಉಪವಾಸ ಮಾಡುತ್ತಾರೆ. ?\n3. During Christmas people decorate the ____ tree and hang decorations on it. / ಕ್ರಿಸ್ಮಸ್ ಸಮಯದಲ್ಲಿ ಜನರು ____ ಮರವನ್ನು ಅಲಂಕರಿಸಿ ಅಲಂಕಾರಿಕ ವಸ್ತುಗಳನ್ನು ನೇತು ಹಾಕುತ್ತಾರೆ. ?\n4. We ____ the house during festivals. / ನಾವು ಹಬ್ಬಗಳ ದಿನದಂದು ಮನೆಯನ್ನು ____ ಮಾಡುತ್ತೇವೆ. ?",
+  "ans": "1. lamps, sweets / ದೀಪ (ಹಣತೆ), ಸಿಹಿ ತಿಂಡಿ\n2. Ramzan / ರಂಜಾನ್\n3. Christmas / ಕ್ರಿಸ್ಮಸ್\n4. clean and decorate / ಶುಚಿ ಮತ್ತು ಅಲಂಕಾರ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_19_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "19. ಹಬ್ಬಗಳು ಮತ್ತು ಜಾತ್ರೆಗಳು (Festivals and Fairs)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Which festivals do you celebrate in your school? / ನಿಮ್ಮ ಶಾಲೆಯಲ್ಲಿ ಆಚರಿಸುವ ಹಬ್ಬಗಳು ಯಾವುವು?",
+  "ans": "Independence Day, Republic Day, Gandhi Jayanti, Teachers' Day, Kannada Rajyotsava / ಸ್ವಾತಂತ್ರ್ಯ ದಿನಾಚರಣೆ, ಗಣರಾಜ್ಯೋತ್ಸವ, ಗಾಂಧಿ ಜಯಂತಿ, ಶಿಕ್ಷಕರ ದಿನಾಚರಣೆ, ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವ",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_19_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "19. ಹಬ್ಬಗಳು ಮತ್ತು ಜಾತ್ರೆಗಳು (Festivals and Fairs)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "List the dishes your mother prepares on festival days. / ಹಬ್ಬದ ದಿನದಂದು ನಿನ್ನ ತಾಯಿ ತಯಾರಿಸುವ ಅಡುಗೆಗಳನ್ನು ಪಟ್ಟಿಮಾಡು.",
+  "ans": "Sample: payasa, holige (obbattu), chitranna, vada, palya / ಮಾದರಿ: ಪಾಯಸ, ಹೋಳಿಗೆ (ಒಬ್ಬಟ್ಟು), ಚಿತ್ರಾನ್ನ, ವಡೆ, ಪಲ್ಯ",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_19_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "19. ಹಬ್ಬಗಳು ಮತ್ತು ಜಾತ್ರೆಗಳು (Festivals and Fairs)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 38,
+  "q": "Write about your village fair in four sentences. / ನಿಮ್ಮ ಗ್ರಾಮದ ಜಾತ್ರೆಯ ಬಗ್ಗೆ ನಾಲ್ಕು ವಾಕ್ಯಗಳಲ್ಲಿ ಬರೆಯಿರಿ.",
+  "ans": "Sample: Our village fair is celebrated every year with joy. Shops selling toys, sweets and bangles are put up. Giant wheels and rides are arranged for children. All villagers together pull the temple chariot. / ಮಾದರಿ: ನಮ್ಮ ಊರಿನ ಜಾತ್ರೆಯನ್ನು ಪ್ರತಿ ವರ್ಷ ವಿಜೃಂಭಣೆಯಿಂದ ಆಚರಿಸುತ್ತಾರೆ. ಆಟಿಕೆ, ಸಿಹಿತಿಂಡಿ, ಬಳೆಗಳ ಅಂಗಡಿಗಳಿರುತ್ತವೆ. ಮಕ್ಕಳಿಗಾಗಿ ತೊಟ್ಟಿಲು ಮತ್ತು ವಿವಿಧ ಆಟಗಳಿರುತ್ತವೆ. ಊರಿನ ಜನರೆಲ್ಲರೂ ಸೇರಿ ದೇವರ ರಥ ಎಳೆಯುತ್ತಾರೆ.",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_19_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "19. ಹಬ್ಬಗಳು ಮತ್ತು ಜಾತ್ರೆಗಳು (Festivals and Fairs)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 38,
+  "q": "Write about an important festival celebrated in your home (4 lines). / ನಿಮ್ಮ ಮನೆಯಲ್ಲಿ ಆಚರಿಸುವ ಒಂದು ಪ್ರಮುಖ ಹಬ್ಬದ ಬಗ್ಗೆ ಬರೆಯಿರಿ (4 ಸಾಲುಗಳು).",
+  "ans": "Sample: Deepavali is an important festival in our home. We clean and decorate the house with rangoli and lamps. We wear new clothes and do puja. We prepare sweets and share them with neighbours. / ಮಾದರಿ: ದೀಪಾವಳಿ ನಮ್ಮ ಮನೆಯ ಪ್ರಮುಖ ಹಬ್ಬ. ಮನೆಯನ್ನು ರಂಗೋಲಿ, ಹಣತೆಗಳಿಂದ ಅಲಂಕರಿಸುತ್ತೇವೆ. ಹೊಸ ಬಟ್ಟೆ ಧರಿಸಿ ಪೂಜೆ ಮಾಡುತ್ತೇವೆ. ಸಿಹಿ ತಿಂಡಿ ಮಾಡಿ ನೆರೆಹೊರೆಯವರಿಗೆ ಹಂಚುತ್ತೇವೆ.",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_19_007",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "19. ಹಬ್ಬಗಳು ಮತ್ತು ಜಾತ್ರೆಗಳು (Festivals and Fairs)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 38,
+  "q": "List the special entertainment programmes held on festival / fair days. / ಹಬ್ಬದ ಅಥವಾ ಜಾತ್ರೆಯ ದಿನ ನಡೆಯುವ ವಿಶೇಷ ಮನರಂಜನೆ ಕಾರ್ಯಕ್ರಮಗಳನ್ನು ಪಟ್ಟಿಮಾಡು.",
+  "ans": "Folk dances (dollu kunitha, yakshagana), music and singing competitions, dramas, magic shows, wrestling / ಜಾನಪದ ನೃತ್ಯ (ಡೊಳ್ಳು ಕುಣಿತ, ಯಕ್ಷಗಾನ), ಸಂಗೀತ ಮತ್ತು ಗಾಯನ ಸ್ಪರ್ಧೆ, ನಾಟಕ, ಜಾದೂ ಪ್ರದರ್ಶನ, ಕುಸ್ತಿ",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_20_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "20. ನನ್ನ ಜೀವನದ ಒಂದು ದಿನ (A Day in My Life)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. We have to wake up at ____ every morning. / ಪ್ರತಿ ದಿನ ನಾವು ಬೆಳಿಗ್ಗೆ ____ ಗಂಟೆಗೆ ನಿದ್ರೆಯಿಂದ ಏಳಬೇಕು. ?\n2. Her ____ illness is the reason for not going to school. / ಅವಳ ____ ಕಾಯಿಲೆಯೇ ಅವಳು ಶಾಲೆಗೆ ಹೋಗದಿರಲು ಕಾರಣ. ?\n3. I will go ____ on time after school in the evening. / ಸಂಜೆ ಶಾಲೆ ಬಿಟ್ಟ ನಂತರ ಸರಿಯಾದ ಸಮಯಕ್ಕೆ ____ ಹೋಗುತ್ತೇನೆ. ?\n4. Education is the ____ of children. / ಶಿಕ್ಷಣವು ಮಕ್ಕಳ ____ ಆಗಿದೆ. ?",
+  "ans": "1. 6:00 / 6:00\n2. mother's / ತಾಯಿಯ\n3. home / ಮನೆಗೆ\n4. right / ಹಕ್ಕು",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_20_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "20. ನನ್ನ ಜೀವನದ ಒಂದು ದಿನ (A Day in My Life)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "We are in the morning / ನಾವು ಬೆಳಗಿನ ವೇಳೆಯಲ್ಲಿ",
+    "word": "have to wake up early / ಬೇಗನೆ ಏಳಬೇಕು"
+   },
+   {
+    "a": "At the right time / ಸರಿಯಾದ ಸಮಯಕ್ಕೆ",
+    "word": "need to go to school / ಶಾಲೆಗೆ ಹೋಗಬೇಕು"
+   },
+   {
+    "a": "In the work of parents / ಪೋಷಕರ ಕೆಲಸಗಳಲ್ಲಿ",
+    "word": "must help / ಸಹಾಯ ಮಾಡಬೇಕು"
+   },
+   {
+    "a": "Every evening / ಪ್ರತಿ ದಿನ ಸಂಜೆ",
+    "word": "should read the lessons of that day / ಆ ದಿನದ ಪಾಠಗಳನ್ನು ಓದಬೇಕು"
+   },
+   {
+    "a": "To be healthy / ಆರೋಗ್ಯದಿಂದಿರಲು",
+    "word": "should bathe every day / ಪ್ರತಿದಿನ ಸ್ನಾನ ಮಾಡಬೇಕು"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → have to wake up early / ಬೇಗನೆ ಏಳಬೇಕು | (2) → need to go to school / ಶಾಲೆಗೆ ಹೋಗಬೇಕು | (3) → must help / ಸಹಾಯ ಮಾಡಬೇಕು | (4) → should read the lessons of that day / ಆ ದಿನದ ಪಾಠಗಳನ್ನು ಓದಬೇಕು | (5) → should bathe every day / ಪ್ರತಿದಿನ ಸ್ನಾನ ಮಾಡಬೇಕು",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_20_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "20. ನನ್ನ ಜೀವನದ ಒಂದು ದಿನ (A Day in My Life)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 20,
+  "q": "Write these activities in the correct order: A. I go to bed after dinner. B. I go to school. C. I take a bath and have breakfast. D. I get up early in the morning. E. I study again the lessons taught in school. F. I play with my friends in the evening. / ಈ ಚಟುವಟಿಕೆಗಳನ್ನು ಅನುಕ್ರಮವಾಗಿ ಬರೆ: A. ರಾತ್ರಿ ಊಟ ಮಾಡಿ ಮಲಗುವೆ. B. ನಾನು ಶಾಲೆಗೆ ಹೋಗುವೆ. C. ಸ್ನಾನ ಮಾಡಿ ತಿಂಡಿ ತಿನ್ನುವೆ. D. ಬೆಳಗ್ಗೆ ಬೇಗನೆ ಏಳುವೆ. E. ಶಾಲೆಯಲ್ಲಿ ಹೇಳಿಕೊಟ್ಟ ಪಾಠ ಮತ್ತೊಮ್ಮೆ ಓದುವೆ. F. ಸಂಜೆ ಸ್ನೇಹಿತರೊಂದಿಗೆ ಆಟ ಆಡುವೆ.",
+  "ans": "D → C → B → F → E → A",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_20_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "20. ನನ್ನ ಜೀವನದ ಒಂದು ದಿನ (A Day in My Life)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Make a list of your activities from morning till night in order with time. / ನೀನು ಬೆಳಗಿನಿಂದ ರಾತ್ರಿವರೆಗೂ ಮಾಡುವ ಕೆಲಸಗಳನ್ನು ಸಮಯದೊಂದಿಗೆ ಕ್ರಮವಾಗಿ ಬರೆ.",
+  "ans": "Sample: 6:00 wake up; 6:30 brush and bath; 8:30 breakfast; 9:30 school; 4:30 play; 6:30 study; 8:30 dinner; 9:30 sleep / ಮಾದರಿ: 6:00 ಏಳುವುದು; 6:30 ಹಲ್ಲುಜ್ಜಿ ಸ್ನಾನ; 8:30 ತಿಂಡಿ; 9:30 ಶಾಲೆ; 4:30 ಆಟ; 6:30 ಓದು; 8:30 ಊಟ; 9:30 ನಿದ್ರೆ",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_20_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "20. ನನ್ನ ಜೀವನದ ಒಂದು ದಿನ (A Day in My Life)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Do you help your mother / father in household work? How? Give examples. / ನೀನು ಪೋಷಕರಿಗೆ ಮನೆಗೆಲಸದಲ್ಲಿ ಸಹಾಯ ಮಾಡುವೆಯಾ? ಹೇಗೆ? ಉದಾಹರಣೆ ಕೊಡು.",
+  "ans": "Sample: Yes. I bring water, water the plants, sweep the house and keep my things in place. / ಮಾದರಿ: ಹೌದು. ನೀರು ತರುತ್ತೇನೆ, ಗಿಡಗಳಿಗೆ ನೀರು ಹಾಕುತ್ತೇನೆ, ಮನೆ ಗುಡಿಸುತ್ತೇನೆ, ನನ್ನ ವಸ್ತುಗಳನ್ನು ಜಾಗದಲ್ಲಿ ಇಡುತ್ತೇನೆ.",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_20_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "20. ನನ್ನ ಜೀವನದ ಒಂದು ದಿನ (A Day in My Life)",
+  "type": "vsa_1m",
+  "q": "Read the passage and answer. \"Children who work for money at an early age are called child labourers. They miss school, learning and play. Many works are dangerous and harm their health. They may be punished by the owners and may fall into bad habits. So the Government has enforced the Child Labour Prohibition Act. Such children are identified and brought back to school.\" / ಗದ್ಯಭಾಗ ಓದಿ ಉತ್ತರಿಸಿ. \"ಚಿಕ್ಕ ವಯಸ್ಸಿನಲ್ಲೇ ಹಣಕ್ಕಾಗಿ ಕೆಲಸಗಳಲ್ಲಿ ತೊಡಗುವ ಮಕ್ಕಳನ್ನು ಬಾಲ ಕಾರ್ಮಿಕರು ಎನ್ನುತ್ತಾರೆ. ಇವರು ಶಾಲೆ, ಕಲಿಕೆ ಮತ್ತು ಆಟದಿಂದ ದೂರವಾಗುತ್ತಾರೆ. ಕೆಲವು ಕೆಲಸಗಳು ಅಪಾಯಕಾರಿ, ಆರೋಗ್ಯಕ್ಕೆ ಹಾನಿಯಾಗುತ್ತದೆ. ಮಾಲೀಕರಿಂದ ದಂಡನೆಗೆ ಒಳಗಾಗುತ್ತಾರೆ, ಕೆಟ್ಟ ಚಟಗಳಿಗೆ ಬಲಿಯಾಗಬಹುದು. ಹಾಗಾಗಿ ಸರ್ಕಾರ ಬಾಲಕಾರ್ಮಿಕ ನಿಷೇಧ ಕಾಯ್ದೆ ಜಾರಿಗೆ ತಂದಿದೆ. ಇಂತಹ ಮಕ್ಕಳನ್ನು ಗುರುತಿಸಿ ಶಾಲೆಗೆ ಸೇರಿಸಲಾಗುತ್ತಿದೆ.\"\n1. Who are child labourers? / ಯಾರನ್ನು ಬಾಲಕಾರ್ಮಿಕರು ಎಂದು ಕರೆಯುತ್ತಾರೆ?\n2. What do they miss in life? / ಅವರು ಏನನ್ನು ಕಳೆದುಕೊಳ್ಳುತ್ತಾರೆ?\n3. Who may punish these children? / ಈ ಮಕ್ಕಳು ಯಾರಿಂದ ದಂಡನೆಗೆ ಒಳಗಾಗಬಹುದು?\n4. Which act has the Government enforced to save these children? / ಈ ಮಕ್ಕಳನ್ನು ರಕ್ಷಿಸಲು ಸರ್ಕಾರ ಯಾವ ಕಾಯ್ದೆ ಜಾರಿಗೆ ತಂದಿದೆ?\n5. What good effort does the Government make for these children? / ಸರ್ಕಾರ ಈ ಮಕ್ಕಳಿಗಾಗಿ ಯಾವ ಉತ್ತಮ ಪ್ರಯತ್ನ ಮಾಡುತ್ತಿದೆ?",
+  "ans": "1. Children who work for money at an early age / ಚಿಕ್ಕ ವಯಸ್ಸಿನಲ್ಲೇ ಹಣಕ್ಕಾಗಿ ಕೆಲಸ ಮಾಡುವ ಮಕ್ಕಳು\n2. School, learning and play (education) / ಶಾಲೆ, ಕಲಿಕೆ ಮತ್ತು ಆಟ (ಶಿಕ್ಷಣ)\n3. The owners / ಮಾಲೀಕರಿಂದ\n4. Child Labour Prohibition Act / ಬಾಲಕಾರ್ಮಿಕ ನಿಷೇಧ ಕಾಯ್ದೆ\n5. It identifies them, frees them from work and brings them back to school. / ಅವರನ್ನು ಗುರುತಿಸಿ ಕೆಲಸದಿಂದ ಮುಕ್ತಗೊಳಿಸಿ ಶಾಲೆಗೆ ಸೇರಿಸುತ್ತಿದೆ.",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_20_007",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "20. ನನ್ನ ಜೀವನದ ಒಂದು ದಿನ (A Day in My Life)",
+  "type": "vsa_1m",
+  "q": "Look at the pictures and answer / ಚಿತ್ರಗಳನ್ನು ಗಮನಿಸಿ ಉತ್ತರಿಸಿ\n1. What are the children doing in the pictures? / ಚಿತ್ರದಲ್ಲಿರುವ ಮಕ್ಕಳು ಯಾವ ಕೆಲಸ ಮಾಡುತ್ತಿದ್ದಾರೆ?\n2. Do these children face problems while working? / ಈ ಮಕ್ಕಳು ಕೆಲಸ ಮಾಡುವಾಗ ತೊಂದರೆ ಅನುಭವಿಸುತ್ತಾರೆಯೇ?\n3. Why are they working? / ಅವರು ಏತಕ್ಕಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತಿದ್ದಾರೆ?\n4. What will you do if you notice child labour? / ಬಾಲಕಾರ್ಮಿಕರು ಕಂಡರೆ ನೀನು ಏನು ಮಾಡುವೆ?",
+  "ans": "1. Working in a garage, washing plates in a hotel, selling things to people in cars / ಗ್ಯಾರೇಜಿನಲ್ಲಿ ಕೆಲಸ, ಹೋಟೆಲ್‌ನಲ್ಲಿ ತಟ್ಟೆ ತೊಳೆಯುವುದು, ವಾಹನದವರಿಗೆ ವಸ್ತು ಮಾರುವುದು\n2. Yes. Their health is spoiled, they may get hurt and they miss school. / ಹೌದು. ಆರೋಗ್ಯ ಹದಗೆಡುತ್ತದೆ, ಗಾಯವಾಗಬಹುದು, ಶಾಲೆ ತಪ್ಪುತ್ತದೆ.\n3. Because of poverty, to earn money for the family / ಬಡತನದಿಂದ, ಕುಟುಂಬಕ್ಕಾಗಿ ಹಣ ಸಂಪಾದಿಸಲು\n4. I will tell my teacher / elders or call the child helpline 1098. / ಶಿಕ್ಷಕರಿಗೆ / ಹಿರಿಯರಿಗೆ ತಿಳಿಸುವೆ ಅಥವಾ ಮಕ್ಕಳ ಸಹಾಯವಾಣಿ 1098 ಗೆ ಕರೆ ಮಾಡುವೆ.",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ",
+  "img": "images/e3_l20_childlabour.jpg"
+ },
+ {
+  "id": "q_3_evsbi_21_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "21. ಆಟ - ಕಣ್ಣಾಮುಚ್ಚಾಲೆ (The Game - Hide and Seek)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Carrom / ಕೇರಂ",
+    "word": "board game / ಬೋರ್ಡ್ ಉಪಯೋಗಿಸಿ ಆಡುವ ಆಟ"
+   },
+   {
+    "a": "Rope walking / ಹಗ್ಗದಾಟ",
+    "word": "rope game / ಹಗ್ಗ ಉಪಯೋಗಿಸಿ ಆಡುವ ಆಟ"
+   },
+   {
+    "a": "Chinni-dandu / ಚಿನ್ನಿ-ದಾಂಡು",
+    "word": "outdoor game / ಹೊರಾಂಗಣ ಆಟ"
+   },
+   {
+    "a": "Chowkabara / ಚೌಕಾಬಾರ",
+    "word": "indoor game / ಒಳಾಂಗಣ ಆಟ"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → board game / ಬೋರ್ಡ್ ಉಪಯೋಗಿಸಿ ಆಡುವ ಆಟ | (2) → rope game / ಹಗ್ಗ ಉಪಯೋಗಿಸಿ ಆಡುವ ಆಟ | (3) → outdoor game / ಹೊರಾಂಗಣ ಆಟ | (4) → indoor game / ಒಳಾಂಗಣ ಆಟ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_21_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "21. ಆಟ - ಕಣ್ಣಾಮುಚ್ಚಾಲೆ (The Game - Hide and Seek)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. We are entertained by ____ / ನಾವು ____ ಗಳಿಂದ ಮನರಂಜನೆ ಪಡೆಯುತ್ತೇವೆ. ?\n2. Games played inside a house or a hall are called ____ games. / ಮನೆ ಅಥವಾ ಕ್ರೀಡಾಂಗಣದ ಒಳಗೆ ಆಡುವ ಆಟಗಳನ್ನು ____ ಆಟಗಳು ಎನ್ನುತ್ತೇವೆ. ?\n3. Games played in ____ are called outdoor games. / ____ ಗಳಲ್ಲಿ ಆಡುವ ಆಟಗಳನ್ನು ಹೊರಾಂಗಣ ಆಟಗಳು ಎನ್ನುತ್ತೇವೆ. ?\n4. Playing games keeps our ____ and ____ healthy. / ಆಟ ಆಡುವುದರಿಂದ ನಮ್ಮ ____ ಮತ್ತು ____ ಆರೋಗ್ಯವಾಗಿರುತ್ತದೆ. ?\n5. ____ and ____ are examples of indoor games. / ____ ಮತ್ತು ____ ಒಳಾಂಗಣ ಆಟಗಳಿಗೆ ಉದಾಹರಣೆ. ?",
+  "ans": "1. games / ಆಟ\n2. indoor / ಒಳಾಂಗಣ\n3. fields (grounds) / ಮೈದಾನ\n4. body, mind / ದೇಹ, ಮನಸ್ಸು\n5. Chowkabara, snakes and ladders (carrom, chess) / ಚೌಕಾಬಾರ, ಹಾವು-ಏಣಿ (ಕೇರಂ, ಚೆಸ್)",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_21_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "21. ಆಟ - ಕಣ್ಣಾಮುಚ್ಚಾಲೆ (The Game - Hide and Seek)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "An example of an indoor game is ____ / ಒಳಾಂಗಣ ಆಟಕ್ಕೆ ಉದಾಹರಣೆ ____",
+    "options": [
+     "Lagori / ಲಗೋರಿ",
+     "Chowkabara / ಚೌಕಾಬಾರ",
+     "Cricket / ಕ್ರಿಕೆಟ್",
+     "Kabaddi / ಕಬಡ್ಡಿ"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "A game played using sticks is ____ / ಕೋಲುಗಳನ್ನು ಉಪಯೋಗಿಸಿ ಆಡುವ ಆಟ ____",
+    "options": [
+     "Chinni-dandu / ಚಿನ್ನಿ-ದಾಂಡು",
+     "Carrom / ಕೇರಂ",
+     "Rope walking / ಹಗ್ಗದಾಟ",
+     "Chess / ಚೆಸ್"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "An example of an outdoor game is ____ / ಹೊರಾಂಗಣ ಆಟಕ್ಕೆ ಒಂದು ಉದಾಹರಣೆ ____",
+    "options": [
+     "Carrom / ಕೇರಂ",
+     "Chess / ಚೆಸ್",
+     "Lagori / ಲಗೋರಿ",
+     "Chowkabara / ಚೌಕಾಬಾರ"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "One benefit of games is ____ / ಆಟಗಳಿಂದಾಗುವ ಒಂದು ಪ್ರಯೋಜನ ____",
+    "options": [
+     "The mind becomes sharper / ಮನಸ್ಸು ಹೆಚ್ಚು ಚುರುಕಾಗುತ್ತದೆ",
+     "We become lazy / ಸೋಮಾರಿಗಳಾಗುತ್ತಾರೆ",
+     "We do not like to read / ಓದಲು ಇಷ್ಟವಾಗುವುದಿಲ್ಲ",
+     "We fall ill / ಕಾಯಿಲೆ ಬೀಳುತ್ತೇವೆ"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it / ಸರಿಯಾದ ಉತ್ತರಕ್ಕೆ ಸುತ್ತು ಹಾಕಿ",
+  "ans": "1. Chowkabara / ಚೌಕಾಬಾರ\n2. Chinni-dandu / ಚಿನ್ನಿ-ದಾಂಡು\n3. Lagori / ಲಗೋರಿ\n4. The mind becomes sharper / ಮನಸ್ಸು ಹೆಚ್ಚು ಚುರುಕಾಗುತ್ತದೆ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_21_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "21. ಆಟ - ಕಣ್ಣಾಮುಚ್ಚಾಲೆ (The Game - Hide and Seek)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "From what sources do we get entertainment? / ನಾವು ಮನರಂಜನೆಯನ್ನು ಯಾವ ಯಾವ ಮೂಲಗಳಿಂದ ಪಡೆಯುತ್ತೇವೆ?",
+  "ans": "From television, radio, games and newspapers. / ದೂರದರ್ಶನ, ರೇಡಿಯೊ, ಆಟಗಳು ಮತ್ತು ದಿನಪತ್ರಿಕೆಗಳಿಂದ.",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_21_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "21. ಆಟ - ಕಣ್ಣಾಮುಚ್ಚಾಲೆ (The Game - Hide and Seek)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Name 4 games you watch on television. / ನೀವು ದೂರದರ್ಶನದಲ್ಲಿ ನೋಡುವ 4 ಆಟಗಳನ್ನು ಹೆಸರಿಸಿ.",
+  "ans": "Cricket, kabaddi, badminton, football (racing) / ಕ್ರಿಕೆಟ್, ಕಬಡ್ಡಿ, ಬ್ಯಾಡ್ಮಿಂಟನ್, ಫುಟ್‌ಬಾಲ್ (ರೇಸಿಂಗ್)",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_21_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "21. ಆಟ - ಕಣ್ಣಾಮುಚ್ಚಾಲೆ (The Game - Hide and Seek)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Explain the benefits of playing games. / ಆಟ ಆಡುವುದರಿಂದ ಆಗುವ ಪ್ರಯೋಜನಗಳನ್ನು ವಿವರಿಸಿ.",
+  "ans": "Games give entertainment to body and mind. We feel refreshed. Our body becomes strong and healthy and the mind becomes sharp. / ಆಟಗಳಿಂದ ಮನೋರಂಜನೆ ದೊರೆಯುತ್ತದೆ, ದೇಹ ಮತ್ತು ಮನಸ್ಸಿಗೆ ಉಲ್ಲಾಸ ಸಿಗುತ್ತದೆ. ದೇಹ ಗಟ್ಟಿಯಾಗಿ ಆರೋಗ್ಯವಾಗಿರುತ್ತದೆ, ಮನಸ್ಸು ಚುರುಕಾಗುತ್ತದೆ.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_21_007",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "21. ಆಟ - ಕಣ್ಣಾಮುಚ್ಚಾಲೆ (The Game - Hide and Seek)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 50,
+  "q": "List 10 indoor and outdoor games that you know. / ನಿಮಗೆ ತಿಳಿದಿರುವ ಒಳಾಂಗಣ ಮತ್ತು ಹೊರಾಂಗಣ 10 ಆಟಗಳ ಪಟ್ಟಿ ಮಾಡಿ.",
+  "ans": "Indoor: carrom, chowkabara, snakes and ladders, table tennis, chess. Outdoor: cricket, lagori, kabaddi, kho-kho, football. / ಒಳಾಂಗಣ: ಕೇರಂ, ಚೌಕಾಬಾರ, ಹಾವು-ಏಣಿ, ಟೇಬಲ್ ಟೆನ್ನಿಸ್, ಚೆಸ್. ಹೊರಾಂಗಣ: ಕ್ರಿಕೆಟ್, ಲಗೋರಿ, ಕಬಡ್ಡಿ, ಖೋ-ಖೋ, ಫುಟ್‌ಬಾಲ್.",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_22_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "22. ಒಂದು ಮಡಕೆಯ ಕಥೆ (Story of a Pot)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "Pot / ಮಡಿಕೆ",
+     "Water jar (kumba) / ಕುಂಬ",
+     "Lamp / ದೀಪ",
+     "Aquaguard / ಅಕ್ವಾಗಾರ್ಡ್"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Pot / ಮಡಿಕೆ",
+     "Soil / ಮಣ್ಣು",
+     "Gas / ಗ್ಯಾಸ್",
+     "Tigari (potter's wheel) / ತಿಗರಿ"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Circle the word that does not belong to the group / ಗುಂಪಿಗೆ ಸೇರದ ಪದಕ್ಕೆ ಸುತ್ತು ಹಾಕಿ",
+  "ans": "1. Aquaguard / ಅಕ್ವಾಗಾರ್ಡ್\n2. Gas / ಗ್ಯಾಸ್",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_22_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "22. ಒಂದು ಮಡಕೆಯ ಕಥೆ (Story of a Pot)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. Pots are made from ____ / ಮಡಿಕೆಗಳನ್ನು ____ ನಿಂದ ತಯಾರಿಸುತ್ತಾರೆ. ?\n2. In the past, pots were used to make ____ / ಹಿಂದಿನ ಕಾಲದಲ್ಲಿ ಮಡಿಕೆಗಳನ್ನು ____ ತಯಾರಿಸಲು ಬಳಸುತ್ತಿದ್ದರು. ?\n3. The art of making pots is called ____ / ಮಡಿಕೆ ತಯಾರಿಸುವ ಕಲೆಯನ್ನು ____ ಎನ್ನುವರು. ?",
+  "ans": "1. soil (clay) / ಮಣ್ಣು\n2. food / ಆಹಾರ\n3. pottery / ಕುಂಬಾರಿಕೆ",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_22_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "22. ಒಂದು ಮಡಕೆಯ ಕಥೆ (Story of a Pot)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Soil / ಮಣ್ಣು",
+    "word": "Pot / ಮಡಿಕೆ"
+   },
+   {
+    "a": "Potter / ಕುಂಬಾರ",
+    "word": "Pot making / ಮಡಿಕೆ ತಯಾರಿಕೆ"
+   },
+   {
+    "a": "Spinning wheel / ತಿರುಗುವ ಚಕ್ರ",
+    "word": "Tigari / ತಿಗರಿ"
+   },
+   {
+    "a": "Glass containers / ಗಾಜಿನ ಪಾತ್ರೆ",
+    "word": "Storage / ಸಂಗ್ರಹಣೆ"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → Pot / ಮಡಿಕೆ | (2) → Pot making / ಮಡಿಕೆ ತಯಾರಿಕೆ | (3) → Tigari / ತಿಗರಿ | (4) → Storage / ಸಂಗ್ರಹಣೆ",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_22_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "22. ಒಂದು ಮಡಕೆಯ ಕಥೆ (Story of a Pot)",
+  "type": "vsa_1m",
+  "q": "Answer in two or three sentences / ಎರಡು-ಮೂರು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರಿಸಿ\n1. What are pots made of? / ಮಡಿಕೆಗಳನ್ನು ಯಾವುದರಿಂದ ತಯಾರಿಸುತ್ತಾರೆ?\n2. What is the use of pots? / ಮಡಿಕೆಗಳ ಉಪಯೋಗವೇನು?\n3. What is a tigari? / ತಿಗರಿ ಎಂದರೇನು?\n4. Who makes pots? / ಮಡಿಕೆಗಳನ್ನು ಯಾರು ತಯಾರಿಸುತ್ತಾರೆ?",
+  "ans": "1. Pots are made of clay (soil). / ಮಡಿಕೆಗಳನ್ನು ಮಣ್ಣಿನಿಂದ ತಯಾರಿಸುತ್ತಾರೆ.\n2. Pots are used for cooking food and for storing water and grains. / ಆಹಾರ ತಯಾರಿಕೆ ಮತ್ತು ನೀರು, ಧಾನ್ಯಗಳ ಸಂಗ್ರಹಣೆಗೆ ಬಳಸುತ್ತಾರೆ.\n3. The potter's wheel used to make pots is called tigari. / ಮಡಿಕೆ ತಯಾರಿಸಲು ಬಳಸುವ ತಿರುಗುವ ಚಕ್ರವನ್ನು ತಿಗರಿ ಎನ್ನುತ್ತಾರೆ.\n4. The potter makes pots. / ಕುಂಬಾರ ಮಡಿಕೆಗಳನ್ನು ತಯಾರಿಸುತ್ತಾನೆ.",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_22_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "22. ಒಂದು ಮಡಕೆಯ ಕಥೆ (Story of a Pot)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 38,
+  "q": "Name the important inventions of the past. / ಹಿಂದಿನ ಕಾಲದಲ್ಲಿ ಮುಖ್ಯವಾಗಿ ಕಂಡುಹಿಡಿದ ವಸ್ತುಗಳನ್ನು ಹೆಸರಿಸಿ.",
+  "ans": "Fire, wheel, pot, cart / ಬೆಂಕಿ, ಚಕ್ರ, ಮಡಿಕೆ, ಬಂಡಿ",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_22_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "22. ಒಂದು ಮಡಕೆಯ ಕಥೆ (Story of a Pot)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 38,
+  "q": "Explain the changes in utensils. List the types of utensils used today. / ಪಾತ್ರೆಗಳಲ್ಲಿ ಆದ ಬದಲಾವಣೆ ವಿವರಿಸಿ. ಇಂದು ಬಳಸುವ ಪಾತ್ರೆಗಳ ವಿಧಗಳನ್ನು ಪಟ್ಟಿಮಾಡಿ.",
+  "ans": "Earlier people used clay pots. Now we use utensils made of brass, copper, silver, iron, steel, aluminium, glass and ceramic along with clay pots. / ಹಿಂದೆ ಮಣ್ಣಿನ ಮಡಿಕೆ ಬಳಸುತ್ತಿದ್ದರು. ಇಂದು ಮಡಿಕೆಯ ಜೊತೆಗೆ ಹಿತ್ತಾಳೆ, ತಾಮ್ರ, ಬೆಳ್ಳಿ, ಕಬ್ಬಿಣ, ಸ್ಟೀಲ್, ಅಲ್ಯೂಮಿನಿಯಂ, ಗಾಜು, ಪಿಂಗಾಣಿ ಪಾತ್ರೆಗಳನ್ನು ಬಳಸುತ್ತೇವೆ.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_evsbi_23_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "23. ಭೂಮಿ - ನಮ್ಮ ಮನೆ (The Earth - Our Home)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. The shape of the Earth is like an ____ fruit. / ಭೂಮಿಯ ಆಕಾರವು ____ ಹಣ್ಣಿನಂತೆ ಇದೆ. ?\n2. The sun rises in the ____ direction. / ಸೂರ್ಯನು ____ ದಿಕ್ಕಿನಲ್ಲಿ ಉದಯಿಸುತ್ತಾನೆ. ?\n3. We live on a planet called ____ / ನಾವು ____ ಎಂಬ ಗ್ರಹದಲ್ಲಿ ಬದುಕುತ್ತಿದ್ದೇವೆ. ?\n4. The two extreme ends of the Earth are called ____ / ಭೂಮಿಯ ಎರಡೂ ಕಡೆಯ ತುತ್ತ ತುದಿಗಳನ್ನು ____ ಎಂದು ಕರೆಯುವರು. ?\n5. The model of the Earth is called a ____ / ಭೂಮಿಯ ಮಾದರಿಯನ್ನು ____ ಎಂದು ಕರೆಯುವರು. ?",
+  "ans": "1. orange / ಕಿತ್ತಳೆ\n2. east / ಪೂರ್ವ\n3. Earth / ಭೂಮಿ\n4. poles / ಧ್ರುವಗಳು\n5. globe / ಗೋಳ",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_23_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "23. ಭೂಮಿ - ನಮ್ಮ ಮನೆ (The Earth - Our Home)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "East / ಪೂರ್ವ",
+    "word": "direction of sunrise / ಸೂರ್ಯ ಉದಯಿಸುವ ದಿಕ್ಕು"
+   },
+   {
+    "a": "West / ಪಶ್ಚಿಮ",
+    "word": "direction of sunset / ಸೂರ್ಯ ಮುಳುಗುವ ದಿಕ್ಕು"
+   },
+   {
+    "a": "Sun / ಸೂರ್ಯ",
+    "word": "star / ನಕ್ಷತ್ರ"
+   },
+   {
+    "a": "Moon / ಚಂದ್ರ",
+    "word": "Earth's satellite / ಭೂಮಿಯ ಉಪಗ್ರಹ"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → direction of sunrise / ಸೂರ್ಯ ಉದಯಿಸುವ ದಿಕ್ಕು | (2) → direction of sunset / ಸೂರ್ಯ ಮುಳುಗುವ ದಿಕ್ಕು | (3) → star / ನಕ್ಷತ್ರ | (4) → Earth's satellite / ಭೂಮಿಯ ಉಪಗ್ರಹ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_23_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "23. ಭೂಮಿ - ನಮ್ಮ ಮನೆ (The Earth - Our Home)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Imaginary lines drawn horizontally (across) on the Earth are ____ / ಭೂಮಿಯ ಮೇಲೆ ಅಡ್ಡಲಾಗಿ ಎಳೆಯಲಾದ ಕಾಲ್ಪನಿಕ ರೇಖೆಗಳು ____",
+    "options": [
+     "Longitudes / ರೇಖಾಂಶ",
+     "Poles / ಧ್ರುವ",
+     "Latitudes / ಅಕ್ಷಾಂಶ",
+     "Directions / ದಿಕ್ಕುಗಳು"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Imaginary lines drawn vertically (top to bottom) on the Earth are ____ / ಭೂಮಿಯ ಮೇಲೆ ಉದ್ದವಾಗಿ ಎಳೆದಿರುವ ಕಾಲ್ಪನಿಕ ರೇಖೆಗಳು ____",
+    "options": [
+     "Latitudes / ಅಕ್ಷಾಂಶ",
+     "Longitudes / ರೇಖಾಂಶ",
+     "West / ಪಶ್ಚಿಮ",
+     "Poles / ಧ್ರುವ"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "____ % of the Earth is covered by water. / ಭೂಮಿಯ ಮೇಲೆ ____ % ದಷ್ಟು ನೀರು ಆವರಿಸಿಕೊಂಡಿದೆ.",
+    "options": [
+     "52% / 52%",
+     "82% / 82%",
+     "71% / 71%",
+     "29% / 29%"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "On rainy days there is a ____ covered atmosphere around us. / ಮಳೆ ಬರುವ ದಿನಗಳಲ್ಲಿ ನಮ್ಮ ಸುತ್ತಮುತ್ತ ____ ಕವಿದ ವಾತಾವರಣ ಇರುತ್ತದೆ.",
+    "options": [
+     "Cloud / ಮೋಡ",
+     "Darkness / ಕತ್ತಲು",
+     "Cold / ಶೀತ",
+     "Dust / ಧೂಳು"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The direction between north and east is ____ / ಉತ್ತರ ಮತ್ತು ಪೂರ್ವ ದಿಕ್ಕುಗಳ ನಡುವೆ ____ ದಿಕ್ಕು ಇದೆ.",
+    "options": [
+     "Southeast / ಆಗ್ನೇಯ",
+     "North / ಉತ್ತರ",
+     "Northeast / ಈಶಾನ್ಯ",
+     "Southwest / ನೈರುತ್ಯ"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Choose the correct answer and circle it / ಸರಿಯಾದ ಉತ್ತರಕ್ಕೆ ಸುತ್ತು ಹಾಕಿ",
+  "ans": "1. Latitudes / ಅಕ್ಷಾಂಶ\n2. Longitudes / ರೇಖಾಂಶ\n3. 71% / 71%\n4. Cloud / ಮೋಡ\n5. Northeast / ಈಶಾನ್ಯ",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_23_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "23. ಭೂಮಿ - ನಮ್ಮ ಮನೆ (The Earth - Our Home)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "When we stand facing east, which directions are to our left and right? / ಪೂರ್ವಾಭಿಮುಖವಾಗಿ ನಿಂತಾಗ ನಮ್ಮ ಎಡ ಮತ್ತು ಬಲದಲ್ಲಿ ಬರುವ ದಿಕ್ಕುಗಳನ್ನು ಹೆಸರಿಸಿ.",
+  "ans": "North is on our left and south is on our right. / ಎಡಭಾಗದಲ್ಲಿ ಉತ್ತರ ದಿಕ್ಕು, ಬಲಭಾಗದಲ್ಲಿ ದಕ್ಷಿಣ ದಿಕ್ಕು ಬರುತ್ತದೆ.",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_23_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "23. ಭೂಮಿ - ನಮ್ಮ ಮನೆ (The Earth - Our Home)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Describe the weather before it rains. / ಮಳೆ ಬರುವ ಮುನ್ಸೂಚನೆಯ ವಾತಾವರಣವನ್ನು ವಿವರಿಸಿ.",
+  "ans": "Before rain, clouds cover the sky. It looks dark. There is thunder and lightning and a cool wind blows. / ಮಳೆಗೆ ಮೊದಲು ಮೋಡ ಕವಿಯುತ್ತದೆ, ಕತ್ತಲಾದಂತೆ ಕಾಣುತ್ತದೆ, ಗುಡುಗು-ಮಿಂಚು ಕಾಣಿಸುತ್ತದೆ, ತಂಪಾದ ಗಾಳಿ ಬೀಸುತ್ತದೆ.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_23_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "23. ಭೂಮಿ - ನಮ್ಮ ಮನೆ (The Earth - Our Home)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Mention the advantages of summer. / ಬೇಸಿಗೆ ಕಾಲದ ಅನುಕೂಲತೆಗಳನ್ನು ತಿಳಿಸಿ.",
+  "ans": "Clothes dry quickly. Grains can be dried well for storing. / ಬಟ್ಟೆಗಳು ಬೇಗ ಒಣಗುತ್ತವೆ. ಧಾನ್ಯಗಳನ್ನು ಒಣಗಿಸಿ ಸಂಗ್ರಹಿಸಲು ಅನುಕೂಲ.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_23_007",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "23. ಭೂಮಿ - ನಮ್ಮ ಮನೆ (The Earth - Our Home)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "What are the benefits of the globe (model of the Earth)? / ಭೂಮಿಯ ಮಾದರಿ \"ಗೋಳ\"ದಿಂದಾಗುವ ಪ್ರಯೋಜನಗಳೇನು?",
+  "ans": "The globe is a model of the Earth. It helps us understand the shape of the Earth and easily see the water and land (continents) on it. / ಗೋಳವು ಭೂಮಿಯ ಮಾದರಿ. ಭೂಮಿಯ ಆಕಾರ ತಿಳಿಯಲು ಮತ್ತು ಭೂಮಿಯ ಮೇಲಿನ ನೀರು, ಭೂಖಂಡಗಳನ್ನು ಸುಲಭವಾಗಿ ತಿಳಿಯಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_evsbi_23_008",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "23. ಭೂಮಿ - ನಮ್ಮ ಮನೆ (The Earth - Our Home)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 60,
+  "q": "Draw a globe and mark the latitude and longitude lines. / ಗೋಳದ ಮಾದರಿ ಚಿತ್ರ ಬಿಡಿಸಿ ಅಕ್ಷಾಂಶ ಮತ್ತು ರೇಖಾಂಶಗಳನ್ನು ಗುರುತಿಸಿ.",
+  "ans": "Globe with horizontal lines (latitudes) and vertical lines (longitudes) / ಅಡ್ಡ ರೇಖೆಗಳು (ಅಕ್ಷಾಂಶ) ಮತ್ತು ಉದ್ದ ರೇಖೆಗಳು (ರೇಖಾಂಶ) ಇರುವ ಗೋಳ",
+  "marks": 2,
+  "obj": "ಕೌಶಲ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_evsbi_24_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "24. ನಕ್ಷೆ (Map)",
+  "type": "vsa_1m",
+  "q": "Answer the following / ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ\n1. What is a map? / ಭೂಪಟ (ನಕ್ಷೆ) ಎಂದರೇನು?\n2. What are the uses of a map? / ಭೂಪಟದ ಉಪಯೋಗಗಳನ್ನು ತಿಳಿಸಿ. ?\n3. What are the uses of symbols in a map? / ಭೂಪಟದಲ್ಲಿರುವ ಚಿಹ್ನೆಗಳ ಉಪಯೋಗಗಳನ್ನು ತಿಳಿಸಿ. ?\n4. Name the four main directions. / ನಾಲ್ಕು ಮುಖ್ಯ ದಿಕ್ಕುಗಳನ್ನು ಹೆಸರಿಸಿ. ?",
+  "ans": "1. A map is a drawing of a place that shows where things are and their directions. / ಸ್ಥಳಗಳು ಎಲ್ಲಿವೆ ಮತ್ತು ದಿಕ್ಕುಗಳನ್ನು ತೋರಿಸುವ ಚಿತ್ರವೇ ನಕ್ಷೆ.\n2. It helps us to locate places and find directions. / ಸ್ಥಳಗಳನ್ನು ಮತ್ತು ದಿಕ್ಕುಗಳನ್ನು ಕಂಡುಹಿಡಿಯಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.\n3. Symbols help us identify different places and features easily. / ಚಿಹ್ನೆಗಳು ವಿವಿಧ ಸ್ಥಳಗಳನ್ನು ಸರಳವಾಗಿ ಗುರುತಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತವೆ.\n4. East, West, North, South / ಪೂರ್ವ, ಪಶ್ಚಿಮ, ಉತ್ತರ, ದಕ್ಷಿಣ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_24_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "24. ನಕ್ಷೆ (Map)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which helps to locate places? / ಸ್ಥಳಗಳನ್ನು ಗುರುತಿಸಲು ಯಾವುದು ಸಹಾಯ ಮಾಡುತ್ತದೆ?",
+    "options": [
+     "Map / ನಕ್ಷೆ",
+     "Book / ಪುಸ್ತಕ",
+     "Pen / ಪೆನ್ನು",
+     "Bag / ಚೀಲ"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "On a map, water is shown in ____ colour. / ಭೂಪಟದಲ್ಲಿ ನೀರನ್ನು ____ ಬಣ್ಣದಿಂದ ಗುರುತಿಸುತ್ತಾರೆ.",
+    "options": [
+     "Black / ಕಪ್ಪು",
+     "Red / ಕೆಂಪು",
+     "Light blue / ತಿಳಿನೀಲಿ",
+     "Brown / ಕಂದು"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "When we draw a map we must keep ____ in mind. / ನಕ್ಷೆ ರಚಿಸುವಾಗ ____ ಗಳನ್ನು ಗಮನದಲ್ಲಿಟ್ಟು ರಚಿಸಬೇಕು.",
+    "options": [
+     "Trees / ಮರ",
+     "Directions / ದಿಕ್ಕು",
+     "Classroom / ತರಗತಿ",
+     "Colours only / ಬಣ್ಣ ಮಾತ್ರ"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Which symbol usually represents a hospital? / ಸಾಮಾನ್ಯವಾಗಿ ಯಾವ ಚಿಹ್ನೆ ಆಸ್ಪತ್ರೆಯನ್ನು ಪ್ರತಿನಿಧಿಸುತ್ತದೆ?",
+    "options": [
+     "Plus (+) / ಕೂಡು ಚಿಹ್ನೆ (+)",
+     "Star / ನಕ್ಷತ್ರ",
+     "Circle / ವೃತ್ತ",
+     "Triangle / ತ್ರಿಭುಜ"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it / ಸರಿಯಾದ ಉತ್ತರಕ್ಕೆ ಸುತ್ತು ಹಾಕಿ",
+  "ans": "1. Map / ನಕ್ಷೆ\n2. Light blue / ತಿಳಿನೀಲಿ\n3. Directions / ದಿಕ್ಕು\n4. Plus (+) / ಕೂಡು ಚಿಹ್ನೆ (+)",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_24_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "24. ನಕ್ಷೆ (Map)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. A ____ helps to find places. / ಸ್ಥಳಗಳನ್ನು ಗುರುತಿಸಲು ____ ಸಹಾಯ ಮಾಡುತ್ತದೆ. ?\n2. The four main directions are north, south, ____ and ____ / ನಾಲ್ಕು ಪ್ರಮುಖ ದಿಕ್ಕುಗಳಾದ ಉತ್ತರ, ದಕ್ಷಿಣ, ____ ಮತ್ತು ____ ?",
+  "ans": "1. map / ಭೂಪಟ (ನಕ್ಷೆ)\n2. east, west / ಪೂರ್ವ, ಪಶ್ಚಿಮ",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_24_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "24. ನಕ್ಷೆ (Map)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "A map helps us find places. / ಭೂಪಟವು ನಮಗೆ ಸ್ಥಳ ಗುರುತಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "South is opposite to north. / ದಕ್ಷಿಣ ದಿಕ್ಕು ಉತ್ತರ ದಿಕ್ಕಿನ ವಿರುದ್ಧ ದಿಕ್ಕಾಗಿದೆ.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Maps use symbols. / ಭೂಪಟಗಳಲ್ಲಿ ಚಿಹ್ನೆಗಳನ್ನು ಬಳಸುತ್ತಾರೆ.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False / ಸರಿ ಅಥವಾ ತಪ್ಪು ಗುರುತಿಸಿ",
+  "ans": "1. True / ಸರಿ\n2. True / ಸರಿ\n3. True / ಸರಿ",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_24_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "24. ನಕ್ಷೆ (Map)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 70,
+  "q": "Draw a map of your classroom and colour it. / ನಿನ್ನ ತರಗತಿಯ ನಕ್ಷೆ ಬಿಡಿಸಿ ಬಣ್ಣ ತುಂಬಿರಿ.",
+  "ans": "Classroom map with directions, door, windows, blackboard / ದಿಕ್ಕು, ಬಾಗಿಲು, ಕಿಟಕಿ, ಕಪ್ಪುಹಲಗೆ ಇರುವ ತರಗತಿಯ ನಕ್ಷೆ",
+  "marks": 3,
+  "obj": "ಕೌಶಲ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_evsbi_25_001",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "25. ನನ್ನ ಜಿಲ್ಲೆ - ನಿಮ್ಮ ಜಿಲ್ಲೆ (My District - Your District)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. Many hoblis together form a ____ / ಹಲವು ಹೋಬಳಿಗಳು ಸೇರಿ ____ ಆಗಿದೆ. ?\n2. A group of many taluks is called a ____ / ಹಲವು ತಾಲೂಕುಗಳು ಸೇರಿ ____ ಆಗಿದೆ. ?\n3. There are ____ districts in Karnataka state. / ಕರ್ನಾಟಕ ರಾಜ್ಯದಲ್ಲಿ ____ ಜಿಲ್ಲೆಗಳಿವೆ. ?",
+  "ans": "1. taluk / ತಾಲೂಕು\n2. district / ಜಿಲ್ಲೆ\n3. 31 / 31",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_25_002",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "25. ನನ್ನ ಜಿಲ್ಲೆ - ನಿಮ್ಮ ಜಿಲ್ಲೆ (My District - Your District)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Many hoblis / ಹಲವು ಹೋಬಳಿಗಳು",
+    "word": "Taluk centre / ತಾಲೂಕು ಕೇಂದ್ರ"
+   },
+   {
+    "a": "Many taluks / ಹಲವು ತಾಲೂಕುಗಳು",
+    "word": "District headquarters / ಜಿಲ್ಲಾ ಕೇಂದ್ರ"
+   },
+   {
+    "a": "Districts of Karnataka state / ಕರ್ನಾಟಕ ರಾಜ್ಯದ ಜಿಲ್ಲೆಗಳು",
+    "word": "31 / 31"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → Taluk centre / ತಾಲೂಕು ಕೇಂದ್ರ | (2) → District headquarters / ಜಿಲ್ಲಾ ಕೇಂದ್ರ | (3) → 31 / 31",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_25_003",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "25. ನನ್ನ ಜಿಲ್ಲೆ - ನಿಮ್ಮ ಜಿಲ್ಲೆ (My District - Your District)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "Mysuru / ಮೈಸೂರು",
+     "Chitradurga / ಚಿತ್ರದುರ್ಗ",
+     "Ramanagara / ರಾಮನಗರ",
+     "India / ಭಾರತ"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Rice / ಭತ್ತ",
+     "Millet / ಸಿರಿಧಾನ್ಯ",
+     "Pepper / ಕಾಳುಮೆಣಸು",
+     "Maize / ಜೋಳ"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Circle the word that does not belong to the group / ಗುಂಪಿಗೆ ಸೇರದ ಪದಕ್ಕೆ ಸುತ್ತು ಹಾಕಿ",
+  "ans": "1. India / ಭಾರತ\n2. Pepper / ಕಾಳುಮೆಣಸು",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_25_004",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "25. ನನ್ನ ಜಿಲ್ಲೆ - ನಿಮ್ಮ ಜಿಲ್ಲೆ (My District - Your District)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "What is a district? / ಜಿಲ್ಲೆ ಎಂದರೇನು?",
+  "ans": "A group of many taluks is called a district. / ಹಲವು ತಾಲೂಕುಗಳನ್ನು ಸೇರಿಸಿ ಜಿಲ್ಲೆ ಎನ್ನುತ್ತಾರೆ.",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_25_005",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "25. ನನ್ನ ಜಿಲ್ಲೆ - ನಿಮ್ಮ ಜಿಲ್ಲೆ (My District - Your District)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Name the neighbouring districts of your district. / ನಿಮ್ಮ ಜಿಲ್ಲೆಯ ನೆರೆಯ ಜಿಲ್ಲೆಗಳನ್ನು ಹೆಸರಿಸಿ.",
+  "ans": "Answer according to your own district. / ವಿದ್ಯಾರ್ಥಿಗಳು ತಮ್ಮ ಜಿಲ್ಲೆಗೆ ಅನುಗುಣವಾಗಿ ಬರೆಯುವುದು.",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_25_006",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "25. ನನ್ನ ಜಿಲ್ಲೆ - ನಿಮ್ಮ ಜಿಲ್ಲೆ (My District - Your District)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Which are the important occupations in rural areas? / ಗ್ರಾಮೀಣ ಪ್ರದೇಶದ ಪ್ರಮುಖ ಉದ್ಯೋಗಗಳನ್ನು ಬರೆಯಿರಿ.",
+  "ans": "Agriculture, dairy farming and animal husbandry / ಕೃಷಿ, ಹೈನುಗಾರಿಕೆ ಮತ್ತು ಪಶುಪಾಲನೆ",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_evsbi_25_007",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "25. ನನ್ನ ಜಿಲ್ಲೆ - ನಿಮ್ಮ ಜಿಲ್ಲೆ (My District - Your District)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Name the important rivers in your district. / ನಿಮ್ಮ ಜಿಲ್ಲೆಯ ಪ್ರಮುಖ ನದಿಗಳನ್ನು ಹೆಸರಿಸಿ.",
+  "ans": "Answer according to your own district. / ವಿದ್ಯಾರ್ಥಿಗಳು ತಮ್ಮ ಜಿಲ್ಲೆಗೆ ಅನುಗುಣವಾಗಿ ಬರೆಯುವುದು.",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_evsbi_25_008",
+  "grade": "3",
+  "subject": "ಪರಿಸರ ಅಧ್ಯಯನ (EVS)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "25. ನನ್ನ ಜಿಲ್ಲೆ - ನಿಮ್ಮ ಜಿಲ್ಲೆ (My District - Your District)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Name the important tourist places of your district. / ನಿಮ್ಮ ಜಿಲ್ಲೆಯ ಪ್ರಮುಖ ಪ್ರೇಕ್ಷಣೀಯ ಸ್ಥಳಗಳನ್ನು ಹೆಸರಿಸಿ.",
+  "ans": "Answer according to your own district. / ವಿದ್ಯಾರ್ಥಿಗಳು ತಮ್ಮ ಜಿಲ್ಲೆಗೆ ಅನುಗುಣವಾಗಿ ಬರೆಯುವುದು.",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ }
+]
