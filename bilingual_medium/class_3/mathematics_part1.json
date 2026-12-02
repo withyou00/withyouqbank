@@ -1,0 +1,1366 @@
+[
+ {
+  "id": "q_3_matbi_01_001",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. ಹೆಸರಿನಲ್ಲಿ ಏನಿದೆ? (What's in a Name?)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. The number of letters in the word Eighty-seven is ____ / Eighty-seven ಈ ಪದದಲ್ಲಿ ಇರುವ ಅಕ್ಷರಗಳ ಸಂಖ್ಯೆ ____ ?\n2. In the word Bhojo, the letter repeated twice is ____ / Bhojo ಈ ಪದದಲ್ಲಿ ಎರಡು ಸಾರಿ ಪುನರಾವರ್ತಿಸುವ ಅಕ್ಷರ ____ ?\n3. Venkatanarasimharaju has ____ letters. / Venkatanarasimharaju ಈ ಪದದಲ್ಲಿ ____ ಅಕ್ಷರಗಳಿವೆ. ?\n4. The number name of 43 has ____ letters. / 43 ಈ ಸಂಖ್ಯೆಯ ಹೆಸರಿನಲ್ಲಿ ____ ಅಕ್ಷರಗಳಿವೆ. ?",
+  "ans": "1. 11 (eleven) / 11 (ಹನ್ನೊಂದು)\n2. o / o\n3. 20 (twenty) / 20 (ಇಪ್ಪತ್ತು)\n4. 10 (Forty-three) / 10 (Forty-three)",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_01_002",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. ಹೆಸರಿನಲ್ಲಿ ಏನಿದೆ? (What's in a Name?)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Longest name / ಅತಿ ಉದ್ದವಾದ ಹೆಸರು",
+    "options": [
+     "CHINTU",
+     "JENIFER",
+     "TOTO",
+     "SAMIR"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Shortest name / ಅತಿ ಚಿಕ್ಕ ಹೆಸರು",
+    "options": [
+     "CHINTU",
+     "JENIFER",
+     "TOTO",
+     "SAMIR"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Longest name / ಅತಿ ಉದ್ದವಾದ ಹೆಸರು",
+    "options": [
+     "TIGER",
+     "DOG",
+     "OX",
+     "ELEPHANT"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "Shortest name / ಅತಿ ಚಿಕ್ಕ ಹೆಸರು",
+    "options": [
+     "TIGER",
+     "DOG",
+     "OX",
+     "ELEPHANT"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Find the longest name and the shortest name / ಅತಿ ಉದ್ದವಾದ ಹೆಸರು ಮತ್ತು ಅತಿ ಚಿಕ್ಕ ಹೆಸರನ್ನು ಗುರುತಿಸಿ",
+  "ans": "1. JENIFER\n2. TOTO\n3. ELEPHANT\n4. OX",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_01_003",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. ಹೆಸರಿನಲ್ಲಿ ಏನಿದೆ? (What's in a Name?)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "III",
+    "word": "3"
+   },
+   {
+    "a": "IIII",
+    "word": "4"
+   },
+   {
+    "a": "卌 II (5 + 2 tally)",
+    "word": "7"
+   },
+   {
+    "a": "卌 I (5 + 1 tally)",
+    "word": "6"
+   }
+  ],
+  "q": "Match the tally marks with numbers / ತಾಳೆಗುರುತುಗಳನ್ನು ಸಂಖ್ಯೆಗಳೊಂದಿಗೆ ಗೆರೆ ಎಳೆದು ಹೊಂದಿಸು",
+  "ans": "(1) → 3 | (2) → 4 | (3) → 7 | (4) → 6",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_01_004",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. ಹೆಸರಿನಲ್ಲಿ ಏನಿದೆ? (What's in a Name?)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 40,
+  "q": "Look at the picture. Group the objects into living and non-living objects. / ಚಿತ್ರ ನೋಡಿ. ವಸ್ತುಗಳನ್ನು ಜೈವಿಕ ಮತ್ತು ಅಜೈವಿಕ ವಸ್ತುಗಳಾಗಿ ವಿಂಗಡಿಸಿ.",
+  "ans": "Living: bird, fly, fish, rat; Non-living: kite, aeroplane, drone, mobile, bulb, book / ಜೈವಿಕ: ಪಕ್ಷಿ, ನೊಣ, ಮೀನು, ಇಲಿ; ಅಜೈವಿಕ: ಗಾಳಿಪಟ, ವಿಮಾನ, ಡ್ರೋನ್, ಮೊಬೈಲ್, ಬಲ್ಬ್, ಪುಸ್ತಕ",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸುಲಭ",
+  "img": "images/m3_l01_living.jpg"
+ },
+ {
+  "id": "q_3_matbi_01_005",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. ಹೆಸರಿನಲ್ಲಿ ಏನಿದೆ? (What's in a Name?)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 40,
+  "q": "Look at the picture. Group the objects into things that need electricity and things that do not. / ಚಿತ್ರ ನೋಡಿ. ವಿದ್ಯುಚ್ಛಕ್ತಿ ಅಗತ್ಯವಿರುವ ಮತ್ತು ಅಗತ್ಯವಿಲ್ಲದ ವಸ್ತುಗಳಾಗಿ ವಿಂಗಡಿಸಿ.",
+  "ans": "Need electricity: TV, fan, lamp; Do not need: chair, bed, pillow, blanket, clock (a wall clock works on a small battery) / ವಿದ್ಯುತ್ ಬೇಕು: ಟಿವಿ, ಫ್ಯಾನ್, ದೀಪ; ಬೇಕಿಲ್ಲ: ಕುರ್ಚಿ, ಮಂಚ, ದಿಂಬು, ಹೊದಿಕೆ, ಗಡಿಯಾರ (ಗೋಡೆ ಗಡಿಯಾರ ಸಣ್ಣ ಬ್ಯಾಟರಿಯಿಂದ ನಡೆಯುತ್ತದೆ)",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸುಲಭ",
+  "img": "images/m3_l01_electric.jpg"
+ },
+ {
+  "id": "q_3_matbi_01_006",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. ಹೆಸರಿನಲ್ಲಿ ಏನಿದೆ? (What's in a Name?)",
+  "type": "vsa_1m",
+  "q": "Answer about your name / ನಿನ್ನ ಹೆಸರಿನ ಬಗ್ಗೆ ಉತ್ತರಿಸಿ\n1. Write your name in English. / ನಿನ್ನ ಹೆಸರನ್ನು ಇಂಗ್ಲೀಷ್‌ನಲ್ಲಿ ಬರೆ. ?\n2. How many letters are there in your name? / ನಿನ್ನ ಹೆಸರಿನಲ್ಲಿ ಎಷ್ಟು ಅಕ್ಷರಗಳಿವೆ?\n3. Which is the first letter in your name? / ನಿನ್ನ ಹೆಸರಿನಲ್ಲಿ ಮೊದಲ ಅಕ್ಷರ ಯಾವುದು?\n4. Which is the last letter in your name? / ನಿನ್ನ ಹೆಸರಿನಲ್ಲಿ ಕೊನೆಯ ಅಕ್ಷರ ಯಾವುದು?",
+  "ans": "1. Sample: RAMESH / ಮಾದರಿ: RAMESH\n2. Sample: RAMESH - 6 / ಮಾದರಿ: RAMESH - 6\n3. Sample: R / ಮಾದರಿ: R\n4. Sample: H / ಮಾದರಿ: H",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_01_007",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. ಹೆಸರಿನಲ್ಲಿ ಏನಿದೆ? (What's in a Name?)",
+  "type": "vsa_1m",
+  "q": "Count the letters and write (Example: Forty-two = 8) / ಅಕ್ಷರಗಳನ್ನು ಎಣಿಸಿ ಬರೆ (ಉದಾ: Forty-two = 8)\n1. Seventy-one = ____ ?\n2. Fifty-nine = ____ ?\n3. Eighty-eight = ____ ?\n4. Thirty-seven = ____ ?\n5. Sixty-three = ____ ?",
+  "ans": "1. 10\n2. 9\n3. 11\n4. 11\n5. 10",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_01_008",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. ಹೆಸರಿನಲ್ಲಿ ಏನಿದೆ? (What's in a Name?)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 40,
+  "q": "Write the names of any 6 classmates, count the letters and write. Which is the longest and which is the shortest name? (Example: Ramesh = 6) / ನಿನ್ನ 6 ಸಹಪಾಠಿಗಳ ಹೆಸರು ಬರೆದು ಅಕ್ಷರ ಎಣಿಸಿ ಬರೆ. ಉದ್ದವಾದ ಮತ್ತು ಚಿಕ್ಕದಾದ ಹೆಸರು ಯಾವುದು? (ಉದಾ: Ramesh = 6)",
+  "ans": "Sample: Ravi = 4, Sita = 4, Ramesh = 6, Anil = 4, Kavitha = 7, Om = 2. Longest: Kavitha; Shortest: Om / ಮಾದರಿ: Ravi = 4, Sita = 4, Ramesh = 6, Anil = 4, Kavitha = 7, Om = 2. ಉದ್ದ: Kavitha; ಚಿಕ್ಕ: Om",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_02_001",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಆಟಿಕೆ ಸಂತೋಷ (Joy Toy)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 12,
+  "q": "Look at the shapes and follow the instructions: (1) Circle the cubes. (2) Tick (✓) the cones. (3) Put a cross (X) on the cylinders. (4) Put a box around the cuboids. / ಆಕೃತಿಗಳನ್ನು ನೋಡಿ ಸೂಚನೆ ಪಾಲಿಸಿ: (1) ಘನಗಳಿಗೆ ವೃತ್ತ ಎಳೆಯಿರಿ. (2) ಶಂಕುಗಳಿಗೆ (✓) ಗುರುತು ಹಾಕಿ. (3) ಸಿಲಿಂಡರ್‌ಗಳಿಗೆ (X) ಗುರುತು ಹಾಕಿ. (4) ಆಯತಘನಗಳಿಗೆ ಬಾಕ್ಸ್ ಗುರುತು ಹಾಕಿ.",
+  "ans": "Cubes (circle): yellow, small blue, green; Cones (✓): yellow, green, pink; Cylinders (X): white, light blue, orange; Cuboids (box): tall pink, flat pink, purple. The yellow circle is not marked. / ಘನ (ವೃತ್ತ): ಹಳದಿ, ಸಣ್ಣ ನೀಲಿ, ಹಸಿರು; ಶಂಕು (✓): ಹಳದಿ, ಹಸಿರು, ಗುಲಾಬಿ; ಸಿಲಿಂಡರ್ (X): ಬಿಳಿ, ತಿಳಿನೀಲಿ, ಕಿತ್ತಳೆ; ಆಯತಘನ (ಬಾಕ್ಸ್): ಉದ್ದ ಗುಲಾಬಿ, ಚಪ್ಪಟೆ ಗುಲಾಬಿ, ನೇರಳೆ. ಹಳದಿ ವೃತ್ತಕ್ಕೆ ಗುರುತು ಇಲ್ಲ.",
+  "marks": 4,
+  "obj": "ಕೌಶಲ",
+  "diff": "ಕಠಿಣ",
+  "img": "images/m3_l02_shapes.jpg"
+ },
+ {
+  "id": "q_3_matbi_02_002",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಆಟಿಕೆ ಸಂತೋಷ (Joy Toy)",
+  "type": "vsa_1m",
+  "q": "Look at the toy train. Count the shapes and fill in the blanks / ಆಟಿಕೆ ರೈಲು ನೋಡಿ. ಆಕಾರಗಳನ್ನು ಎಣಿಸಿ ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿ\n1. Red cylinder(s) ____ / ಕೆಂಪು ಸಿಲಿಂಡರ್(ಗಳು) ____ ?\n2. Yellow cone(s) ____ / ಹಳದಿ ಶಂಕು(ಗಳು) ____ ?\n3. Grey cuboid(s) ____ / ಬೂದು ಆಯತಘನ(ಗಳು) ____ ?\n4. Blue cube(s) ____ / ನೀಲಿ ಚೌಕ ಘನ(ಗಳು) ____ ?",
+  "ans": "1. 1\n2. 2\n3. 1\n4. 1",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ",
+  "img": "images/m3_l02_train.jpg"
+ },
+ {
+  "id": "q_3_matbi_02_003",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಆಟಿಕೆ ಸಂತೋಷ (Joy Toy)",
+  "type": "vsa_1m",
+  "activity": "picword",
+  "items": [
+   {
+    "img": "images/m3_l02_toy1.jpg",
+    "ans": "cone, cylinder / ಶಂಕು, ಸ್ತಂಭಾಕೃತಿ"
+   },
+   {
+    "img": "images/m3_l02_toy2.jpg",
+    "ans": "sphere, cylinder / ಗೋಳ, ಸ್ತಂಭಾಕೃತಿ"
+   },
+   {
+    "img": "images/m3_l02_toy3.jpg",
+    "ans": "sphere, cone, cylinder / ಗೋಳ, ಶಂಕು, ಸ್ತಂಭಾಕೃತಿ"
+   },
+   {
+    "img": "images/m3_l02_toy4.jpg",
+    "ans": "cube, cuboid / ಘನ, ಆಯತಘನ"
+   }
+  ],
+  "q": "Name the shapes used in these toys (cube, cuboid, cone, cylinder, sphere) / ಈ ಆಟಿಕೆಗಳಲ್ಲಿ ಬಳಸಲಾಗಿರುವ ಆಕೃತಿಗಳನ್ನು ಬರೆಯಿರಿ (ಘನ, ಆಯತಘನ, ಶಂಕು, ಸ್ತಂಭಾಕೃತಿ, ಗೋಳ)",
+  "ans": "1. cone, cylinder / ಶಂಕು, ಸ್ತಂಭಾಕೃತಿ\n2. sphere, cylinder / ಗೋಳ, ಸ್ತಂಭಾಕೃತಿ\n3. sphere, cone, cylinder / ಗೋಳ, ಶಂಕು, ಸ್ತಂಭಾಕೃತಿ\n4. cube, cuboid / ಘನ, ಆಯತಘನ",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_02_004",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಆಟಿಕೆ ಸಂತೋಷ (Joy Toy)",
+  "type": "vsa_1m",
+  "q": "Answer the following questions / ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ\n1. Name the shape with all faces equal. / ಎಲ್ಲಾ ಮುಖಗಳು ಸಮ ಇರುವ ಆಕೃತಿಯನ್ನು ಹೆಸರಿಸಿ. ?\n2. How many faces are there in a cylinder? / ಸಿಲಿಂಡರ್ ಆಕೃತಿಯಲ್ಲಿ ಎಷ್ಟು ಮುಖಗಳಿವೆ?\n3. Name the shape with only one vertex (corner). / ಒಂದೇ ಶೃಂಗ ಇರುವ ಆಕೃತಿಯನ್ನು ಹೆಸರಿಸಿ. ?\n4. What is the shape of a dice? / ದಾಳದ ಆಕಾರ ಯಾವುದು?",
+  "ans": "1. Cube / ಘನ\n2. 3 (2 flat faces and 1 curved face) / 3 (2 ಸಮತಟ್ಟಾದ ಮುಖ, 1 ವಕ್ರ ಮುಖ)\n3. Cone / ಶಂಕು\n4. Cube / ಘನ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_02_005",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಆಟಿಕೆ ಸಂತೋಷ (Joy Toy)",
+  "type": "vsa_1m",
+  "activity": "picword",
+  "items": [
+   {
+    "img": "images/m3_l02_cubes8.jpg",
+    "ans": "8"
+   },
+   {
+    "img": "images/m3_l02_cubes5.jpg",
+    "ans": "5"
+   }
+  ],
+  "q": "Count the cubes in each picture / ಚಿತ್ರದಲ್ಲಿರುವ ಘನಗಳನ್ನು ಎಣಿಸಿ ಬರೆ",
+  "ans": "1. 8\n2. 5",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_02_006",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಆಟಿಕೆ ಸಂತೋಷ (Joy Toy)",
+  "type": "vsa_1m",
+  "q": "Look at a dice. Its faces have 1 to 6 dots. Answer / ದಾಳವನ್ನು ನೋಡಿ. ಅದರ ಮುಖಗಳು 1 ರಿಂದ 6 ಚುಕ್ಕೆಗಳನ್ನು ಹೊಂದಿವೆ. ಉತ್ತರಿಸಿ\n1. Which number is on the face opposite 1? / ಸಂಖ್ಯೆ 1ರ ಅಭಿಮುಖದ ಮೇಲೆ ಯಾವ ಸಂಖ್ಯೆ ಇದೆ?\n2. Which number is on the face opposite 2? / ಸಂಖ್ಯೆ 2ರ ಅಭಿಮುಖದ ಮೇಲೆ ಯಾವ ಸಂಖ್ಯೆ ಇದೆ?\n3. Which number is on the face opposite 3? / ಸಂಖ್ಯೆ 3ರ ಅಭಿಮುಖದ ಮೇಲೆ ಯಾವ ಸಂಖ್ಯೆ ಇದೆ?\n4. What pattern do you notice? / ಯಾವ ವಿನ್ಯಾಸವನ್ನು ನೀವು ಗಮನಿಸುವಿರಿ?",
+  "ans": "1. 6\n2. 5\n3. 4\n4. Opposite faces always add up to 7 (1+6, 2+5, 3+4) / ಎದುರು ಮುಖಗಳ ಮೊತ್ತ ಯಾವಾಗಲೂ 7 (1+6, 2+5, 3+4)",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_02_007",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಆಟಿಕೆ ಸಂತೋಷ (Joy Toy)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "A bigger cube / ದೊಡ್ಡ ಘನ",
+    "options": [
+     "YES / ಹೌದು",
+     "NO / ಇಲ್ಲ"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "A cuboid / ಆಯತಘನ",
+    "options": [
+     "YES / ಹೌದು",
+     "NO / ಇಲ್ಲ"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Is it possible to make the following using all 6 dice? Say YES or NO / ಎಲ್ಲಾ 6 ದಾಳಗಳಿಂದ ಈ ಆಕೃತಿಗಳನ್ನು ಮಾಡಬಹುದೇ? ಹೌದು ಅಥವಾ ಇಲ್ಲ ಎನ್ನಿ",
+  "ans": "1. NO / ಇಲ್ಲ\n2. YES / ಹೌದು",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_02_008",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. ಆಟಿಕೆ ಸಂತೋಷ (Joy Toy)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 20,
+  "q": "Name the shapes used in this model. / ಈ ಮಾದರಿಯಲ್ಲಿ ಬಳಸಿರುವ ಆಕೃತಿಗಳನ್ನು ಹೆಸರಿಸಿ.",
+  "ans": "Cuboids, cones, cylinders / ಆಯತಘನಗಳು, ಶಂಕುಗಳು, ಸಿಲಿಂಡರ್‌ಗಳು",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ",
+  "img": "images/m3_l02_model.jpg"
+ },
+ {
+  "id": "q_3_matbi_03_001",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. ದ್ವಿಶತಕ (Double Century)",
+  "type": "vsa_1m",
+  "q": "Fill in the table: write 1 less and 1 more (Example: 121, 122, 123) / ಕೋಷ್ಟಕ ಭರ್ತಿ ಮಾಡಿ: 1 ಕಡಿಮೆ ಮತ್ತು 1 ಹೆಚ್ಚು ಬರೆಯಿರಿ (ಉದಾ: 121, 122, 123)\n1. ____ , 160 , ____ ?\n2. ____ , 134 , ____ ?\n3. ____ , 145 , ____ ?\n4. ____ , 100 , ____ ?",
+  "ans": "1. 159, 160, 161\n2. 133, 134, 135\n3. 144, 145, 146\n4. 99, 100, 101",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_03_002",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. ದ್ವಿಶತಕ (Double Century)",
+  "type": "vsa_1m",
+  "q": "Answer on the basis of the Snake and Ladder board / ಹಾವು ಏಣಿ ಆಟದ ಬೋರ್ಡಿನ ಆಧಾರದಲ್ಲಿ ಉತ್ತರಿಸಿ\n1. Which number will you reach if you take the ladder from 13? / 13 ರಿಂದ ಏಣಿ ತೆಗೆದುಕೊಂಡರೆ ಯಾವ ಸಂಖ್ಯೆ ತಲುಪುವಿರಿ?\n2. If you are on the snake at 25, which number will you reach? / ಸಂಖ್ಯೆ 25ರಲ್ಲಿ ಹಾವಿನ ಮೇಲಿದ್ದರೆ ಯಾವ ಸಂಖ್ಯೆ ತಲುಪುವಿರಿ?\n3. Which number will you reach if you take the ladder from 26? / 26 ರಿಂದ ಏಣಿ ತೆಗೆದುಕೊಂಡರೆ ಯಾವ ಸಂಖ್ಯೆ ತಲುಪುವಿರಿ?",
+  "ans": "1. 50\n2. 2\n3. 65",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ",
+  "img": "images/m3_l03_snake.jpg"
+ },
+ {
+  "id": "q_3_matbi_03_003",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. ದ್ವಿಶತಕ (Double Century)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 14,
+  "q": "Match each number with its bundle picture (100 = big bundle, 10 = small bundle, 1 = stick): 140, 101, 116, 110 / ಪ್ರತಿ ಸಂಖ್ಯೆಯನ್ನು ಕಟ್ಟುಗಳ ಚಿತ್ರಕ್ಕೆ ಹೊಂದಿಸಿ (100 = ದೊಡ್ಡ ಕಟ್ಟು, 10 = ಸಣ್ಣ ಕಟ್ಟು, 1 = ಕಡ್ಡಿ): 140, 101, 116, 110",
+  "ans": "140 → 1 hundred + 4 tens (3rd picture); 101 → 1 hundred + 1 one (2nd picture); 116 → 1 hundred + 1 ten + 6 ones (4th picture); 110 → 1 hundred + 1 ten (1st picture) / 140 → 1 ನೂರು + 4 ಹತ್ತು (3ನೇ ಚಿತ್ರ); 101 → 1 ನೂರು + 1 ಬಿಡಿ (2ನೇ ಚಿತ್ರ); 116 → 1 ನೂರು + 1 ಹತ್ತು + 6 ಬಿಡಿ (4ನೇ ಚಿತ್ರ); 110 → 1 ನೂರು + 1 ಹತ್ತು (1ನೇ ಚಿತ್ರ)",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ",
+  "img": "images/m3_l03_bundles.jpg"
+ },
+ {
+  "id": "q_3_matbi_03_004",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. ದ್ವಿಶತಕ (Double Century)",
+  "type": "vsa_1m",
+  "q": "Write the missing number in each petal so that each pair adds up to 100 / ಪ್ರತಿ ದಳದ ಸಂಖ್ಯೆ ಕೂಡಿದಾಗ 100 ಆಗುವಂತೆ ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. 45 + ____ = 100 ?\n2. 30 + ____ = 100 ?\n3. 60 + ____ = 100 ?\n4. 37 + ____ = 100 ?\n5. ____ + 25 = 100 ?\n6. ____ + 81 = 100 ?",
+  "ans": "1. 55\n2. 70\n3. 40\n4. 63\n5. 75\n6. 19",
+  "marks": 6,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ",
+  "img": "images/m3_l03_flower.jpg"
+ },
+ {
+  "id": "q_3_matbi_03_005",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. ದ್ವಿಶತಕ (Double Century)",
+  "type": "vsa_1m",
+  "q": "Continue jumps of 20 and write the missing numbers on the number line (100, 120, ____, ____, ____, 200) / 20ರ ಜಿಗಿತ ಮುಂದುವರಿಸಿ ಸಂಖ್ಯಾರೇಖೆಯಲ್ಲಿ ಬಿಟ್ಟ ಸಂಖ್ಯೆಗಳನ್ನು ಬರೆಯಿರಿ (100, 120, ____, ____, ____, 200)\n1. First missing number ____ / ಮೊದಲ ಬಿಟ್ಟ ಸಂಖ್ಯೆ ____ ?\n2. Second missing number ____ / ಎರಡನೇ ಬಿಟ್ಟ ಸಂಖ್ಯೆ ____ ?\n3. Third missing number ____ / ಮೂರನೇ ಬಿಟ್ಟ ಸಂಖ್ಯೆ ____ ?",
+  "ans": "1. 140\n2. 160\n3. 180",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ",
+  "img": "images/m3_l03_jumps.jpg"
+ },
+ {
+  "id": "q_3_matbi_03_006",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. ದ್ವಿಶತಕ (Double Century)",
+  "type": "vsa_1m",
+  "q": "Count the bundles and sticks and write the number (big bundle = 10, stick = 1) / ಕಟ್ಟು ಮತ್ತು ಕಡ್ಡಿಗಳನ್ನು ಎಣಿಸಿ ಸಂಖ್ಯೆ ಬರೆಯಿರಿ (ಕಟ್ಟು = 10, ಕಡ್ಡಿ = 1)\n1. Row 1 ____ / ಸಾಲು 1 ____ ?\n2. Row 2 ____ / ಸಾಲು 2 ____ ?\n3. Row 3 ____ / ಸಾಲು 3 ____ ?\n4. Row 4 ____ / ಸಾಲು 4 ____ ?",
+  "ans": "1. 99\n2. 137\n3. 100\n4. 161",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ",
+  "img": "images/m3_l03_count.jpg"
+ },
+ {
+  "id": "q_3_matbi_03_007",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. ದ್ವಿಶತಕ (Double Century)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 24,
+  "q": "Pair the numbers to make 200: 75, 150, 136, 50, 159, 175, 41, 64, 125, 25 (Example: 150 + 50 = 200) / ಮೊತ್ತ 200 ಆಗುವಂತೆ ಸಂಖ್ಯೆಗಳನ್ನು ಜೋಡಿಸಿ: 75, 150, 136, 50, 159, 175, 41, 64, 125, 25 (ಉದಾ: 150 + 50 = 200)",
+  "ans": "150 + 50, 75 + 125, 175 + 25, 136 + 64, 159 + 41",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_03_008",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. ದ್ವಿಶತಕ (Double Century)",
+  "type": "vsa_1m",
+  "q": "Round off to the nearest ten (Example: 71 → 70) / ಹತ್ತಿರದ ಹತ್ತರ ಸ್ಥಾನಕ್ಕೆ ಅಂದಾಜಿಸಿ (ಉದಾ: 71 → 70)\n1. 87 → ____ ?\n2. 54 → ____ ?\n3. 39 → ____ ?\n4. 163 → ____ ?",
+  "ans": "1. 90\n2. 50\n3. 40\n4. 160",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_03_009",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. ದ್ವಿಶತಕ (Double Century)",
+  "type": "vsa_1m",
+  "q": "Round off to the nearest hundred, 100 or 200 (Example: 171 → 200) / ಹತ್ತಿರದ ನೂರರ ಸ್ಥಾನಕ್ಕೆ ಅಂದಾಜಿಸಿ, 100 ಅಥವಾ 200 (ಉದಾ: 171 → 200)\n1. 132 → ____ ?\n2. 151 → ____ ?\n3. 199 → ____ ?\n4. 101 → ____ ?",
+  "ans": "1. 100\n2. 200\n3. 200\n4. 100",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_04_001",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ನನ್ನ ಅಜ್ಜಿಯೊಂದಿಗಿನ ರಜೆ (Vacation with My Nani Maa)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "14 + 17",
+    "word": "31"
+   },
+   {
+    "a": "33 + 25",
+    "word": "58"
+   },
+   {
+    "a": "15 - 5",
+    "word": "10"
+   },
+   {
+    "a": "35 - 12",
+    "word": "23"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → 31 | (2) → 58 | (3) → 10 | (4) → 23",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_04_002",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ನನ್ನ ಅಜ್ಜಿಯೊಂದಿಗಿನ ರಜೆ (Vacation with My Nani Maa)",
+  "type": "vsa_1m",
+  "q": "Solve using a ginladi (bead string) / ಮಣಿ ಸರ (ಗಿನ್‌ಲಡಿ) ಬಳಸಿ ಬಿಡಿಸಿ\n1. 34 + 6 = ____ ?\n2. 33 - 5 = ____ ?",
+  "ans": "1. 40\n2. 28",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_04_003",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ನನ್ನ ಅಜ್ಜಿಯೊಂದಿಗಿನ ರಜೆ (Vacation with My Nani Maa)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 20,
+  "q": "A frog starts at 23 on a bead string of 100 and jumps forward by 10 each time. Write all the numbers where the frog lands. / 100 ಮಣಿಗಳ ಸರದಲ್ಲಿ ಕಪ್ಪೆ 23 ರಿಂದ ಪ್ರತಿಬಾರಿ 10 ರಷ್ಟು ಮುಂದಕ್ಕೆ ಜಿಗಿಯುತ್ತದೆ. ಕಪ್ಪೆ ಇಳಿಯುವ ಎಲ್ಲಾ ಸಂಖ್ಯೆಗಳನ್ನು ಬರೆಯಿರಿ.",
+  "ans": "33, 43, 53, 63, 73, 83, 93",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_04_004",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ನನ್ನ ಅಜ್ಜಿಯೊಂದಿಗಿನ ರಜೆ (Vacation with My Nani Maa)",
+  "type": "vsa_1m",
+  "q": "Find the number of stamps / ಅಂಚೆ ಚೀಟಿಗಳ ಸಂಖ್ಯೆ ಕಂಡುಹಿಡಿಯಿರಿ\n1. 52 stamps - 37 stamps = ____ stamps / 52 ಚೀಟಿ - 37 ಚೀಟಿ = ____ ಚೀಟಿ ?\n2. 65 stamps - 56 stamps = ____ stamps / 65 ಚೀಟಿ - 56 ಚೀಟಿ = ____ ಚೀಟಿ ?\n3. 44 stamps - 28 stamps = ____ stamps / 44 ಚೀಟಿ - 28 ಚೀಟಿ = ____ ಚೀಟಿ ?\n4. 70 stamps - ____ stamps = 50 stamps / 70 ಚೀಟಿ - ____ ಚೀಟಿ = 50 ಚೀಟಿ ?",
+  "ans": "1. 15\n2. 9\n3. 16\n4. 20",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_04_005",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ನನ್ನ ಅಜ್ಜಿಯೊಂದಿಗಿನ ರಜೆ (Vacation with My Nani Maa)",
+  "type": "vsa_1m",
+  "q": "Add mentally / ಮಾನಸಿಕವಾಗಿ ಕೂಡಿ ಉತ್ತರಿಸಿ\n1. 23 + 11 = ____ ?\n2. 35 + 12 = ____ ?\n3. 19 + 11 = ____ ?\n4. 67 + 13 = ____ ?",
+  "ans": "1. 34\n2. 47\n3. 30\n4. 80",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_04_006",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ನನ್ನ ಅಜ್ಜಿಯೊಂದಿಗಿನ ರಜೆ (Vacation with My Nani Maa)",
+  "type": "vsa_1m",
+  "q": "Add mentally / ಮಾನಸಿಕವಾಗಿ ಕೂಡಿ ಉತ್ತರಿಸಿ\n1. 15 + 75 = ____ ?\n2. 19 + 80 = ____ ?\n3. 61 + 16 = ____ ?\n4. 18 + 81 = ____ ?",
+  "ans": "1. 90\n2. 99\n3. 77\n4. 99",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_04_007",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ನನ್ನ ಅಜ್ಜಿಯೊಂದಿಗಿನ ರಜೆ (Vacation with My Nani Maa)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 30,
+  "q": "Complete the magic square using 1 to 9 so that each row, column and diagonal adds up to 15. Given: Row 1: __, 7, 6 / Row 2: 9, __, 1 / Row 3: 4, 3, __ / 1 ರಿಂದ 9 ಸಂಖ್ಯೆಗಳನ್ನು ಬಳಸಿ ಪ್ರತಿ ಸಾಲು, ಕಾಲಂ, ಕರ್ಣದ ಮೊತ್ತ 15 ಆಗುವಂತೆ ಮಾಯಾ ಚೌಕ ಪೂರ್ತಿಗೊಳಿಸಿ. ಸಾಲು 1: __, 7, 6 / ಸಾಲು 2: 9, __, 1 / ಸಾಲು 3: 4, 3, __",
+  "ans": "Row 1: 2, 7, 6 / Row 2: 9, 5, 1 / Row 3: 4, 3, 8 / ಸಾಲು 1: 2, 7, 6 / ಸಾಲು 2: 9, 5, 1 / ಸಾಲು 3: 4, 3, 8",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_04_008",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ನನ್ನ ಅಜ್ಜಿಯೊಂದಿಗಿನ ರಜೆ (Vacation with My Nani Maa)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 30,
+  "q": "Complete the magic square using 1 to 9 (each row, column and diagonal = 15). Given: Row 1: __, 3, __ / Row 2: __, __, 9 / Row 3: 6, __, __ / 1 ರಿಂದ 9 ಬಳಸಿ ಮಾಯಾ ಚೌಕ ಪೂರ್ತಿಗೊಳಿಸಿ (ಪ್ರತಿ ಸಾಲು, ಕಾಲಂ, ಕರ್ಣ = 15). ಸಾಲು 1: __, 3, __ / ಸಾಲು 2: __, __, 9 / ಸಾಲು 3: 6, __, __",
+  "ans": "Row 1: 8, 3, 4 / Row 2: 1, 5, 9 / Row 3: 6, 7, 2 / ಸಾಲು 1: 8, 3, 4 / ಸಾಲು 2: 1, 5, 9 / ಸಾಲು 3: 6, 7, 2",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_04_009",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ನನ್ನ ಅಜ್ಜಿಯೊಂದಿಗಿನ ರಜೆ (Vacation with My Nani Maa)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 50,
+  "q": "Babli didi sold 34 books on Monday and 45 books on Tuesday. How many books did she sell in the two days? How many more did she sell on Tuesday than on Monday? / ಬಬ್ಲಿ ಅಕ್ಕ ಸೋಮವಾರ 34 ಮತ್ತು ಮಂಗಳವಾರ 45 ಪುಸ್ತಕಗಳನ್ನು ಮಾರಿದಳು. ಎರಡು ದಿನಗಳಲ್ಲಿ ಎಷ್ಟು ಪುಸ್ತಕ ಮಾರಿದಳು? ಸೋಮವಾರಕ್ಕಿಂತ ಮಂಗಳವಾರ ಎಷ್ಟು ಹೆಚ್ಚು ಮಾರಿದಳು?",
+  "ans": "34 + 45 = 79 books; 45 - 34 = 11 more on Tuesday / 34 + 45 = 79 ಪುಸ್ತಕಗಳು; 45 - 34 = 11 ಹೆಚ್ಚು (ಮಂಗಳವಾರ)",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_04_010",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ನನ್ನ ಅಜ್ಜಿಯೊಂದಿಗಿನ ರಜೆ (Vacation with My Nani Maa)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 50,
+  "q": "In a cricket match, Team Red made 56 runs before lunch and 65 runs after lunch. How many runs did they make in all? / ಕ್ರಿಕೆಟ್ ಪಂದ್ಯದಲ್ಲಿ ಕೆಂಪು ತಂಡ ಊಟದ ಮೊದಲು 56 ರನ್ ಮತ್ತು ಊಟದ ನಂತರ 65 ರನ್ ಗಳಿಸಿತು. ಒಟ್ಟು ಎಷ್ಟು ರನ್ ಗಳಿಸಿತು?",
+  "ans": "56 + 65 = 121 runs / 56 + 65 = 121 ರನ್",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_04_011",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ನನ್ನ ಅಜ್ಜಿಯೊಂದಿಗಿನ ರಜೆ (Vacation with My Nani Maa)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 50,
+  "q": "Rama sold 39 vadas on the first day. She sold 12 more vadas on the next day than on the first day. How many vadas did she sell in the two days? / ರಮಾ ಮೊದಲ ದಿನ 39 ವಡೆ ಮಾರಿದಳು. ಮರುದಿನ ಮೊದಲ ದಿನಕ್ಕಿಂತ 12 ಹೆಚ್ಚು ಮಾರಿದಳು. ಎರಡು ದಿನಗಳಲ್ಲಿ ಎಷ್ಟು ವಡೆ ಮಾರಿದಳು?",
+  "ans": "Second day: 39 + 12 = 51; Total: 39 + 51 = 90 vadas / ಎರಡನೇ ದಿನ: 39 + 12 = 51; ಒಟ್ಟು: 39 + 51 = 90 ವಡೆಗಳು",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_04_012",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ನನ್ನ ಅಜ್ಜಿಯೊಂದಿಗಿನ ರಜೆ (Vacation with My Nani Maa)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 50,
+  "q": "Gehu brought 56 plants for her terrace garden. Some plants dried up and she is left with 29 plants. How many plants dried up? / ಗೇಹು 56 ಗಿಡಗಳನ್ನು ತಂದಳು. ಕೆಲವು ಒಣಗಿ 29 ಗಿಡಗಳು ಉಳಿದವು. ಎಷ್ಟು ಗಿಡಗಳು ಒಣಗಿದವು?",
+  "ans": "56 - 29 = 27 plants / 56 - 29 = 27 ಗಿಡಗಳು",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_04_013",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. ನನ್ನ ಅಜ್ಜಿಯೊಂದಿಗಿನ ರಜೆ (Vacation with My Nani Maa)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "134 - 56",
+    "options": [
+     "More than 100 / 100 ಕ್ಕಿಂತ ಹೆಚ್ಚು",
+     "Less than 100 / 100 ಕ್ಕಿಂತ ಕಡಿಮೆ"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "150 - 49",
+    "options": [
+     "More than 100 / 100 ಕ್ಕಿಂತ ಹೆಚ್ಚು",
+     "Less than 100 / 100 ಕ್ಕಿಂತ ಕಡಿಮೆ"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "199 - 90",
+    "options": [
+     "More than 100 / 100 ಕ್ಕಿಂತ ಹೆಚ್ಚು",
+     "Less than 100 / 100 ಕ್ಕಿಂತ ಕಡಿಮೆ"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "156 - 65",
+    "options": [
+     "More than 100 / 100 ಕ್ಕಿಂತ ಹೆಚ್ಚು",
+     "Less than 100 / 100 ಕ್ಕಿಂತ ಕಡಿಮೆ"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "95 + 10 + 5",
+    "options": [
+     "More than 100 / 100 ಕ್ಕಿಂತ ಹೆಚ್ಚು",
+     "Less than 100 / 100 ಕ್ಕಿಂತ ಕಡಿಮೆ"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "109 - 80",
+    "options": [
+     "More than 100 / 100 ಕ್ಕಿಂತ ಹೆಚ್ಚು",
+     "Less than 100 / 100 ಕ್ಕಿಂತ ಕಡಿಮೆ"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Is the answer more than 100 or less than 100? / ಉತ್ತರ 100 ಕ್ಕಿಂತ ಹೆಚ್ಚೇ ಅಥವಾ ಕಡಿಮೆಯೇ?",
+  "ans": "1. Less than 100 / 100 ಕ್ಕಿಂತ ಕಡಿಮೆ\n2. More than 100 / 100 ಕ್ಕಿಂತ ಹೆಚ್ಚು\n3. More than 100 / 100 ಕ್ಕಿಂತ ಹೆಚ್ಚು\n4. Less than 100 / 100 ಕ್ಕಿಂತ ಕಡಿಮೆ\n5. More than 100 / 100 ಕ್ಕಿಂತ ಹೆಚ್ಚು\n6. Less than 100 / 100 ಕ್ಕಿಂತ ಕಡಿಮೆ",
+  "marks": 6,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_05_001",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. ಆಕೃತಿಗಳೊಂದಿಗೆ ವಿನೋದ (Fun with Shapes)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "img": "shape:square",
+    "word": "Square / ಚೌಕ"
+   },
+   {
+    "img": "shape:circle",
+    "word": "Circle / ವೃತ್ತ"
+   },
+   {
+    "img": "shape:triangle",
+    "word": "Triangle / ತ್ರಿಭುಜ"
+   },
+   {
+    "img": "shape:rectangle",
+    "word": "Rectangle / ಆಯತ"
+   }
+  ],
+  "q": "Match the shapes with their names / ಆಕೃತಿಗಳನ್ನು ಅವುಗಳ ಹೆಸರಿನೊಂದಿಗೆ ಹೊಂದಿಸಿ",
+  "ans": "(1) → Square / ಚೌಕ | (2) → Circle / ವೃತ್ತ | (3) → Triangle / ತ್ರಿಭುಜ | (4) → Rectangle / ಆಯತ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_05_002",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. ಆಕೃತಿಗಳೊಂದಿಗೆ ವಿನೋದ (Fun with Shapes)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. A square has ____ sides. / ಚೌಕದಲ್ಲಿ ____ ಬಾಹುಗಳಿವೆ. ?\n2. A rectangle has ____ corners. / ಆಯತದಲ್ಲಿ ____ ಮೂಲೆಗಳಿವೆ. ?\n3. A circle has ____ corners. / ವೃತ್ತದಲ್ಲಿ ____ ಮೂಲೆಗಳಿವೆ. ?\n4. A triangle has ____ sides. / ತ್ರಿಭುಜದಲ್ಲಿ ____ ಬಾಹುಗಳಿವೆ. ?",
+  "ans": "1. 4 (four) / 4 (ನಾಲ್ಕು)\n2. 4 (four) / 4 (ನಾಲ್ಕು)\n3. 0 (no corners) / 0 (ಮೂಲೆಗಳಿಲ್ಲ)\n4. 3 (three) / 3 (ಮೂರು)",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_05_003",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. ಆಕೃತಿಗಳೊಂದಿಗೆ ವಿನೋದ (Fun with Shapes)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 14,
+  "q": "Mark the square corners in these shapes. / ಈ ಆಕೃತಿಗಳಲ್ಲಿ ಚೌಕ ಮೂಲೆಗಳನ್ನು ಗುರುತಿಸಿ.",
+  "ans": "The green square, the blue square (tilted) and the red rectangle each have 4 square corners. The kite, rhombus (pink) and pentagon have none. / ಹಸಿರು ಚೌಕ, ನೀಲಿ ಓರೆ ಚೌಕ ಮತ್ತು ಕೆಂಪು ಆಯತ - ಪ್ರತಿಯೊಂದರಲ್ಲೂ 4 ಚೌಕ ಮೂಲೆಗಳಿವೆ. ಉಳಿದ ಆಕೃತಿಗಳಲ್ಲಿ ಇಲ್ಲ.",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ",
+  "img": "images/m3_l05_corners.jpg"
+ },
+ {
+  "id": "q_3_matbi_05_004",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. ಆಕೃತಿಗಳೊಂದಿಗೆ ವಿನೋದ (Fun with Shapes)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Their corners are / ಅವುಗಳ ಮೂಲೆಗಳು",
+    "options": [
+     "same / ಸಮ",
+     "different / ಭಿನ್ನ"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Number of sides is / ಅವುಗಳ ಬಾಹುಗಳ ಸಂಖ್ಯೆ",
+    "options": [
+     "same / ಸಮ",
+     "different / ಭಿನ್ನ"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Look at the square and the triangle and tick the correct word / ಚೌಕ ಮತ್ತು ತ್ರಿಭುಜ ನೋಡಿ ಸರಿಯಾದ ಪದಕ್ಕೆ ಗುರುತು ಹಾಕಿ",
+  "ans": "1. different / ಭಿನ್ನ\n2. different / ಭಿನ್ನ",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_05_005",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. ಆಕೃತಿಗಳೊಂದಿಗೆ ವಿನೋದ (Fun with Shapes)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 50,
+  "q": "Draw 3 bigger rectangles around a small rectangle on dot paper. / ಚುಕ್ಕೆ ಕಾಗದದಲ್ಲಿ ಚಿಕ್ಕ ಆಯತದ ಸುತ್ತಲೂ 3 ದೊಡ್ಡ ಆಯತಗಳನ್ನು ರಚಿಸಿ.",
+  "ans": "3 rectangles drawn one around the other / ಒಂದರ ಸುತ್ತ ಇನ್ನೊಂದು 3 ಆಯತಗಳು",
+  "marks": 3,
+  "obj": "ಕೌಶಲ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_05_006",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. ಆಕೃತಿಗಳೊಂದಿಗೆ ವಿನೋದ (Fun with Shapes)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 50,
+  "q": "Draw 2 bigger squares around a small square on dot paper. / ಚುಕ್ಕೆ ಕಾಗದದಲ್ಲಿ ಚಿಕ್ಕ ಚೌಕದ ಸುತ್ತಲೂ 2 ದೊಡ್ಡ ಚೌಕಗಳನ್ನು ರಚಿಸಿ.",
+  "ans": "2 squares drawn one around the other / ಒಂದರ ಸುತ್ತ ಇನ್ನೊಂದು 2 ಚೌಕಗಳು",
+  "marks": 3,
+  "obj": "ಕೌಶಲ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_05_007",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. ಆಕೃತಿಗಳೊಂದಿಗೆ ವಿನೋದ (Fun with Shapes)",
+  "type": "vsa_1m",
+  "q": "Answer about rectangles / ಆಯತದ ಬಗ್ಗೆ ಉತ್ತರಿಸಿ\n1. How many sides are there in a rectangle? / ಆಯತದಲ್ಲಿ ಎಷ್ಟು ಬಾಹುಗಳಿವೆ?\n2. How many corners are there in a rectangle? / ಆಯತದಲ್ಲಿ ಎಷ್ಟು ಮೂಲೆಗಳಿವೆ?\n3. Are there any sides in a rectangle that are equal to each other? / ಆಯತದಲ್ಲಿ ಪರಸ್ಪರ ಸಮಾನ ಉದ್ದವಿರುವ ಬಾಹುಗಳಿವೆಯೇ?\n4. How many pairs of equal sides are there? / ಎಷ್ಟು ಜೊತೆ ಸಮ ಬಾಹುಗಳಿವೆ?",
+  "ans": "1. 4 (four) / 4 (ನಾಲ್ಕು)\n2. 4 (four) / 4 (ನಾಲ್ಕು)\n3. Yes (opposite sides are equal) / ಹೌದು (ಎದುರು ಬಾಹುಗಳು ಸಮ)\n4. 2 (two) / 2 (ಎರಡು)",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_05_008",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. ಆಕೃತಿಗಳೊಂದಿಗೆ ವಿನೋದ (Fun with Shapes)",
+  "type": "vsa_1m",
+  "q": "Answer about squares / ಚೌಕದ ಬಗ್ಗೆ ಉತ್ತರಿಸಿ\n1. How many sides are there in a square? / ಚೌಕದಲ್ಲಿ ಎಷ್ಟು ಬಾಹುಗಳಿವೆ?\n2. All squares have ____ corners. / ಎಲ್ಲಾ ಚೌಕಗಳು ____ ಮೂಲೆಗಳನ್ನು ಹೊಂದಿವೆ. ?\n3. All sides of a square are ____ (equal / unequal) / ಚೌಕದ ಎಲ್ಲಾ ಬಾಹುಗಳು ____ (ಸಮ / ಅಸಮ) ?",
+  "ans": "1. 4 (four) / 4 (ನಾಲ್ಕು)\n2. 4 (four) / 4 (ನಾಲ್ಕು)\n3. equal / ಸಮ",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_05_009",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "5. ಆಕೃತಿಗಳೊಂದಿಗೆ ವಿನೋದ (Fun with Shapes)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "img": "images/m3_l05_ang1.jpg",
+    "word": "Less than a square corner / ಚೌಕ ಮೂಲೆಗಿಂತ ಕಡಿಮೆ"
+   },
+   {
+    "img": "images/m3_l05_ang2.jpg",
+    "word": "Square corner / ಚೌಕ ಮೂಲೆ"
+   },
+   {
+    "img": "images/m3_l05_ang3.jpg",
+    "word": "More than a square corner / ಚೌಕ ಮೂಲೆಗಿಂತ ಹೆಚ್ಚು"
+   }
+  ],
+  "q": "Match the corners / ಮೂಲೆಗಳನ್ನು ಗೆರೆ ಎಳೆದು ಹೊಂದಿಸಿ",
+  "ans": "(1) → Less than a square corner / ಚೌಕ ಮೂಲೆಗಿಂತ ಕಡಿಮೆ | (2) → Square corner / ಚೌಕ ಮೂಲೆ | (3) → More than a square corner / ಚೌಕ ಮೂಲೆಗಿಂತ ಹೆಚ್ಚು",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_06_001",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ನೂರರ ಮನೆ - 1 (House of Hundreds - 1)",
+  "type": "vsa_1m",
+  "q": "Write the missing numbers / ಬಿಟ್ಟುಹೋದ ಸಂಖ್ಯೆಗಳನ್ನು ಬರೆಯಿರಿ\n1. 501, 502, ____, ____, ____, ____, ____, ____, ____, 510 ?\n2. ____, 612, ____, ____, ____, ____, ____, 618, ____, ____ ?\n3. ____, 872, ____, ____, 875, ____, ____, ____, ____, 880 ?\n4. 491, ____, ____, 494, ____, ____, 497, ____, ____, ____ ?",
+  "ans": "1. 503, 504, 505, 506, 507, 508, 509\n2. 611, 613, 614, 615, 616, 617, 619, 620\n3. 871, 873, 874, 876, 877, 878, 879\n4. 492, 493, 495, 496, 498, 499, 500",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_06_002",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ನೂರರ ಮನೆ - 1 (House of Hundreds - 1)",
+  "type": "vsa_1m",
+  "q": "Count and write the numbers (big bundle = 100, small bundle = 10, stick = 1) / ಎಣಿಕೆ ಮಾಡಿ ಸಂಖ್ಯೆ ಬರೆಯಿರಿ (ದೊಡ್ಡ ಕಟ್ಟು = 100, ಸಣ್ಣ ಕಟ್ಟು = 10, ಕಡ್ಡಿ = 1)\n1. Row 1 ____ / ಸಾಲು 1 ____ ?\n2. Row 2 ____ / ಸಾಲು 2 ____ ?\n3. Row 3 ____ / ಸಾಲು 3 ____ ?\n4. Row 4 ____ / ಸಾಲು 4 ____ ?",
+  "ans": "1. 535\n2. 728\n3. 625\n4. 457",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ",
+  "img": "images/m3_l06_bundles.jpg"
+ },
+ {
+  "id": "q_3_matbi_06_003",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ನೂರರ ಮನೆ - 1 (House of Hundreds - 1)",
+  "type": "vsa_1m",
+  "q": "Use the proper sign (<, >) / ಸರಿಯಾದ ಚಿಹ್ನೆ (<, >) ಬಳಸಿ\n1. 329 ____ 392 ?\n2. 235 ____ 523 ?\n3. 325 ____ 235 ?",
+  "ans": "1. <\n2. <\n3. >",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_06_004",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ನೂರರ ಮನೆ - 1 (House of Hundreds - 1)",
+  "type": "vsa_1m",
+  "q": "Arrange the numbers / ಸಂಖ್ಯೆಗಳನ್ನು ಜೋಡಿಸಿ\n1. Smallest to biggest: 456, 389, 207, 99, 110 / ಚಿಕ್ಕದರಿಂದ ದೊಡ್ಡದರವರೆಗೆ: 456, 389, 207, 99, 110 ?\n2. Biggest to smallest: 67, 376, 294, 249, 494 / ದೊಡ್ಡದರಿಂದ ಚಿಕ್ಕದರವರೆಗೆ: 67, 376, 294, 249, 494 ?",
+  "ans": "1. 99, 110, 207, 389, 456\n2. 494, 376, 294, 249, 67",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_06_005",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ನೂರರ ಮನೆ - 1 (House of Hundreds - 1)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 20,
+  "q": "Write 593 in the place value table (hundreds, tens, units). / 593 ಅನ್ನು ಸ್ಥಾನಬೆಲೆ ಪಟ್ಟಿಯಲ್ಲಿ (ನೂರು, ಹತ್ತು, ಬಿಡಿ) ಬರೆಯಿರಿ.",
+  "ans": "Hundreds 5, Tens 9, Units 3 (500 + 90 + 3) / ನೂರು 5, ಹತ್ತು 9, ಬಿಡಿ 3 (500 + 90 + 3)",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_06_006",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ನೂರರ ಮನೆ - 1 (House of Hundreds - 1)",
+  "type": "vsa_1m",
+  "q": "Compare the numbers and write in words (Example: 300 and 400 → 300 is less than 400) / ಸಂಖ್ಯೆಗಳನ್ನು ಹೋಲಿಸಿ ಪದಗಳಲ್ಲಿ ಬರೆಯಿರಿ (ಉದಾ: 300 ಮತ್ತು 400 → 300 ಎಂಬುದು 400 ಕ್ಕಿಂತ ಕಡಿಮೆ)\n1. 209 and 290 / 209 ಮತ್ತು 290 ?\n2. 755 and 557 / 755 ಮತ್ತು 557 ?",
+  "ans": "1. 209 is less than 290 / 209 ಎಂಬುದು 290 ಕ್ಕಿಂತ ಕಡಿಮೆ\n2. 755 is greater than 557 / 755 ಎಂಬುದು 557 ಕ್ಕಿಂತ ಹೆಚ್ಚು",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_06_007",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ನೂರರ ಮನೆ - 1 (House of Hundreds - 1)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 16,
+  "q": "Write these numbers in the boxes on the number line in order: 390, 360, 340, 380, 350 (the line shows 320, 330, __, __, __, 370, __, __) / ಸಂಖ್ಯಾರೇಖೆಯ ಖಾಲಿ ಚೌಕಗಳಲ್ಲಿ ಈ ಸಂಖ್ಯೆಗಳನ್ನು ಕ್ರಮವಾಗಿ ಬರೆಯಿರಿ: 390, 360, 340, 380, 350 (ರೇಖೆಯಲ್ಲಿ 320, 330, __, __, __, 370, __, __)",
+  "ans": "320, 330, 340, 350, 360, 370, 380, 390",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_06_008",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ನೂರರ ಮನೆ - 1 (House of Hundreds - 1)",
+  "type": "vsa_1m",
+  "q": "Write the number just before and just after / ಹಿಂದಿನ ಮತ್ತು ಮುಂದಿನ ಸಂಖ್ಯೆಗಳನ್ನು ಬರೆಯಿರಿ\n1. ____ 400 ____ ?\n2. ____ 399 ____ ?\n3. ____ 200 ____ ?",
+  "ans": "1. 399, 400, 401\n2. 398, 399, 400\n3. 199, 200, 201",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_06_009",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ನೂರರ ಮನೆ - 1 (House of Hundreds - 1)",
+  "type": "vsa_1m",
+  "q": "Circle the smallest number in each row / ಪ್ರತಿ ಸಾಲಿನಲ್ಲಿ ಅತಿ ಚಿಕ್ಕ ಸಂಖ್ಯೆ ಬರೆಯಿರಿ\n1. 374, 473, 347, 437 ?\n2. 299, 100, 199, 399 ?",
+  "ans": "1. 347\n2. 100",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_06_010",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ನೂರರ ಮನೆ - 1 (House of Hundreds - 1)",
+  "type": "vsa_1m",
+  "q": "Write the greatest number in each row / ಪ್ರತಿ ಸಾಲಿನಲ್ಲಿ ಅತಿ ದೊಡ್ಡ ಸಂಖ್ಯೆ ಬರೆಯಿರಿ\n1. 404, 440, 400, 420 ?\n2. 123, 464, 256, 387 ?",
+  "ans": "1. 440\n2. 464",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_06_011",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ನೂರರ ಮನೆ - 1 (House of Hundreds - 1)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 16,
+  "q": "Make any two three-digit numbers using 3, 2 and 4 without repeating any digit. / 3, 2 ಮತ್ತು 4 ಅಂಕೆಗಳನ್ನು ಪುನರಾವರ್ತಿಸದೆ ಯಾವುದಾದರೂ ಎರಡು ಮೂರು ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳನ್ನು ಮಾಡಿ.",
+  "ans": "Any two of: 234, 243, 324, 342, 423, 432 / ಇವುಗಳಲ್ಲಿ ಯಾವುದಾದರೂ ಎರಡು: 234, 243, 324, 342, 423, 432",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_06_012",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ನೂರರ ಮನೆ - 1 (House of Hundreds - 1)",
+  "type": "vsa_1m",
+  "q": "Expand the numbers (Example: 211 = 200 + 10 + 1) / ವಿಸ್ತರಿಸಿ ಬರೆಯಿರಿ (ಉದಾ: 211 = 200 + 10 + 1)\n1. 295 = ____ ?\n2. 365 = ____ ?",
+  "ans": "1. 200 + 90 + 5\n2. 300 + 60 + 5",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_06_013",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ನೂರರ ಮನೆ - 1 (House of Hundreds - 1)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 14,
+  "q": "I have digits 4, 3 and 5. I am greater than 400 and I have 5 tens. Which number am I? / ನನ್ನಲ್ಲಿ 4, 3 ಮತ್ತು 5 ಅಂಕಿಗಳಿವೆ. ನಾನು 400 ಕ್ಕಿಂತ ದೊಡ್ಡವನು, ನನ್ನಲ್ಲಿ 5 ಹತ್ತುಗಳಿವೆ. ನಾನು ಯಾವ ಸಂಖ್ಯೆ?",
+  "ans": "453",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_06_014",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "6. ನೂರರ ಮನೆ - 1 (House of Hundreds - 1)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 14,
+  "q": "Jojo is standing on tile number 210. Teji is 10 steps ahead of Jojo. On which tile number is Teji standing? / ಜೊಜೊ 210ನೇ ಕಲ್ಲಿನ ಮೇಲೆ ನಿಂತಿದ್ದಾನೆ. ತೇಜಿ ಅವನಿಗಿಂತ 10 ಕಲ್ಲುಗಳ ಮುಂದೆ ನಿಂತಿದ್ದಾಳೆ. ತೇಜಿ ನಿಂತಿರುವ ಕಲ್ಲಿನ ಸಂಖ್ಯೆ ಎಷ್ಟು?",
+  "ans": "210 + 10 = 220",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_07_001",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ರಕ್ಷಾಬಂಧನ (Raksha Bandhan)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "2 + 2 + 2 + 2",
+    "word": "2 × 4"
+   },
+   {
+    "a": "5 + 5 + 5 + 5 + 5 + 5",
+    "word": "5 × 6"
+   },
+   {
+    "a": "3 times 5 / 5 ರ 3 ಪಟ್ಟು",
+    "word": "3 × 5"
+   },
+   {
+    "a": "2 times 3 / 3 ರ 2 ಪಟ್ಟು",
+    "word": "2 × 3"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → 2 × 4 | (2) → 5 × 6 | (3) → 3 × 5 | (4) → 2 × 3",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_07_002",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ರಕ್ಷಾಬಂಧನ (Raksha Bandhan)",
+  "type": "vsa_1m",
+  "q": "Solve the following / ಕೆಳಗಿನವುಗಳನ್ನು ಬಿಡಿಸಿ\n1. 5 × 10 = ____ ?\n2. 16 ÷ 4 = ____ ?\n3. 20 × 5 = ____ ?\n4. 45 ÷ 5 = ____ ?",
+  "ans": "1. 50\n2. 4\n3. 100\n4. 9",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_07_003",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ರಕ್ಷಾಬಂಧನ (Raksha Bandhan)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "There are five jars with four cookies in each jar. How many cookies are there? / ಪ್ರತಿ ಜಾಡಿಯಲ್ಲಿ 4 ಕುಕ್ಕೀಸ್‌ಗಳಿವೆ. 5 ಜಾಡಿಗಳಲ್ಲಿ ಒಟ್ಟು ಎಷ್ಟು ಕುಕ್ಕೀಸ್‌ಗಳಿವೆ?",
+  "ans": "4 × 5 = 20 cookies / 4 × 5 = 20 ಕುಕ್ಕೀಸ್",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_07_004",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ರಕ್ಷಾಬಂಧನ (Raksha Bandhan)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Roro starts from 0 and takes 6 jumps to reach 18. All his jumps are of the same size. What is the size of Roro's jump? / ರೋರೋ 0 ಯಿಂದ ಪ್ರಾರಂಭಿಸಿ 6 ಜಿಗಿತಗಳಲ್ಲಿ 18 ತಲುಪುತ್ತಾನೆ. ಎಲ್ಲಾ ಜಿಗಿತಗಳು ಸಮ ಗಾತ್ರದಲ್ಲಿದ್ದರೆ ಒಂದು ಜಿಗಿತದ ಗಾತ್ರ ಎಷ್ಟು?",
+  "ans": "18 ÷ 6 = 3. Each jump is of size 3. / 18 ÷ 6 = 3. ಪ್ರತಿ ಜಿಗಿತ 3.",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_07_005",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ರಕ್ಷಾಬಂಧನ (Raksha Bandhan)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "One wall hanging costs ₹ 42. How much do two hangings cost? / ಒಂದು ಗೋಡೆಯ ಹ್ಯಾಂಗಿಂಗ್ ಬೆಲೆ ₹ 42. ಎರಡು ಹ್ಯಾಂಗಿಂಗ್‌ಗಳ ಬೆಲೆ ಎಷ್ಟು?",
+  "ans": "₹ 42 × 2 = ₹ 84",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_07_006",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ರಕ್ಷಾಬಂಧನ (Raksha Bandhan)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "Suma saves ₹ 8 every day. After how many days will she have ₹ 56? / ಸುಮಾ ಪ್ರತಿದಿನ ₹ 8 ಉಳಿಸುತ್ತಾಳೆ. ಎಷ್ಟು ದಿನಗಳ ನಂತರ ಅವಳಲ್ಲಿ ₹ 56 ಇರುತ್ತದೆ?",
+  "ans": "56 ÷ 8 = 7 days / 56 ÷ 8 = 7 ದಿನಗಳು",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_07_007",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ರಕ್ಷಾಬಂಧನ (Raksha Bandhan)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 16,
+  "q": "Out of the numbers 3, 5, 4, 6, which two numbers should be multiplied to get 30? / 3, 5, 4, 6 ಈ ಸಂಖ್ಯೆಗಳಲ್ಲಿ ಯಾವ ಎರಡನ್ನು ಗುಣಿಸಿದರೆ ಗುಣಲಬ್ಧ 30 ಸಿಗುತ್ತದೆ?",
+  "ans": "5 × 6 = 30",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_07_008",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ರಕ್ಷಾಬಂಧನ (Raksha Bandhan)",
+  "type": "vsa_1m",
+  "q": "Write the multiplication fact for repeated addition (Example: 3 + 3 + 3 + 3 = 12 → 4 × 3 = 12) / ಪುನರಾವರ್ತಿತ ಸಂಕಲನಕ್ಕೆ ಗುಣಾಕಾರ ಬರೆಯಿರಿ (ಉದಾ: 3 + 3 + 3 + 3 = 12 → 4 × 3 = 12)\n1. 4 + 4 + 4 + 4 = ____ ?\n2. 5 + 5 + 5 = ____ ?",
+  "ans": "1. 16 → 4 × 4 = 16\n2. 15 → 3 × 5 = 15",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_07_009",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ರಕ್ಷಾಬಂಧನ (Raksha Bandhan)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 16,
+  "q": "If you have three ₹ 5 coins, what is the total money you have? / ನಿಮ್ಮ ಬಳಿ ಮೂರು ₹ 5 ನಾಣ್ಯಗಳಿದ್ದರೆ ಒಟ್ಟು ಹಣ ಎಷ್ಟು?",
+  "ans": "3 × 5 = ₹ 15",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_07_010",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ರಕ್ಷಾಬಂಧನ (Raksha Bandhan)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 16,
+  "q": "There are 15 chocolates. They must be equally shared among 5 students. How many chocolates does each student get? / 15 ಚಾಕೊಲೇಟ್‌ಗಳನ್ನು 5 ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸಮಾನವಾಗಿ ಹಂಚಬೇಕು. ಪ್ರತಿ ವಿದ್ಯಾರ್ಥಿಗೆ ಎಷ್ಟು ಸಿಗುತ್ತವೆ?",
+  "ans": "15 ÷ 5 = 3 chocolates / 15 ÷ 5 = 3 ಚಾಕೊಲೇಟ್",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_07_011",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ರಕ್ಷಾಬಂಧನ (Raksha Bandhan)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 14,
+  "q": "There are 15 pencils. Group them in fives. How many groups are there? / 15 ಪೆನ್ಸಿಲ್‌ಗಳನ್ನು ಐದರಂತೆ ಗುಂಪು ಮಾಡಿ. ಎಷ್ಟು ಗುಂಪುಗಳಾಗುತ್ತವೆ?",
+  "ans": "3 groups (5 + 5 + 5 = 15) / 3 ಗುಂಪುಗಳು (5 + 5 + 5 = 15)",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸುಲಭ",
+  "img": "images/m3_l07_pencils.jpg"
+ },
+ {
+  "id": "q_3_matbi_07_012",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ರಕ್ಷಾಬಂಧನ (Raksha Bandhan)",
+  "type": "vsa_1m",
+  "q": "Complete the pattern / ಬಿಟ್ಟ ಸ್ಥಳ ಪೂರ್ಣಗೊಳಿಸಿ\n1. 3, 6, 9, ____, 15, ____, 21, ____, ____ ?",
+  "ans": "1. 12, 18, 24, 27",
+  "marks": 1,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_07_013",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "7. ರಕ್ಷಾಬಂಧನ (Raksha Bandhan)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 16,
+  "q": "Micky the mouse saw 48 legs of cows in the shed. How many cows are there in the shed? / ಮಿಕ್ಕಿ ಇಲಿ ಕೊಟ್ಟಿಗೆಯಲ್ಲಿ ಹಸುಗಳ 48 ಕಾಲುಗಳನ್ನು ನೋಡಿತು. ಕೊಟ್ಟಿಗೆಯಲ್ಲಿ ಎಷ್ಟು ಹಸುಗಳಿವೆ?",
+  "ans": "1 cow has 4 legs. 48 ÷ 4 = 12 cows / 1 ಹಸುವಿಗೆ 4 ಕಾಲು. 48 ÷ 4 = 12 ಹಸುಗಳು",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ }
+]

@@ -1,0 +1,1065 @@
+[
+ {
+  "id": "q_3_matbi_08_001",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. ನ್ಯಾಯಯುತ ಹಂಚಿಕೆ (Fair Share)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. Half of 30 is ____ / 30 ರ ಅರ್ಧದಷ್ಟು ____ ?\n2. 8 marbles are ____ of 4 marbles. / 8 ಗೋಲಿಗಳು 4 ಗೋಲಿಗಳ ____ ಆಗಿದೆ. ?\n3. There are ____ quarters in a whole. / ಒಂದು ಪೂರ್ಣ ವಸ್ತುವಿನಲ್ಲಿ ____ ಕಾಲು ಭಾಗಗಳಿವೆ. ?\n4. 2 quarters make ____ of a thing. / ಎರಡು ಕಾಲು ಭಾಗಗಳು ಒಂದು ಪೂರ್ಣ ವಸ್ತುವಿನ ____ ಆಗುತ್ತದೆ. ?",
+  "ans": "1. 15\n2. double / ಎರಡರಷ್ಟು (ಇಮ್ಮಡಿ)\n3. 4\n4. half / ಅರ್ಧ",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_08_002",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. ನ್ಯಾಯಯುತ ಹಂಚಿಕೆ (Fair Share)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 12,
+  "q": "Circle the shapes where half of the whole is shaded. / ಅರ್ಧಕ್ಕೆ ಬಣ್ಣ ಹಚ್ಚಿರುವ ಆಕೃತಿಗಳಿಗೆ ವೃತ್ತ ಹಾಕಿ.",
+  "ans": "1st (kite), 3rd (apple) and 5th (rectangle) / 1ನೇ (ಗಾಳಿಪಟ), 3ನೇ (ಸೇಬು) ಮತ್ತು 5ನೇ (ಆಯತ)",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ",
+  "img": "images/m3_l08_half.jpg"
+ },
+ {
+  "id": "q_3_matbi_08_003",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. ನ್ಯಾಯಯುತ ಹಂಚಿಕೆ (Fair Share)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 12,
+  "q": "Tick the objects that show quarters. / ಕಾಲು ಭಾಗ ಮಾಡಿರುವ ಚಿತ್ರಗಳಿಗೆ ಸರಿ ಗುರುತು ಹಾಕಿ.",
+  "ans": "1st (square cake) and 4th (chocolate bar) / 1ನೇ (ಚೌಕಾಕಾರದ ಕೇಕ್) ಮತ್ತು 4ನೇ (ಚಾಕೊಲೇಟ್)",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ",
+  "img": "images/m3_l08_quarters.jpg"
+ },
+ {
+  "id": "q_3_matbi_08_004",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. ನ್ಯಾಯಯುತ ಹಂಚಿಕೆ (Fair Share)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 30,
+  "img": "images/m3_l08_quarterdraw.jpg",
+  "q": "Draw lines to divide a square, a circle (roti), a flower and a rhombus into quarters (4 equal parts). / ಚೌಕ, ವೃತ್ತ (ರೊಟ್ಟಿ), ಹೂವು ಮತ್ತು ವಜ್ರಾಕೃತಿಯನ್ನು ಕಾಲು ಭಾಗಗಳಾಗಿ (4 ಸಮಭಾಗ) ಮಾಡಲು ಗೆರೆ ಎಳೆಯಿರಿ.",
+  "ans": "Draw one vertical and one horizontal line through the middle of each shape. / ಪ್ರತಿ ಆಕೃತಿಯ ಮಧ್ಯದಲ್ಲಿ ಒಂದು ಉದ್ದ ಮತ್ತು ಒಂದು ಅಡ್ಡ ಗೆರೆ ಎಳೆಯಬೇಕು.",
+  "marks": 3,
+  "obj": "ಕೌಶಲ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_08_005",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. ನ್ಯಾಯಯುತ ಹಂಚಿಕೆ (Fair Share)",
+  "type": "vsa_1m",
+  "q": "Colour as indicated / ಸೂಚನೆಯಂತೆ ಬಣ್ಣ ಹಚ್ಚಿ\n1. Colour half of 8 balls. How many balls will you colour? / 8 ಚೆಂಡುಗಳಲ್ಲಿ ಅರ್ಧದಷ್ಟಕ್ಕೆ ಬಣ್ಣ ಹಚ್ಚಿ. ಎಷ್ಟು ಚೆಂಡುಗಳಿಗೆ ಬಣ್ಣ ಹಚ್ಚುವಿರಿ?\n2. Colour half of 12 pencils. How many pencils will you colour? / 12 ಪೆನ್ಸಿಲ್‌ಗಳಲ್ಲಿ ಅರ್ಧದಷ್ಟಕ್ಕೆ ಬಣ್ಣ ಹಚ್ಚಿ. ಎಷ್ಟು ಪೆನ್ಸಿಲ್‌ಗಳಿಗೆ ಬಣ್ಣ ಹಚ್ಚುವಿರಿ?",
+  "ans": "1. 4\n2. 6",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_08_006",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. ನ್ಯಾಯಯುತ ಹಂಚಿಕೆ (Fair Share)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "4 oranges / 4 ಕಿತ್ತಳೆ ಹಣ್ಣುಗಳು",
+    "options": [
+     "I'm double of 2 oranges / ನಾನು 2 ಕಿತ್ತಳೆಯ ಎರಡರಷ್ಟಿದ್ದೇನೆ",
+     "I'm half of 12 oranges / ನಾನು 12 ಕಿತ್ತಳೆಯ ಅರ್ಧದಷ್ಟಿದ್ದೇನೆ"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "3 stars / 3 ನಕ್ಷತ್ರಗಳು",
+    "options": [
+     "I'm double of 6 stars / ನಾನು 6 ನಕ್ಷತ್ರಗಳ ಎರಡರಷ್ಟಿದ್ದೇನೆ",
+     "I'm half of 6 stars / ನಾನು 6 ನಕ್ಷತ್ರಗಳ ಅರ್ಧದಷ್ಟಿದ್ದೇನೆ"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Observe and choose the correct option / ಗಮನಿಸಿ ಸರಿಯಾದ ಆಯ್ಕೆ ಆರಿಸಿ",
+  "ans": "1. I'm double of 2 oranges / ನಾನು 2 ಕಿತ್ತಳೆಯ ಎರಡರಷ್ಟಿದ್ದೇನೆ\n2. I'm half of 6 stars / ನಾನು 6 ನಕ್ಷತ್ರಗಳ ಅರ್ಧದಷ್ಟಿದ್ದೇನೆ",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_08_007",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. ನ್ಯಾಯಯುತ ಹಂಚಿಕೆ (Fair Share)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 40,
+  "q": "Draw a rectangle and divide it into 6 equal parts. / ಒಂದು ಆಯತ ರಚಿಸಿ 6 ಸಮಭಾಗಗಳಾಗಿ ಮಾಡಿ.",
+  "ans": "Rectangle divided into 6 equal parts / 6 ಸಮಭಾಗಗಳಾಗಿರುವ ಆಯತ",
+  "marks": 2,
+  "obj": "ಕೌಶಲ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_08_008",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. ನ್ಯಾಯಯುತ ಹಂಚಿಕೆ (Fair Share)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 50,
+  "q": "Draw a circle and divide it into 8 equal parts. / ಒಂದು ವೃತ್ತ ರಚಿಸಿ 8 ಸಮಭಾಗಗಳಾಗಿ ಮಾಡಿ.",
+  "ans": "Circle divided into 8 equal parts by 4 lines through the centre / ಕೇಂದ್ರದ ಮೂಲಕ 4 ಗೆರೆ ಎಳೆದು 8 ಸಮಭಾಗ ಮಾಡಿದ ವೃತ್ತ",
+  "marks": 2,
+  "obj": "ಕೌಶಲ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_09_001",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. ನೂರರ ಮನೆ - 2 (House of Hundreds - 2)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. The nearest hundred of 468 is ____ / 468 ಅನ್ನು ನೂರರ ಸ್ಥಾನಕ್ಕೆ ಅಂದಾಜು ಮಾಡಿದಾಗ ____ ?\n2. Complete the pattern: 500, 520, ____, 560 / ಸರಣಿ ಪೂರ್ಣಗೊಳಿಸಿ: 500, 520, ____, 560 ?\n3. 4 hundreds, 6 tens and 8 ones give ____ / ನಾಲ್ಕು ನೂರುಗಳು, 6 ಹತ್ತುಗಳು ಮತ್ತು 8 ಬಿಡಿಗಳಿಂದಾಗುವ ಸಂಖ್ಯೆ ____ ?\n4. 11, 22, ____, 44, 55 ?\n5. The largest among 338 and 388 is ____ / 338 ಮತ್ತು 388 ರಲ್ಲಿ ದೊಡ್ಡದು ____ ?",
+  "ans": "1. 500\n2. 540\n3. 468\n4. 33\n5. 388",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_09_002",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. ನೂರರ ಮನೆ - 2 (House of Hundreds - 2)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "I have 2 zeroes as digits and am very close to 99 / ನನ್ನಲ್ಲಿ 2 ಸೊನ್ನೆಗಳಿವೆ, ನಾನು 99 ಕ್ಕೆ ತುಂಬಾ ಹತ್ತಿರ",
+    "word": "100"
+   },
+   {
+    "a": "I have 3 hundreds, 6 tens and 7 ones / ನನ್ನಲ್ಲಿ 3 ನೂರು, 6 ಹತ್ತು, 7 ಬಿಡಿ",
+    "word": "367"
+   },
+   {
+    "a": "I have zero tens and zero ones (and 4 hundreds) / ನನ್ನಲ್ಲಿ ಸೊನ್ನೆ ಹತ್ತು ಮತ್ತು ಸೊನ್ನೆ ಬಿಡಿ (4 ನೂರು)",
+    "word": "400"
+   },
+   {
+    "a": "I am century + half century / ನಾನು ಶತಕ + ಅರ್ಧ ಶತಕ",
+    "word": "150"
+   },
+   {
+    "a": "I come between 400 and 450 and I have 5 as a digit / ನಾನು 400 ಮತ್ತು 450ರ ಮಧ್ಯೆ ಇದ್ದೇನೆ, ನನ್ನಲ್ಲಿ 5 ಒಂದು ಅಂಕಿ",
+    "word": "425"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → 100 | (2) → 367 | (3) → 400 | (4) → 150 | (5) → 425",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_09_003",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. ನೂರರ ಮನೆ - 2 (House of Hundreds - 2)",
+  "type": "vsa_1m",
+  "q": "Complete the pattern on the number line / ಸಂಖ್ಯಾರೇಖೆಯ ಮಾದರಿ ಪೂರ್ಣಗೊಳಿಸಿ\n1. 695, 715, 735, ____, 775, 795, ____, 835, 855, 875, ____ ?",
+  "ans": "1. 755, 815, 895",
+  "marks": 1,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_09_004",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. ನೂರರ ಮನೆ - 2 (House of Hundreds - 2)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 24,
+  "q": "Write different ways of making 555 and 736. (Example: 500 + 55 = 555) / 555 ಮತ್ತು 736 ರಚಿಸಲು ವಿವಿಧ ವಿಧಾನಗಳನ್ನು ಬರೆಯಿರಿ. (ಉದಾ: 500 + 55 = 555)",
+  "ans": "555 = 500 + 55 = 600 - 45 = 550 + 5; 736 = 700 + 36 = 740 - 4 = 730 + 6 (any correct ways) / 555 = 500 + 55 = 600 - 45 = 550 + 5; 736 = 700 + 36 = 740 - 4 = 730 + 6 (ಯಾವುದೇ ಸರಿಯಾದ ವಿಧಾನ)",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_09_005",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. ನೂರರ ಮನೆ - 2 (House of Hundreds - 2)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 20,
+  "q": "Use the digits 3 and 8 to make as many 2-digit and 3-digit numbers as you can. You can repeat the digits. / 3 ಮತ್ತು 8 ಅಂಕಿಗಳನ್ನು ಬಳಸಿ ಸಾಧ್ಯವಾದಷ್ಟು 2 ಮತ್ತು 3 ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳನ್ನು ಮಾಡಿ. ಅಂಕಿಗಳನ್ನು ಪುನರಾವರ್ತಿಸಬಹುದು.",
+  "ans": "33, 38, 83, 88, 333, 338, 383, 388, 833, 838, 883, 888",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_09_006",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. ನೂರರ ಮನೆ - 2 (House of Hundreds - 2)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "468",
+    "options": [
+     "4 hundreds, 8 tens, 6 ones / 4 ನೂರು, 8 ಹತ್ತು, 6 ಬಿಡಿ",
+     "68 more than 400 / 400 ಕ್ಕಿಂತ 68 ಹೆಚ್ಚು"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "555",
+    "options": [
+     "5 hundreds, 5 tens, 5 ones / 5 ನೂರು, 5 ಹತ್ತು, 5 ಬಿಡಿ",
+     "55 less than 500 / 500 ಕ್ಕಿಂತ 55 ಕಡಿಮೆ"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Tick the correct option to form the given number / ಕೊಟ್ಟಿರುವ ಸಂಖ್ಯೆ ರೂಪಿಸಲು ಸರಿಯಾದ ಆಯ್ಕೆಗೆ ✓ ಹಾಕಿ",
+  "ans": "1. 68 more than 400 / 400 ಕ್ಕಿಂತ 68 ಹೆಚ್ಚು\n2. 5 hundreds, 5 tens, 5 ones / 5 ನೂರು, 5 ಹತ್ತು, 5 ಬಿಡಿ",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_09_007",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. ನೂರರ ಮನೆ - 2 (House of Hundreds - 2)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 14,
+  "q": "Which numbers look the same from left to right and from right to left? 686, 201, 144, 555 / ಎಡದಿಂದ ಬಲಕ್ಕೆ ಮತ್ತು ಬಲದಿಂದ ಎಡಕ್ಕೆ ಒಂದೇ ರೀತಿ ಕಾಣುವ ಸಂಖ್ಯೆಗಳು ಯಾವುವು? 686, 201, 144, 555",
+  "ans": "686 and 555 / 686 ಮತ್ತು 555",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_09_008",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. ನೂರರ ಮನೆ - 2 (House of Hundreds - 2)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 20,
+  "q": "Complete the pattern: moving right adds 10 (+10); moving up adds 100 (+100). Fill the empty boxes around 640, 650, 550 and 850. / ವಿನ್ಯಾಸ ಪೂರ್ಣಗೊಳಿಸಿ: ಬಲಕ್ಕೆ ಹೋದರೆ +10; ಮೇಲಕ್ಕೆ ಹೋದರೆ +100. 640, 650, 550, 850 ರ ಸುತ್ತಲಿನ ಖಾಲಿ ಚೌಕಗಳನ್ನು ತುಂಬಿ.",
+  "ans": "Row: 630, 640, 650, 660, 670; Column: 850, 750, 650, 550 / ಅಡ್ಡ ಸಾಲು: 630, 640, 650, 660, 670; ಉದ್ದ ಸಾಲು: 850, 750, 650, 550",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ",
+  "img": "images/m3_l09_pattern.jpg"
+ },
+ {
+  "id": "q_3_matbi_09_009",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. ನೂರರ ಮನೆ - 2 (House of Hundreds - 2)",
+  "type": "vsa_1m",
+  "q": "Write the numbers for the cards (each card shows how many: directions = 4, eyes = 2 → 42) / ಕಾರ್ಡ್‌ಗಳಿಗೆ ಸಂಖ್ಯೆ ಬರೆಯಿರಿ (ದಿಕ್ಕುಗಳು = 4, ಕಣ್ಣುಗಳು = 2 → 42)\n1. Directions + Eyes / ದಿಕ್ಕುಗಳು + ಕಣ್ಣುಗಳು ?\n2. Triangle (sides) + Palm (fingers) / ತ್ರಿಭುಜ (ಬಾಹುಗಳು) + ಅಂಗೈ (ಬೆರಳುಗಳು) ?",
+  "ans": "1. 4 and 2 → 42 / 4 ಮತ್ತು 2 → 42\n2. 3 and 5 → 35 / 3 ಮತ್ತು 5 → 35",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ",
+  "img": "images/m3_l09_cards.jpg"
+ },
+ {
+  "id": "q_3_matbi_10_001",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. ತರಗತಿಯ ಪಾರ್ಟಿಯಲ್ಲಿ ಮೋಜು (Fun at Class Party!)",
+  "type": "vsa_1m",
+  "q": "Observe the picture and answer / ಚಿತ್ರ ಗಮನಿಸಿ ಉತ್ತರಿಸಿ\n1. Which is longer: the window or the green board? / ಕಿಟಕಿ ಮತ್ತು ಹಸಿರು ಬೋರ್ಡ್‌ಗಳಲ್ಲಿ ಯಾವುದು ಉದ್ದವಿದೆ?",
+  "ans": "1. The green board / ಹಸಿರು ಬೋರ್ಡ್",
+  "marks": 1,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ",
+  "img": "images/m3_l10_classroom.jpg"
+ },
+ {
+  "id": "q_3_matbi_10_002",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. ತರಗತಿಯ ಪಾರ್ಟಿಯಲ್ಲಿ ಮೋಜು (Fun at Class Party!)",
+  "type": "vsa_1m",
+  "q": "Look at the three strips. Which is the longest: 1st, 2nd or 3rd? / ಮೂರು ಪಟ್ಟಿಗಳನ್ನು ನೋಡಿ. ಯಾವುದು ಹೆಚ್ಚು ಉದ್ದವಿದೆ: 1ನೇ, 2ನೇ ಅಥವಾ 3ನೇ?\n1. The longest strip is ____ / ಅತಿ ಉದ್ದವಾದ ಪಟ್ಟಿ ____ ?",
+  "ans": "1. 1st / 1ನೇ",
+  "marks": 1,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ",
+  "img": "images/m3_l10_strips.jpg"
+ },
+ {
+  "id": "q_3_matbi_10_003",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. ತರಗತಿಯ ಪಾರ್ಟಿಯಲ್ಲಿ ಮೋಜು (Fun at Class Party!)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 16,
+  "q": "Arrange in ascending order: half metre, two metres, 1 metre, quarter metre / ಏರಿಕೆ ಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸಿ: ಅರ್ಧ ಮೀಟರ್, ಎರಡು ಮೀಟರ್, ಒಂದು ಮೀಟರ್, ಕಾಲು ಮೀಟರ್",
+  "ans": "Quarter metre, half metre, 1 metre, two metres / ಕಾಲು ಮೀಟರ್, ಅರ್ಧ ಮೀಟರ್, ಒಂದು ಮೀಟರ್, ಎರಡು ಮೀಟರ್",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_10_004",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. ತರಗತಿಯ ಪಾರ್ಟಿಯಲ್ಲಿ ಮೋಜು (Fun at Class Party!)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "An eraser is one metre long. / ಅಳಿಸುವ ರಬ್ಬರ್ ಒಂದು ಮೀಟರ್ ಉದ್ದವಿದೆ.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Double of half metre is one metre. / ಅರ್ಧ ಮೀಟರ್‌ನ ಎರಡರಷ್ಟು ಒಂದು ಮೀಟರ್.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "A window is longer (taller) than a door. / ಕಿಟಕಿಯು ಬಾಗಿಲಿಗಿಂತ ಉದ್ದವಾಗಿದೆ.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Three quarter metre is one metre. / ಮೂರು ಕಾಲು ಮೀಟರ್ ಎಂದರೆ ಒಂದು ಮೀಟರ್.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "One metre has 2 half metres. / ಒಂದು ಮೀಟರ್ 2 ಅರ್ಧ ಮೀಟರ್‌ಗಳನ್ನು ಹೊಂದಿದೆ.",
+    "options": [
+     "True / ಸರಿ",
+     "False / ತಪ್ಪು"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False / ಸರಿ ಅಥವಾ ತಪ್ಪು ಗುರುತಿಸಿ",
+  "ans": "1. False / ತಪ್ಪು\n2. True / ಸರಿ\n3. False / ತಪ್ಪು\n4. False / ತಪ್ಪು\n5. True / ಸರಿ",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_10_005",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. ತರಗತಿಯ ಪಾರ್ಟಿಯಲ್ಲಿ ಮೋಜು (Fun at Class Party!)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Eraser / ರಬ್ಬರ್",
+    "options": [
+     "More than 1 m / 1 ಮೀ ಗಿಂತ ಹೆಚ್ಚು",
+     "Less than 1 m / 1 ಮೀ ಗಿಂತ ಕಡಿಮೆ"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Pencil / ಪೆನ್ಸಿಲ್",
+    "options": [
+     "More than 1 m / 1 ಮೀ ಗಿಂತ ಹೆಚ್ಚು",
+     "Less than 1 m / 1 ಮೀ ಗಿಂತ ಕಡಿಮೆ"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Door / ಬಾಗಿಲು",
+    "options": [
+     "More than 1 m / 1 ಮೀ ಗಿಂತ ಹೆಚ್ಚು",
+     "Less than 1 m / 1 ಮೀ ಗಿಂತ ಕಡಿಮೆ"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Sofa / ಸೋಫಾ",
+    "options": [
+     "More than 1 m / 1 ಮೀ ಗಿಂತ ಹೆಚ್ಚು",
+     "Less than 1 m / 1 ಮೀ ಗಿಂತ ಕಡಿಮೆ"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Circle the objects whose length is more than one metre / ಒಂದು ಮೀಟರ್‌ಗಿಂತ ಹೆಚ್ಚು ಉದ್ದವಿರುವ ವಸ್ತುಗಳನ್ನು ಗುರುತಿಸಿ",
+  "ans": "1. Less than 1 m / 1 ಮೀ ಗಿಂತ ಕಡಿಮೆ\n2. Less than 1 m / 1 ಮೀ ಗಿಂತ ಕಡಿಮೆ\n3. More than 1 m / 1 ಮೀ ಗಿಂತ ಹೆಚ್ಚು\n4. More than 1 m / 1 ಮೀ ಗಿಂತ ಹೆಚ್ಚು",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_10_006",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. ತರಗತಿಯ ಪಾರ್ಟಿಯಲ್ಲಿ ಮೋಜು (Fun at Class Party!)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 16,
+  "q": "Arrange the objects in increasing order of their length: book, bucket, pencil, almirah, water bottle / ವಸ್ತುಗಳನ್ನು ಉದ್ದದ ಏರಿಕೆಯ ಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸಿ: ಪುಸ್ತಕ, ಬಕೆಟ್, ಪೆನ್ಸಿಲ್, ಕಪಾಟು, ನೀರಿನ ಬಾಟಲ್",
+  "ans": "Pencil, book, water bottle, bucket, almirah / ಪೆನ್ಸಿಲ್, ಪುಸ್ತಕ, ನೀರಿನ ಬಾಟಲ್, ಬಕೆಟ್, ಕಪಾಟು",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_10_007",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "10. ತರಗತಿಯ ಪಾರ್ಟಿಯಲ್ಲಿ ಮೋಜು (Fun at Class Party!)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 14,
+  "q": "Cut a one-metre-long rope into 4 equal pieces. How many cuts did you make? / ಒಂದು ಮೀಟರ್ ಉದ್ದದ ಹಗ್ಗವನ್ನು 4 ಸಮಾನ ತುಂಡುಗಳಾಗಿ ಕತ್ತರಿಸಿ. ಎಷ್ಟು ಬಾರಿ ಕತ್ತರಿಸಿದಿರಿ?",
+  "ans": "3 cuts / 3 ಬಾರಿ",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_11_001",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. ಭರ್ತಿ ಮಾಡುವುದು ಮತ್ತು ಎತ್ತುವುದು (Filling and Lifting)",
+  "type": "vsa_1m",
+  "q": "Observe the picture (Ritu 1 litre, Monu 500 ml, Nita 250 ml) and answer / ಚಿತ್ರ ಗಮನಿಸಿ (ರೀತು 1 ಲೀ, ಮೋನು 500 ಮಿ.ಲೀ, ನೀತಾ 250 ಮಿ.ಲೀ) ಉತ್ತರಿಸಿ\n1. Whose glass has the most milk? / ಯಾರ ಲೋಟದಲ್ಲಿ ಹೆಚ್ಚು ಹಾಲು ಇದೆ?\n2. Whose glass has the least milk? / ಯಾರ ಲೋಟದಲ್ಲಿ ಕಡಿಮೆ ಹಾಲು ಇದೆ?\n3. Ritu's glass is double of ____ glass. / ರೀತುವಿನ ಲೋಟದ ಹಾಲು ____ ಲೋಟದ ಹಾಲಿನ ದುಪ್ಪಟ್ಟಾಗಿದೆ. ?\n4. Monu's glass is double of ____ glass. / ಮೋನುವಿನ ಲೋಟದ ಹಾಲು ____ ಲೋಟದ ಹಾಲಿನ ದುಪ್ಪಟ್ಟಾಗಿದೆ. ?",
+  "ans": "1. Ritu's glass / ರೀತುವಿನ ಲೋಟ\n2. Nita's glass / ನೀತಾಳ ಲೋಟ\n3. Monu's / ಮೋನುವಿನ\n4. Nita's / ನೀತಾಳ",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ",
+  "img": "images/m3_l11_milk.jpg"
+ },
+ {
+  "id": "q_3_matbi_11_002",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. ಭರ್ತಿ ಮಾಡುವುದು ಮತ್ತು ಎತ್ತುವುದು (Filling and Lifting)",
+  "type": "vsa_1m",
+  "q": "Compare and write which is heavier / ಹೋಲಿಸಿ ಯಾವುದು ಹೆಚ್ಚು ಭಾರ ಎಂದು ಬರೆಯಿರಿ\n1. Lunch box and pencil box / ಲಂಚ್ ಬಾಕ್ಸ್ ಮತ್ತು ಪೆನ್ಸಿಲ್ ಬಾಕ್ಸ್ ?\n2. School bag with books and lunch box / ಪುಸ್ತಕ ತುಂಬಿದ ಶಾಲಾ ಬ್ಯಾಗ್ ಮತ್ತು ಊಟದ ಬಾಕ್ಸ್ ?\n3. Apple and watermelon / ಸೇಬು ಮತ್ತು ಕಲ್ಲಂಗಡಿ ?\n4. Balloon filled with air and basketball / ಗಾಳಿ ತುಂಬಿದ ಬಲೂನ್ ಮತ್ತು ಬ್ಯಾಸ್ಕೆಟ್ ಬಾಲ್ ?",
+  "ans": "1. Lunch box is heavier than pencil box. / ಲಂಚ್ ಬಾಕ್ಸ್ ಪೆನ್ಸಿಲ್ ಬಾಕ್ಸ್‌ಗಿಂತ ಭಾರ.\n2. School bag with books is heavier than lunch box. / ಪುಸ್ತಕ ತುಂಬಿದ ಬ್ಯಾಗ್ ಊಟದ ಬಾಕ್ಸ್‌ಗಿಂತ ಭಾರ.\n3. Watermelon is heavier than apple. / ಕಲ್ಲಂಗಡಿ ಸೇಬಿಗಿಂತ ಭಾರ.\n4. Basketball is heavier than the balloon. / ಬ್ಯಾಸ್ಕೆಟ್ ಬಾಲ್ ಬಲೂನ್‌ಗಿಂತ ಭಾರ.",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_11_003",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. ಭರ್ತಿ ಮಾಡುವುದು ಮತ್ತು ಎತ್ತುವುದು (Filling and Lifting)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "A vessel has to be filled with 8 litres of water. How many times should water be poured from a small vessel of 500 ml? / ಒಂದು ಪಾತ್ರೆಗೆ 8 ಲೀಟರ್ ನೀರು ಹಾಕಬೇಕು. 500 ಮಿ.ಲೀ ಚಿಕ್ಕ ಪಾತ್ರೆಯಿಂದ ಎಷ್ಟು ಬಾರಿ ನೀರು ಹಾಕಬೇಕು?",
+  "ans": "500 ml × 2 = 1 litre, so for 8 litres: 8 × 2 = 16 times / 500 ಮಿ.ಲೀ × 2 = 1 ಲೀಟರ್; 8 ಲೀಟರ್‌ಗೆ 8 × 2 = 16 ಬಾರಿ",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_11_004",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. ಭರ್ತಿ ಮಾಡುವುದು ಮತ್ತು ಎತ್ತುವುದು (Filling and Lifting)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 14,
+  "q": "The height of each brick is 1 foot. What is the height of this wall? / ಪ್ರತಿ ಇಟ್ಟಿಗೆ 1 ಅಡಿ ಎತ್ತರವಿದೆ. ಈ ಗೋಡೆಯ ಎತ್ತರ ಎಷ್ಟು?",
+  "ans": "6 bricks × 1 foot = 6 feet / 6 ಇಟ್ಟಿಗೆ × 1 ಅಡಿ = 6 ಅಡಿ",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ",
+  "img": "images/m3_l11_wall.jpg"
+ },
+ {
+  "id": "q_3_matbi_11_005",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. ಭರ್ತಿ ಮಾಡುವುದು ಮತ್ತು ಎತ್ತುವುದು (Filling and Lifting)",
+  "type": "vsa_1m",
+  "q": "Write the most reasonable unit (ml or litre) to measure the volume of / ಪರಿಮಾಣ ಅಳೆಯಲು ಸೂಕ್ತ ಘಟಕ (ಮಿ.ಲೀ ಅಥವಾ ಲೀಟರ್) ಬರೆಯಿರಿ\n1. Cough syrup / ಕೆಮ್ಮಿನ ಸಿರಪ್ ?\n2. Cooking oil / ಅಡುಗೆ ಎಣ್ಣೆ ?",
+  "ans": "1. millilitre (ml) / ಮಿಲಿಲೀಟರ್ (ಮಿ.ಲೀ)\n2. litre / ಲೀಟರ್",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_11_006",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. ಭರ್ತಿ ಮಾಡುವುದು ಮತ್ತು ಎತ್ತುವುದು (Filling and Lifting)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 28,
+  "q": "A plant is 4 metres tall. A tree is 4 times taller than the plant. What is the height of the tree? / ಒಂದು ಗಿಡ 4 ಮೀಟರ್ ಎತ್ತರವಿದೆ. ಮರವು ಗಿಡಕ್ಕಿಂತ 4 ಪಟ್ಟು ಎತ್ತರವಿದೆ. ಮರದ ಎತ್ತರ ಎಷ್ಟು?",
+  "ans": "4 m × 4 = 16 metres / 4 ಮೀ × 4 = 16 ಮೀಟರ್",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_11_007",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. ಭರ್ತಿ ಮಾಡುವುದು ಮತ್ತು ಎತ್ತುವುದು (Filling and Lifting)",
+  "type": "vsa_1m",
+  "q": "How much juice is there in the glass? / ಲೋಟದಲ್ಲಿ ಎಷ್ಟು ಜ್ಯೂಸ್ ಇದೆ?\n1. There is ____ ml of juice. / ಜ್ಯೂಸ್ ____ ಮಿ.ಲೀ ಇದೆ. ?",
+  "ans": "1. 200 ml / 200 ಮಿ.ಲೀ",
+  "marks": 1,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ",
+  "img": "images/m3_l11_juice.jpg"
+ },
+ {
+  "id": "q_3_matbi_11_008",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "11. ಭರ್ತಿ ಮಾಡುವುದು ಮತ್ತು ಎತ್ತುವುದು (Filling and Lifting)",
+  "type": "vsa_1m",
+  "q": "Each carrot weighs 100 g. What is the total weight of the carrots? / ಪ್ರತಿ ಕ್ಯಾರೆಟ್ 100 ಗ್ರಾಂ. ಕ್ಯಾರೆಟ್‌ಗಳ ಒಟ್ಟು ತೂಕ ಎಷ್ಟು?\n1. The total weight of the carrots is ____ / ಕ್ಯಾರೆಟ್‌ಗಳ ಒಟ್ಟು ತೂಕ ____ ?",
+  "ans": "1. 5 × 100 g = 500 g / 5 × 100 ಗ್ರಾಂ = 500 ಗ್ರಾಂ",
+  "marks": 1,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ",
+  "img": "images/m3_l11_carrots.jpg"
+ },
+ {
+  "id": "q_3_matbi_12_001",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. ಕೊಡಿ ಮತ್ತು ಪಡೆಯಿರಿ (Give and Take)",
+  "type": "vsa_1m",
+  "q": "Answer as instructed / ಸೂಚನೆಯಂತೆ ಉತ್ತರಿಸಿ\n1. Add 6: 234, 240, ____ / 6 ನ್ನು ಕೂಡುತ್ತಾ ಬರೆ: 234, 240, ____ ?\n2. Add 9: 357, ____, ____ / 9 ನ್ನು ಕೂಡುತ್ತಾ ಬರೆ: 357, ____, ____ ?\n3. Subtract 6: 288, ____, ____ / 6 ನ್ನು ಕಳೆಯುತ್ತಾ ಬರೆ: 288, ____, ____ ?\n4. Subtract 9: 331, ____, ____ / 9 ನ್ನು ಕಳೆಯುತ್ತಾ ಬರೆ: 331, ____, ____ ?",
+  "ans": "1. 246\n2. 366, 375\n3. 282, 276\n4. 322, 313",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_12_002",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. ಕೊಡಿ ಮತ್ತು ಪಡೆಯಿರಿ (Give and Take)",
+  "type": "vsa_1m",
+  "q": "Find the answer and its nearest hundred / ಉತ್ತರ ಕಂಡುಹಿಡಿದು ಸಮೀಪದ ನೂರು ಬರೆಯಿರಿ\n1. 156 + 34 = ____ ?\n2. 125 - 15 = ____ ?\n3. 105 + 195 = ____ ?\n4. 205 + 215 = ____ ?",
+  "ans": "1. 190 → 200\n2. 110 → 100\n3. 300 → 300\n4. 420 → 400",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_12_003",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. ಕೊಡಿ ಮತ್ತು ಪಡೆಯಿರಿ (Give and Take)",
+  "type": "vsa_1m",
+  "q": "Find the answer and its nearest hundred / ಉತ್ತರ ಕಂಡುಹಿಡಿದು ಸಮೀಪದ ನೂರು ಬರೆಯಿರಿ\n1. 500 - 395 = ____ ?\n2. 765 - 567 = ____ ?\n3. 505 + 405 = ____ ?",
+  "ans": "1. 105 → 100\n2. 198 → 200\n3. 910 → 900",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_12_004",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. ಕೊಡಿ ಮತ್ತು ಪಡೆಯಿರಿ (Give and Take)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 14,
+  "q": "Fill in the boxes: 120 → (+3) → __ → (+ __ ) → 156 → (-43) → __ / ಪೆಟ್ಟಿಗೆಗಳನ್ನು ತುಂಬಿ: 120 → (+3) → __ → (+ __ ) → 156 → (-43) → __",
+  "ans": "120 + 3 = 123; 123 + 33 = 156; 156 - 43 = 113 / 120 + 3 = 123; 123 + 33 = 156; 156 - 43 = 113",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ",
+  "img": "images/m3_l12_chain.jpg"
+ },
+ {
+  "id": "q_3_matbi_12_005",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. ಕೊಡಿ ಮತ್ತು ಪಡೆಯಿರಿ (Give and Take)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 14,
+  "q": "Which two numbers add up to give 400? 250, 100, 350, 300, 50 / ಯಾವ ಎರಡು ಸಂಖ್ಯೆಗಳನ್ನು ಕೂಡಿದರೆ 400 ಬರುತ್ತದೆ? 250, 100, 350, 300, 50",
+  "ans": "300 + 100 = 400 and 350 + 50 = 400 / 300 + 100 = 400 ಮತ್ತು 350 + 50 = 400",
+  "marks": 2,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_12_006",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. ಕೊಡಿ ಮತ್ತು ಪಡೆಯಿರಿ (Give and Take)",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "₹ 20 + ₹ 20 + ₹ 10 =",
+    "options": [
+     "₹ 60",
+     "₹ 55",
+     "₹ 50",
+     "₹ 40"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Two ₹ 20 notes and one ₹ 10 note make / ಎರಡು ₹ 20 ನೋಟು ಮತ್ತು ಒಂದು ₹ 10 ನೋಟು ಸೇರಿದರೆ",
+  "ans": "1. ₹ 50",
+  "marks": 1,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_12_007",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. ಕೊಡಿ ಮತ್ತು ಪಡೆಯಿರಿ (Give and Take)",
+  "type": "vsa_1m",
+  "q": "Write as much as suggested / ಸೂಚಿಸಿದಷ್ಟು ಕೂಡಿ / ಕಳೆದು ಬರೆಯಿರಿ\n1. Add 2: 334, 336, ____, ____, ____ / 2 ನ್ನು ಕೂಡಿ: 334, 336, ____, ____, ____ ?\n2. Add 5: 375, ____, ____, ____, ____ / 5 ನ್ನು ಕೂಡಿ: 375, ____, ____, ____, ____ ?\n3. Subtract 5: 387, ____, ____, ____, ____ / 5 ನ್ನು ಕಳೆಯಿರಿ: 387, ____, ____, ____, ____ ?",
+  "ans": "1. 338, 340, 342\n2. 380, 385, 390, 395\n3. 382, 377, 372, 367",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_12_008",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. ಕೊಡಿ ಮತ್ತು ಪಡೆಯಿರಿ (Give and Take)",
+  "type": "vsa_1m",
+  "q": "Solve / ಬಿಡಿಸಿ\n1. 265 + 9 = ____ ?\n2. 825 + 175 = ____ ?\n3. 405 + 56 = ____ ?",
+  "ans": "1. 274\n2. 1000\n3. 461",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_12_009",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. ಕೊಡಿ ಮತ್ತು ಪಡೆಯಿರಿ (Give and Take)",
+  "type": "vsa_1m",
+  "q": "Solve / ಬಿಡಿಸಿ\n1. 568 - 5 = ____ ?\n2. 600 - 82 = ____ ?\n3. 653 - 356 = ____ ?",
+  "ans": "1. 563\n2. 518\n3. 297",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_12_010",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "12. ಕೊಡಿ ಮತ್ತು ಪಡೆಯಿರಿ (Give and Take)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 20,
+  "q": "Find the pairs that are equal: 516 + 100, 615 - 200, 350 + 50, 400 + 15, 450 - 50, 816 - 200 / ಸಮವಿರುವ ಜೋಡಿಗಳನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ: 516 + 100, 615 - 200, 350 + 50, 400 + 15, 450 - 50, 816 - 200",
+  "ans": "516 + 100 = 816 - 200 (616); 615 - 200 = 400 + 15 (415); 350 + 50 = 450 - 50 (400)",
+  "marks": 3,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_13_001",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ಸಮಯ ಸಾಗುತ್ತದೆ (Time Goes On)",
+  "type": "vsa_1m",
+  "q": "Answer about the calendar / ಕ್ಯಾಲೆಂಡರ್ ಬಗ್ಗೆ ಉತ್ತರಿಸಿ\n1. Which is the first month of the year? / ವರ್ಷದ ಮೊದಲ ತಿಂಗಳು ಯಾವುದು?\n2. Which is the 6th month? / 6ನೇ ತಿಂಗಳು ಯಾವುದು?\n3. Which is the 7th month of the year? / ವರ್ಷದ 7ನೇ ತಿಂಗಳು ಯಾವುದು?\n4. Which are the 3rd and 4th months? / 3ನೇ ಮತ್ತು 4ನೇ ತಿಂಗಳುಗಳು ಯಾವುವು?",
+  "ans": "1. January / ಜನವರಿ\n2. June / ಜೂನ್\n3. July / ಜುಲೈ\n4. March and April / ಮಾರ್ಚ್ ಮತ್ತು ಏಪ್ರಿಲ್",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_13_002",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ಸಮಯ ಸಾಗುತ್ತದೆ (Time Goes On)",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. Number of days in a year is ____ / ಒಂದು ವರ್ಷದಲ್ಲಿರುವ ದಿನಗಳ ಸಂಖ್ಯೆ ____ ?\n2. ____ month has the least number of days. / ____ ತಿಂಗಳು ಕಡಿಮೆ ದಿನಗಳನ್ನು ಹೊಂದಿರುತ್ತದೆ. ?",
+  "ans": "1. 365\n2. February / ಫೆಬ್ರವರಿ",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_13_003",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ಸಮಯ ಸಾಗುತ್ತದೆ (Time Goes On)",
+  "type": "vsa_1m",
+  "q": "Look at the clock and write the time / ಗಡಿಯಾರ ನೋಡಿ ಸಮಯ ಬರೆಯಿರಿ\n1. The clock is showing ____ / ಗಡಿಯಾರ ಸೂಚಿಸುತ್ತಿರುವ ಸಮಯ ____ ?",
+  "ans": "1. 7 o'clock (7:00) / 7 ಗಂಟೆ (7:00)",
+  "marks": 1,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ",
+  "img": "images/m3_l13_clock7.jpg"
+ },
+ {
+  "id": "q_3_matbi_13_004",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ಸಮಯ ಸಾಗುತ್ತದೆ (Time Goes On)",
+  "type": "vsa_1m",
+  "q": "Look at the two clocks. What is the difference between the given times? / ಎರಡು ಗಡಿಯಾರಗಳನ್ನು ನೋಡಿ. ಸಮಯಗಳ ನಡುವಿನ ವ್ಯತ್ಯಾಸ ಎಷ್ಟು?\n1. The difference is ____ / ವ್ಯತ್ಯಾಸ ____ ?",
+  "ans": "1. 5 minutes / 5 ನಿಮಿಷಗಳು",
+  "marks": 1,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ",
+  "img": "images/m3_l13_clocks.jpg"
+ },
+ {
+  "id": "q_3_matbi_13_005",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ಸಮಯ ಸಾಗುತ್ತದೆ (Time Goes On)",
+  "type": "vsa_1m",
+  "q": "Observe the birth certificate and answer / ಜನನ ಪ್ರಮಾಣ ಪತ್ರ ಗಮನಿಸಿ ಉತ್ತರಿಸಿ\n1. What is the name of the child? / ಮಗುವಿನ ಹೆಸರೇನು?\n2. Which is the place of birth? / ಹುಟ್ಟಿದ ಸ್ಥಳ ಯಾವುದು?\n3. What is the registration number of the certificate? / ಪ್ರಮಾಣ ಪತ್ರದ ನೋಂದಣಿ ಸಂಖ್ಯೆ ಏನು?",
+  "ans": "1. Bincy Thomas Jacob / ಬಿನ್ಸಿ ಥಾಮಸ್ ಜಾಕೋಬ್\n2. Kadampuzha Hospital / ಕಡಂಪುಳ ಆಸ್ಪತ್ರೆ\n3. 815/15",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ",
+  "img": "images/m3_l13_birthcert.jpg"
+ },
+ {
+  "id": "q_3_matbi_13_006",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ಸಮಯ ಸಾಗುತ್ತದೆ (Time Goes On)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 30,
+  "q": "Write down an activity you can do in: (a) 15 minutes (b) 30 minutes (c) 5 minutes (d) 60 minutes (1 hour) / ಈ ಅವಧಿಯಲ್ಲಿ ನೀವು ಮಾಡಬಹುದಾದ ಚಟುವಟಿಕೆ ಬರೆಯಿರಿ: (ಅ) 15 ನಿಮಿಷ (ಆ) 30 ನಿಮಿಷ (ಇ) 5 ನಿಮಿಷ (ಈ) 60 ನಿಮಿಷ (1 ಗಂಟೆ)",
+  "ans": "Sample: (a) take a bath (b) do homework (c) brush teeth (d) play with friends / ಮಾದರಿ: (ಅ) ಸ್ನಾನ (ಆ) ಮನೆಗೆಲಸ (ಇ) ಹಲ್ಲುಜ್ಜುವುದು (ಈ) ಗೆಳೆಯರೊಂದಿಗೆ ಆಟ",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_3_matbi_13_007",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ಸಮಯ ಸಾಗುತ್ತದೆ (Time Goes On)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 24,
+  "q": "Write the days of the week in order. / ವಾರದ ದಿನಗಳ ಹೆಸರುಗಳನ್ನು ಕ್ರಮವಾಗಿ ಬರೆಯಿರಿ.",
+  "ans": "Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday / ಭಾನುವಾರ, ಸೋಮವಾರ, ಮಂಗಳವಾರ, ಬುಧವಾರ, ಗುರುವಾರ, ಶುಕ್ರವಾರ, ಶನಿವಾರ",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_13_008",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ಸಮಯ ಸಾಗುತ್ತದೆ (Time Goes On)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 30,
+  "q": "Write the months of the year in order. / ವರ್ಷದ ತಿಂಗಳುಗಳ ಹೆಸರುಗಳನ್ನು ಕ್ರಮವಾಗಿ ಬರೆಯಿರಿ.",
+  "ans": "January, February, March, April, May, June, July, August, September, October, November, December / ಜನವರಿ, ಫೆಬ್ರವರಿ, ಮಾರ್ಚ್, ಏಪ್ರಿಲ್, ಮೇ, ಜೂನ್, ಜುಲೈ, ಆಗಸ್ಟ್, ಸೆಪ್ಟೆಂಬರ್, ಅಕ್ಟೋಬರ್, ನವೆಂಬರ್, ಡಿಸೆಂಬರ್",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_13_009",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ಸಮಯ ಸಾಗುತ್ತದೆ (Time Goes On)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Ambedkar Jayanti / ಅಂಬೇಡ್ಕರ್ ಜಯಂತಿ",
+    "word": "April / ಏಪ್ರಿಲ್"
+   },
+   {
+    "a": "Teachers' Day / ಶಿಕ್ಷಕರ ದಿನ",
+    "word": "September / ಸೆಪ್ಟೆಂಬರ್"
+   },
+   {
+    "a": "Christmas / ಕ್ರಿಸ್ಮಸ್",
+    "word": "December / ಡಿಸೆಂಬರ್"
+   },
+   {
+    "a": "Gandhi Jayanti / ಗಾಂಧೀ ಜಯಂತಿ",
+    "word": "October / ಅಕ್ಟೋಬರ್"
+   },
+   {
+    "a": "Independence Day / ಸ್ವಾತಂತ್ರ್ಯ ದಿನ",
+    "word": "August / ಆಗಸ್ಟ್"
+   },
+   {
+    "a": "Makara Sankranti / ಮಕರ ಸಂಕ್ರಾಂತಿ",
+    "word": "January / ಜನವರಿ"
+   }
+  ],
+  "q": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+  "ans": "(1) → April / ಏಪ್ರಿಲ್ | (2) → September / ಸೆಪ್ಟೆಂಬರ್ | (3) → December / ಡಿಸೆಂಬರ್ | (4) → October / ಅಕ್ಟೋಬರ್ | (5) → August / ಆಗಸ್ಟ್ | (6) → January / ಜನವರಿ",
+  "marks": 6,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_3_matbi_13_010",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "13. ಸಮಯ ಸಾಗುತ್ತದೆ (Time Goes On)",
+  "type": "vsa_1m",
+  "q": "Answer the following questions / ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ\n1. A train left Kashmir on Monday. It will reach Bengaluru after 4 days. On which day will it reach? / ರೈಲು ಸೋಮವಾರ ಕಾಶ್ಮೀರದಿಂದ ಹೊರಟಿದೆ. 4 ದಿನಗಳ ನಂತರ ಬೆಂಗಳೂರು ತಲುಪುತ್ತದೆ. ಯಾವ ದಿನ ತಲುಪುತ್ತದೆ?\n2. How many times does the minute hand go round in one hour? / ಒಂದು ಗಂಟೆಯಲ್ಲಿ ನಿಮಿಷದ ಮುಳ್ಳು ಎಷ್ಟು ಬಾರಿ ಸುತ್ತುತ್ತದೆ?\n3. How many hours are there in a day? / ಒಂದು ದಿನಕ್ಕೆ ಎಷ್ಟು ಗಂಟೆಗಳು?\n4. How many hours are there in half a day? / ಅರ್ಧ ದಿನಕ್ಕೆ ಎಷ್ಟು ಗಂಟೆಗಳು?",
+  "ans": "1. Friday / ಶುಕ್ರವಾರ\n2. 1 time (one full round) / 1 ಬಾರಿ (ಒಂದು ಸುತ್ತು)\n3. 24 hours / 24 ಗಂಟೆಗಳು\n4. 12 hours / 12 ಗಂಟೆಗಳು",
+  "marks": 4,
+  "obj": "ಅನ್ವಯ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_14_001",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "14. ಸೂರಜ್ ಕುಂಡ್ ಜಾತ್ರೆ (The Surajkund Fair)",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 12,
+  "q": "Look at the 4 bead strings (malas). Tick the symmetrical malas and cross the ones that are not symmetrical. / 4 ಮಾಲೆಗಳನ್ನು ನೋಡಿ. ಸಮಮಿತಿಯ ಮಾಲೆಗಳಿಗೆ ✓ ಮತ್ತು ಸಮಮಿತಿಯಲ್ಲದವಕ್ಕೆ ✗ ಹಾಕಿ.",
+  "ans": "Mala 1 ✓ (symmetrical), Mala 2 ✗, Mala 3 ✗, Mala 4 ✓ (symmetrical) / ಮಾಲೆ 1 ✓, ಮಾಲೆ 2 ✗, ಮಾಲೆ 3 ✗, ಮಾಲೆ 4 ✓",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ",
+  "img": "images/m3_l14_malas.jpg"
+ },
+ {
+  "id": "q_3_matbi_14_002",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "14. ಸೂರಜ್ ಕುಂಡ್ ಜಾತ್ರೆ (The Surajkund Fair)",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "img": "images/m3_l14_dots.jpg",
+    "word": "Dot grid / ಡಾಟ್ ಗ್ರಿಡ್"
+   },
+   {
+    "img": "images/m3_l14_net.jpg",
+    "word": "Net of cuboid / ಆಯತ ಘನದ ಬಲೆ"
+   },
+   {
+    "img": "images/m3_l14_tangram.jpg",
+    "word": "Tangram / ಟ್ಯಾನ್ ಗ್ರಾಮ್"
+   },
+   {
+    "img": "images/m3_l14_dienes.jpg",
+    "word": "Dienes' block / ಡೀನ್ಸ್ ಬ್ಲಾಕ್"
+   }
+  ],
+  "q": "Match the pictures with their names / ಚಿತ್ರಗಳನ್ನು ಹೆಸರುಗಳೊಂದಿಗೆ ಹೊಂದಿಸಿ",
+  "ans": "(1) → Dot grid / ಡಾಟ್ ಗ್ರಿಡ್ | (2) → Net of cuboid / ಆಯತ ಘನದ ಬಲೆ | (3) → Tangram / ಟ್ಯಾನ್ ಗ್ರಾಮ್ | (4) → Dienes' block / ಡೀನ್ಸ್ ಬ್ಲಾಕ್",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_3_matbi_14_003",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "14. ಸೂರಜ್ ಕುಂಡ್ ಜಾತ್ರೆ (The Surajkund Fair)",
+  "type": "vsa_1m",
+  "q": "Observe the map of the fair and answer / ಜಾತ್ರೆಯ ನಕ್ಷೆ ಗಮನಿಸಿ ಉತ್ತರಿಸಿ\n1. Which place does the P sign show? / P ಚಿಹ್ನೆ ಯಾವ ಸ್ಥಳವನ್ನು ತೋರಿಸುತ್ತದೆ?\n2. How many shops are there in the fair? / ಜಾತ್ರೆಯಲ್ಲಿ ಎಷ್ಟು ಅಂಗಡಿಗಳಿವೆ?\n3. How many exit routes are there in the fair? / ಜಾತ್ರೆಯಲ್ಲಿ ಎಷ್ಟು ನಿರ್ಗಮನ ಮಾರ್ಗಗಳಿವೆ?\n4. Name one place shown in the map where children can play. / ಮಕ್ಕಳು ಆಡಬಹುದಾದ ಒಂದು ಸ್ಥಳದ ಹೆಸರು ಬರೆಯಿರಿ. ?",
+  "ans": "1. Parking / ವಾಹನ ನಿಲುಗಡೆ (ಪಾರ್ಕಿಂಗ್)\n2. 9\n3. 2\n4. Play area / Giant wheel / ಆಟದ ಮೈದಾನ / ತಿರುಗು ಚಕ್ರ",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ",
+  "img": "images/m3_l14_fairmap.jpg"
+ },
+ {
+  "id": "q_3_matbi_14_004",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "14. ಸೂರಜ್ ಕುಂಡ್ ಜಾತ್ರೆ (The Surajkund Fair)",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 10,
+  "q": "Observe the rangolis and tick the symmetrical ones. / ರಂಗೋಲಿಗಳನ್ನು ಗಮನಿಸಿ ಸಮಮಿತಿಯ ರಂಗೋಲಿಗೆ ✓ ಹಾಕಿ.",
+  "ans": "All three rangolis are symmetrical (✓ ✓ ✓) / ಮೂರೂ ರಂಗೋಲಿಗಳು ಸಮಮಿತಿಯವು (✓ ✓ ✓)",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ",
+  "img": "images/m3_l14_rangoli.jpg"
+ },
+ {
+  "id": "q_3_matbi_14_005",
+  "grade": "3",
+  "subject": "ಗಣಿತ (Mathematics)",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "14. ಸೂರಜ್ ಕುಂಡ್ ಜಾತ್ರೆ (The Surajkund Fair)",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 10,
+  "img": "images/m3_l14_mirror.jpg",
+  "q": "Draw the mirror image of the beads on the other side of the mirror line. / ಕನ್ನಡಿ ರೇಖೆಯ ಇನ್ನೊಂದು ಬದಿಯಲ್ಲಿ ಮಣಿಗಳ ಪ್ರತಿಬಿಂಬ ಬರೆಯಿರಿ.",
+  "ans": "The beads appear in the reverse (mirror) positions on the other side. / ಮಣಿಗಳು ಇನ್ನೊಂದು ಬದಿಯಲ್ಲಿ ತಿರುಗು (ಕನ್ನಡಿ) ಸ್ಥಾನಗಳಲ್ಲಿ ಬರುತ್ತವೆ.",
+  "marks": 2,
+  "obj": "ಕೌಶಲ",
+  "diff": "ಕಠಿಣ"
+ }
+]
