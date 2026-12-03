@@ -839,12 +839,25 @@
   "part": "ಭಾಗ 2",
   "chapter": "16. ದೀಪಳ ತಲೆಮಾರು (Deepa's Generation)",
   "type": "sa_2m",
-  "img": "images/e3_l16_familytree.jpg",
   "q": "Look at the family tree. How many generations are there in it? Name them. / ಕೊಟ್ಟಿರುವ ವಂಶವೃಕ್ಷದಲ್ಲಿ ಎಷ್ಟು ತಲೆಮಾರುಗಳಿವೆ? ಹೆಸರಿಸಿ.",
   "ans": "3 generations: 1st - grandfather, grandmother; 2nd - father, mother; 3rd - Deepa, Raju / 3 ತಲೆಮಾರುಗಳು: 1ನೇ - ಅಜ್ಜ, ಅಜ್ಜಿ; 2ನೇ - ತಂದೆ, ತಾಯಿ; 3ನೇ - ದೀಪಾ, ರಾಜು",
   "marks": 2,
   "obj": "ತಿಳುವಳಿಕೆ",
-  "diff": "ಸಾಧಾರಣ"
+  "diff": "ಸಾಧಾರಣ",
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/e3_l16_familytree.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "draw",
+    "height": 30
+   }
+  ]
  },
  {
   "id": "q_3_evsbi_16_005",
@@ -886,12 +899,25 @@
   "part": "ಭಾಗ 2",
   "chapter": "16. ದೀಪಳ ತಲೆಮಾರು (Deepa's Generation)",
   "type": "la_4m",
-  "img": "images/e3_l16_birdfamily.jpg",
   "q": "Look at the picture and write a short note on this bird's family. / ಚಿತ್ರವನ್ನು ನೋಡಿ, ಈ ಹಕ್ಕಿಯ ಕುಟುಂಬದ ಬಗ್ಗೆ ಸಣ್ಣ ಟಿಪ್ಪಣಿ ಬರೆಯಿರಿ.",
   "ans": "The mother bird has built a nest on a tree. Her young ones are in the nest. She brings food and feeds them. She protects her babies with love. / ತಾಯಿ ಹಕ್ಕಿ ಮರದ ಮೇಲೆ ಗೂಡು ಕಟ್ಟಿದೆ. ಗೂಡಿನಲ್ಲಿ ಮರಿಗಳಿವೆ. ತಾಯಿ ಹಕ್ಕಿ ಆಹಾರ ತಂದು ಮರಿಗಳಿಗೆ ತಿನ್ನಿಸುತ್ತದೆ ಮತ್ತು ಪ್ರೀತಿಯಿಂದ ಅವುಗಳ ಆರೈಕೆ ಮಾಡುತ್ತದೆ.",
   "marks": 4,
   "obj": "ಅನ್ವಯ",
-  "diff": "ಸಾಧಾರಣ"
+  "diff": "ಸಾಧಾರಣ",
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/e3_l16_birdfamily.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "draw",
+    "height": 48
+   }
+  ]
  },
  {
   "id": "q_3_evsbi_17_001",
@@ -1424,12 +1450,52 @@
   "part": "ಭಾಗ 2",
   "chapter": "20. ನನ್ನ ಜೀವನದ ಒಂದು ದಿನ (A Day in My Life)",
   "type": "vsa_1m",
-  "q": "Look at the pictures and answer / ಚಿತ್ರಗಳನ್ನು ಗಮನಿಸಿ ಉತ್ತರಿಸಿ\n1. What are the children doing in the pictures? / ಚಿತ್ರದಲ್ಲಿರುವ ಮಕ್ಕಳು ಯಾವ ಕೆಲಸ ಮಾಡುತ್ತಿದ್ದಾರೆ?\n2. Do these children face problems while working? / ಈ ಮಕ್ಕಳು ಕೆಲಸ ಮಾಡುವಾಗ ತೊಂದರೆ ಅನುಭವಿಸುತ್ತಾರೆಯೇ?\n3. Why are they working? / ಅವರು ಏತಕ್ಕಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತಿದ್ದಾರೆ?\n4. What will you do if you notice child labour? / ಬಾಲಕಾರ್ಮಿಕರು ಕಂಡರೆ ನೀನು ಏನು ಮಾಡುವೆ?",
+  "q": "Look at the pictures and answer / ಚಿತ್ರಗಳನ್ನು ಗಮನಿಸಿ ಉತ್ತರಿಸಿ",
   "ans": "1. Working in a garage, washing plates in a hotel, selling things to people in cars / ಗ್ಯಾರೇಜಿನಲ್ಲಿ ಕೆಲಸ, ಹೋಟೆಲ್‌ನಲ್ಲಿ ತಟ್ಟೆ ತೊಳೆಯುವುದು, ವಾಹನದವರಿಗೆ ವಸ್ತು ಮಾರುವುದು\n2. Yes. Their health is spoiled, they may get hurt and they miss school. / ಹೌದು. ಆರೋಗ್ಯ ಹದಗೆಡುತ್ತದೆ, ಗಾಯವಾಗಬಹುದು, ಶಾಲೆ ತಪ್ಪುತ್ತದೆ.\n3. Because of poverty, to earn money for the family / ಬಡತನದಿಂದ, ಕುಟುಂಬಕ್ಕಾಗಿ ಹಣ ಸಂಪಾದಿಸಲು\n4. I will tell my teacher / elders or call the child helpline 1098. / ಶಿಕ್ಷಕರಿಗೆ / ಹಿರಿಯರಿಗೆ ತಿಳಿಸುವೆ ಅಥವಾ ಮಕ್ಕಳ ಸಹಾಯವಾಣಿ 1098 ಗೆ ಕರೆ ಮಾಡುವೆ.",
   "marks": 4,
   "obj": "ಅನ್ವಯ",
   "diff": "ಕಠಿಣ",
-  "img": "images/e3_l20_childlabour.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/e3_l20_childlabour.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "What are the children doing in the pictures? / ಚಿತ್ರದಲ್ಲಿರುವ ಮಕ್ಕಳು ಯಾವ ಕೆಲಸ ಮಾಡುತ್ತಿದ್ದಾರೆ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Do these children face problems while working? / ಈ ಮಕ್ಕಳು ಕೆಲಸ ಮಾಡುವಾಗ ತೊಂದರೆ ಅನುಭವಿಸುತ್ತಾರೆಯೇ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Why are they working? / ಅವರು ಏತಕ್ಕಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತಿದ್ದಾರೆ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "What will you do if you notice child labour? / ಬಾಲಕಾರ್ಮಿಕರು ಕಂಡರೆ ನೀನು ಏನು ಮಾಡುವೆ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_evsbi_21_001",

@@ -21,14 +21,20 @@
   "part": "ಭಾಗ 2",
   "chapter": "8. ನ್ಯಾಯಯುತ ಹಂಚಿಕೆ (Fair Share)",
   "type": "sa_2m",
-  "activity": "draw",
-  "height": 12,
+  "activity": "multi",
   "q": "Circle the shapes where half of the whole is shaded. / ಅರ್ಧಕ್ಕೆ ಬಣ್ಣ ಹಚ್ಚಿರುವ ಆಕೃತಿಗಳಿಗೆ ವೃತ್ತ ಹಾಕಿ.",
   "ans": "1st (kite), 3rd (apple) and 5th (rectangle) / 1ನೇ (ಗಾಳಿಪಟ), 3ನೇ (ಸೇಬು) ಮತ್ತು 5ನೇ (ಆಯತ)",
   "marks": 2,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸಾಧಾರಣ",
-  "img": "images/m3_l08_half.jpg"
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l08_half.jpg",
+    "height": 60
+   }
+  ]
  },
  {
   "id": "q_3_matbi_08_003",
@@ -38,14 +44,20 @@
   "part": "ಭಾಗ 2",
   "chapter": "8. ನ್ಯಾಯಯುತ ಹಂಚಿಕೆ (Fair Share)",
   "type": "sa_2m",
-  "activity": "draw",
-  "height": 12,
+  "activity": "multi",
   "q": "Tick the objects that show quarters. / ಕಾಲು ಭಾಗ ಮಾಡಿರುವ ಚಿತ್ರಗಳಿಗೆ ಸರಿ ಗುರುತು ಹಾಕಿ.",
   "ans": "1st (square cake) and 4th (chocolate bar) / 1ನೇ (ಚೌಕಾಕಾರದ ಕೇಕ್) ಮತ್ತು 4ನೇ (ಚಾಕೊಲೇಟ್)",
   "marks": 2,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸಾಧಾರಣ",
-  "img": "images/m3_l08_quarters.jpg"
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l08_quarters.jpg",
+    "height": 60
+   }
+  ]
  },
  {
   "id": "q_3_matbi_08_004",
@@ -55,14 +67,25 @@
   "part": "ಭಾಗ 2",
   "chapter": "8. ನ್ಯಾಯಯುತ ಹಂಚಿಕೆ (Fair Share)",
   "type": "sa_3m",
-  "activity": "draw",
-  "height": 30,
-  "img": "images/m3_l08_quarterdraw.jpg",
+  "activity": "multi",
   "q": "Draw lines to divide a square, a circle (roti), a flower and a rhombus into quarters (4 equal parts). / ಚೌಕ, ವೃತ್ತ (ರೊಟ್ಟಿ), ಹೂವು ಮತ್ತು ವಜ್ರಾಕೃತಿಯನ್ನು ಕಾಲು ಭಾಗಗಳಾಗಿ (4 ಸಮಭಾಗ) ಮಾಡಲು ಗೆರೆ ಎಳೆಯಿರಿ.",
   "ans": "Draw one vertical and one horizontal line through the middle of each shape. / ಪ್ರತಿ ಆಕೃತಿಯ ಮಧ್ಯದಲ್ಲಿ ಒಂದು ಉದ್ದ ಮತ್ತು ಒಂದು ಅಡ್ಡ ಗೆರೆ ಎಳೆಯಬೇಕು.",
   "marks": 3,
   "obj": "ಕೌಶಲ",
-  "diff": "ಕಠಿಣ"
+  "diff": "ಕಠಿಣ",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l08_quarterdraw.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "draw",
+    "height": 30
+   }
+  ]
  },
  {
   "id": "q_3_matbi_08_005",
@@ -297,14 +320,25 @@
   "part": "ಭಾಗ 2",
   "chapter": "9. ನೂರರ ಮನೆ - 2 (House of Hundreds - 2)",
   "type": "la_4m",
-  "activity": "draw",
-  "height": 20,
+  "activity": "multi",
   "q": "Complete the pattern: moving right adds 10 (+10); moving up adds 100 (+100). Fill the empty boxes around 640, 650, 550 and 850. / ವಿನ್ಯಾಸ ಪೂರ್ಣಗೊಳಿಸಿ: ಬಲಕ್ಕೆ ಹೋದರೆ +10; ಮೇಲಕ್ಕೆ ಹೋದರೆ +100. 640, 650, 550, 850 ರ ಸುತ್ತಲಿನ ಖಾಲಿ ಚೌಕಗಳನ್ನು ತುಂಬಿ.",
   "ans": "Row: 630, 640, 650, 660, 670; Column: 850, 750, 650, 550 / ಅಡ್ಡ ಸಾಲು: 630, 640, 650, 660, 670; ಉದ್ದ ಸಾಲು: 850, 750, 650, 550",
   "marks": 4,
   "obj": "ಅನ್ವಯ",
   "diff": "ಕಠಿಣ",
-  "img": "images/m3_l09_pattern.jpg"
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l09_pattern.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "draw",
+    "height": 30
+   }
+  ]
  },
  {
   "id": "q_3_matbi_09_009",
@@ -314,12 +348,36 @@
   "part": "ಭಾಗ 2",
   "chapter": "9. ನೂರರ ಮನೆ - 2 (House of Hundreds - 2)",
   "type": "vsa_1m",
-  "q": "Write the numbers for the cards (each card shows how many: directions = 4, eyes = 2 → 42) / ಕಾರ್ಡ್‌ಗಳಿಗೆ ಸಂಖ್ಯೆ ಬರೆಯಿರಿ (ದಿಕ್ಕುಗಳು = 4, ಕಣ್ಣುಗಳು = 2 → 42)\n1. Directions + Eyes / ದಿಕ್ಕುಗಳು + ಕಣ್ಣುಗಳು ?\n2. Triangle (sides) + Palm (fingers) / ತ್ರಿಭುಜ (ಬಾಹುಗಳು) + ಅಂಗೈ (ಬೆರಳುಗಳು) ?",
+  "q": "Write the numbers for the cards (each card shows how many: directions = 4, eyes = 2 → 42) / ಕಾರ್ಡ್‌ಗಳಿಗೆ ಸಂಖ್ಯೆ ಬರೆಯಿರಿ (ದಿಕ್ಕುಗಳು = 4, ಕಣ್ಣುಗಳು = 2 → 42)",
   "ans": "1. 4 and 2 → 42 / 4 ಮತ್ತು 2 → 42\n2. 3 and 5 → 35 / 3 ಮತ್ತು 5 → 35",
   "marks": 2,
   "obj": "ಅನ್ವಯ",
   "diff": "ಸಾಧಾರಣ",
-  "img": "images/m3_l09_cards.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l09_cards.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "Directions + Eyes / ದಿಕ್ಕುಗಳು + ಕಣ್ಣುಗಳು ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Triangle (sides) + Palm (fingers) / ತ್ರಿಭುಜ (ಬಾಹುಗಳು) + ಅಂಗೈ (ಬೆರಳುಗಳು) ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_matbi_10_001",
@@ -329,12 +387,28 @@
   "part": "ಭಾಗ 2",
   "chapter": "10. ತರಗತಿಯ ಪಾರ್ಟಿಯಲ್ಲಿ ಮೋಜು (Fun at Class Party!)",
   "type": "vsa_1m",
-  "q": "Observe the picture and answer / ಚಿತ್ರ ಗಮನಿಸಿ ಉತ್ತರಿಸಿ\n1. Which is longer: the window or the green board? / ಕಿಟಕಿ ಮತ್ತು ಹಸಿರು ಬೋರ್ಡ್‌ಗಳಲ್ಲಿ ಯಾವುದು ಉದ್ದವಿದೆ?",
+  "q": "Observe the picture and answer / ಚಿತ್ರ ಗಮನಿಸಿ ಉತ್ತರಿಸಿ",
   "ans": "1. The green board / ಹಸಿರು ಬೋರ್ಡ್",
   "marks": 1,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸುಲಭ",
-  "img": "images/m3_l10_classroom.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l10_classroom.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "Which is longer: the window or the green board? / ಕಿಟಕಿ ಮತ್ತು ಹಸಿರು ಬೋರ್ಡ್‌ಗಳಲ್ಲಿ ಯಾವುದು ಉದ್ದವಿದೆ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_matbi_10_002",
@@ -344,12 +418,28 @@
   "part": "ಭಾಗ 2",
   "chapter": "10. ತರಗತಿಯ ಪಾರ್ಟಿಯಲ್ಲಿ ಮೋಜು (Fun at Class Party!)",
   "type": "vsa_1m",
-  "q": "Look at the three strips. Which is the longest: 1st, 2nd or 3rd? / ಮೂರು ಪಟ್ಟಿಗಳನ್ನು ನೋಡಿ. ಯಾವುದು ಹೆಚ್ಚು ಉದ್ದವಿದೆ: 1ನೇ, 2ನೇ ಅಥವಾ 3ನೇ?\n1. The longest strip is ____ / ಅತಿ ಉದ್ದವಾದ ಪಟ್ಟಿ ____ ?",
+  "q": "Look at the three strips. Which is the longest: 1st, 2nd or 3rd? / ಮೂರು ಪಟ್ಟಿಗಳನ್ನು ನೋಡಿ. ಯಾವುದು ಹೆಚ್ಚು ಉದ್ದವಿದೆ: 1ನೇ, 2ನೇ ಅಥವಾ 3ನೇ?",
   "ans": "1. 1st / 1ನೇ",
   "marks": 1,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸುಲಭ",
-  "img": "images/m3_l10_strips.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l10_strips.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "The longest strip is ____ / ಅತಿ ಉದ್ದವಾದ ಪಟ್ಟಿ ____ ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_matbi_10_003",
@@ -513,12 +603,52 @@
   "part": "ಭಾಗ 2",
   "chapter": "11. ಭರ್ತಿ ಮಾಡುವುದು ಮತ್ತು ಎತ್ತುವುದು (Filling and Lifting)",
   "type": "vsa_1m",
-  "q": "Observe the picture (Ritu 1 litre, Monu 500 ml, Nita 250 ml) and answer / ಚಿತ್ರ ಗಮನಿಸಿ (ರೀತು 1 ಲೀ, ಮೋನು 500 ಮಿ.ಲೀ, ನೀತಾ 250 ಮಿ.ಲೀ) ಉತ್ತರಿಸಿ\n1. Whose glass has the most milk? / ಯಾರ ಲೋಟದಲ್ಲಿ ಹೆಚ್ಚು ಹಾಲು ಇದೆ?\n2. Whose glass has the least milk? / ಯಾರ ಲೋಟದಲ್ಲಿ ಕಡಿಮೆ ಹಾಲು ಇದೆ?\n3. Ritu's glass is double of ____ glass. / ರೀತುವಿನ ಲೋಟದ ಹಾಲು ____ ಲೋಟದ ಹಾಲಿನ ದುಪ್ಪಟ್ಟಾಗಿದೆ. ?\n4. Monu's glass is double of ____ glass. / ಮೋನುವಿನ ಲೋಟದ ಹಾಲು ____ ಲೋಟದ ಹಾಲಿನ ದುಪ್ಪಟ್ಟಾಗಿದೆ. ?",
+  "q": "Observe the picture (Ritu 1 litre, Monu 500 ml, Nita 250 ml) and answer / ಚಿತ್ರ ಗಮನಿಸಿ (ರೀತು 1 ಲೀ, ಮೋನು 500 ಮಿ.ಲೀ, ನೀತಾ 250 ಮಿ.ಲೀ) ಉತ್ತರಿಸಿ",
   "ans": "1. Ritu's glass / ರೀತುವಿನ ಲೋಟ\n2. Nita's glass / ನೀತಾಳ ಲೋಟ\n3. Monu's / ಮೋನುವಿನ\n4. Nita's / ನೀತಾಳ",
   "marks": 4,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸುಲಭ",
-  "img": "images/m3_l11_milk.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l11_milk.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "Whose glass has the most milk? / ಯಾರ ಲೋಟದಲ್ಲಿ ಹೆಚ್ಚು ಹಾಲು ಇದೆ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Whose glass has the least milk? / ಯಾರ ಲೋಟದಲ್ಲಿ ಕಡಿಮೆ ಹಾಲು ಇದೆ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Ritu's glass is double of ____ glass. / ರೀತುವಿನ ಲೋಟದ ಹಾಲು ____ ಲೋಟದ ಹಾಲಿನ ದುಪ್ಪಟ್ಟಾಗಿದೆ. ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Monu's glass is double of ____ glass. / ಮೋನುವಿನ ಲೋಟದ ಹಾಲು ____ ಲೋಟದ ಹಾಲಿನ ದುಪ್ಪಟ್ಟಾಗಿದೆ. ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_matbi_11_002",
@@ -558,14 +688,25 @@
   "part": "ಭಾಗ 2",
   "chapter": "11. ಭರ್ತಿ ಮಾಡುವುದು ಮತ್ತು ಎತ್ತುವುದು (Filling and Lifting)",
   "type": "sa_2m",
-  "activity": "draw",
-  "height": 14,
+  "activity": "multi",
   "q": "The height of each brick is 1 foot. What is the height of this wall? / ಪ್ರತಿ ಇಟ್ಟಿಗೆ 1 ಅಡಿ ಎತ್ತರವಿದೆ. ಈ ಗೋಡೆಯ ಎತ್ತರ ಎಷ್ಟು?",
   "ans": "6 bricks × 1 foot = 6 feet / 6 ಇಟ್ಟಿಗೆ × 1 ಅಡಿ = 6 ಅಡಿ",
   "marks": 2,
   "obj": "ಅನ್ವಯ",
   "diff": "ಕಠಿಣ",
-  "img": "images/m3_l11_wall.jpg"
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l11_wall.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "draw",
+    "height": 30
+   }
+  ]
  },
  {
   "id": "q_3_matbi_11_005",
@@ -605,12 +746,28 @@
   "part": "ಭಾಗ 2",
   "chapter": "11. ಭರ್ತಿ ಮಾಡುವುದು ಮತ್ತು ಎತ್ತುವುದು (Filling and Lifting)",
   "type": "vsa_1m",
-  "q": "How much juice is there in the glass? / ಲೋಟದಲ್ಲಿ ಎಷ್ಟು ಜ್ಯೂಸ್ ಇದೆ?\n1. There is ____ ml of juice. / ಜ್ಯೂಸ್ ____ ಮಿ.ಲೀ ಇದೆ. ?",
+  "q": "How much juice is there in the glass? / ಲೋಟದಲ್ಲಿ ಎಷ್ಟು ಜ್ಯೂಸ್ ಇದೆ?",
   "ans": "1. 200 ml / 200 ಮಿ.ಲೀ",
   "marks": 1,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸಾಧಾರಣ",
-  "img": "images/m3_l11_juice.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l11_juice.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "There is ____ ml of juice. / ಜ್ಯೂಸ್ ____ ಮಿ.ಲೀ ಇದೆ. ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_matbi_11_008",
@@ -620,12 +777,28 @@
   "part": "ಭಾಗ 2",
   "chapter": "11. ಭರ್ತಿ ಮಾಡುವುದು ಮತ್ತು ಎತ್ತುವುದು (Filling and Lifting)",
   "type": "vsa_1m",
-  "q": "Each carrot weighs 100 g. What is the total weight of the carrots? / ಪ್ರತಿ ಕ್ಯಾರೆಟ್ 100 ಗ್ರಾಂ. ಕ್ಯಾರೆಟ್‌ಗಳ ಒಟ್ಟು ತೂಕ ಎಷ್ಟು?\n1. The total weight of the carrots is ____ / ಕ್ಯಾರೆಟ್‌ಗಳ ಒಟ್ಟು ತೂಕ ____ ?",
+  "q": "Each carrot weighs 100 g. What is the total weight of the carrots? / ಪ್ರತಿ ಕ್ಯಾರೆಟ್ 100 ಗ್ರಾಂ. ಕ್ಯಾರೆಟ್‌ಗಳ ಒಟ್ಟು ತೂಕ ಎಷ್ಟು?",
   "ans": "1. 5 × 100 g = 500 g / 5 × 100 ಗ್ರಾಂ = 500 ಗ್ರಾಂ",
   "marks": 1,
   "obj": "ಅನ್ವಯ",
   "diff": "ಸಾಧಾರಣ",
-  "img": "images/m3_l11_carrots.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l11_carrots.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "The total weight of the carrots is ____ / ಕ್ಯಾರೆಟ್‌ಗಳ ಒಟ್ಟು ತೂಕ ____ ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_matbi_12_001",
@@ -677,14 +850,25 @@
   "part": "ಭಾಗ 2",
   "chapter": "12. ಕೊಡಿ ಮತ್ತು ಪಡೆಯಿರಿ (Give and Take)",
   "type": "sa_3m",
-  "activity": "draw",
-  "height": 14,
+  "activity": "multi",
   "q": "Fill in the boxes: 120 → (+3) → __ → (+ __ ) → 156 → (-43) → __ / ಪೆಟ್ಟಿಗೆಗಳನ್ನು ತುಂಬಿ: 120 → (+3) → __ → (+ __ ) → 156 → (-43) → __",
   "ans": "120 + 3 = 123; 123 + 33 = 156; 156 - 43 = 113 / 120 + 3 = 123; 123 + 33 = 156; 156 - 43 = 113",
   "marks": 3,
   "obj": "ಅನ್ವಯ",
   "diff": "ಕಠಿಣ",
-  "img": "images/m3_l12_chain.jpg"
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l12_chain.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "draw",
+    "height": 30
+   }
+  ]
  },
  {
   "id": "q_3_matbi_12_005",
@@ -823,12 +1007,28 @@
   "part": "ಭಾಗ 2",
   "chapter": "13. ಸಮಯ ಸಾಗುತ್ತದೆ (Time Goes On)",
   "type": "vsa_1m",
-  "q": "Look at the clock and write the time / ಗಡಿಯಾರ ನೋಡಿ ಸಮಯ ಬರೆಯಿರಿ\n1. The clock is showing ____ / ಗಡಿಯಾರ ಸೂಚಿಸುತ್ತಿರುವ ಸಮಯ ____ ?",
+  "q": "Look at the clock and write the time / ಗಡಿಯಾರ ನೋಡಿ ಸಮಯ ಬರೆಯಿರಿ",
   "ans": "1. 7 o'clock (7:00) / 7 ಗಂಟೆ (7:00)",
   "marks": 1,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸಾಧಾರಣ",
-  "img": "images/m3_l13_clock7.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l13_clock7.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "The clock is showing ____ / ಗಡಿಯಾರ ಸೂಚಿಸುತ್ತಿರುವ ಸಮಯ ____ ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_matbi_13_004",
@@ -838,12 +1038,28 @@
   "part": "ಭಾಗ 2",
   "chapter": "13. ಸಮಯ ಸಾಗುತ್ತದೆ (Time Goes On)",
   "type": "vsa_1m",
-  "q": "Look at the two clocks. What is the difference between the given times? / ಎರಡು ಗಡಿಯಾರಗಳನ್ನು ನೋಡಿ. ಸಮಯಗಳ ನಡುವಿನ ವ್ಯತ್ಯಾಸ ಎಷ್ಟು?\n1. The difference is ____ / ವ್ಯತ್ಯಾಸ ____ ?",
+  "q": "Look at the two clocks. What is the difference between the given times? / ಎರಡು ಗಡಿಯಾರಗಳನ್ನು ನೋಡಿ. ಸಮಯಗಳ ನಡುವಿನ ವ್ಯತ್ಯಾಸ ಎಷ್ಟು?",
   "ans": "1. 5 minutes / 5 ನಿಮಿಷಗಳು",
   "marks": 1,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಕಠಿಣ",
-  "img": "images/m3_l13_clocks.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l13_clocks.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "The difference is ____ / ವ್ಯತ್ಯಾಸ ____ ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_matbi_13_005",
@@ -853,12 +1069,44 @@
   "part": "ಭಾಗ 2",
   "chapter": "13. ಸಮಯ ಸಾಗುತ್ತದೆ (Time Goes On)",
   "type": "vsa_1m",
-  "q": "Observe the birth certificate and answer / ಜನನ ಪ್ರಮಾಣ ಪತ್ರ ಗಮನಿಸಿ ಉತ್ತರಿಸಿ\n1. What is the name of the child? / ಮಗುವಿನ ಹೆಸರೇನು?\n2. Which is the place of birth? / ಹುಟ್ಟಿದ ಸ್ಥಳ ಯಾವುದು?\n3. What is the registration number of the certificate? / ಪ್ರಮಾಣ ಪತ್ರದ ನೋಂದಣಿ ಸಂಖ್ಯೆ ಏನು?",
+  "q": "Observe the birth certificate and answer / ಜನನ ಪ್ರಮಾಣ ಪತ್ರ ಗಮನಿಸಿ ಉತ್ತರಿಸಿ",
   "ans": "1. Bincy Thomas Jacob / ಬಿನ್ಸಿ ಥಾಮಸ್ ಜಾಕೋಬ್\n2. Kadampuzha Hospital / ಕಡಂಪುಳ ಆಸ್ಪತ್ರೆ\n3. 815/15",
   "marks": 3,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ",
-  "img": "images/m3_l13_birthcert.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l13_birthcert.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "What is the name of the child? / ಮಗುವಿನ ಹೆಸರೇನು?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Which is the place of birth? / ಹುಟ್ಟಿದ ಸ್ಥಳ ಯಾವುದು?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "What is the registration number of the certificate? / ಪ್ರಮಾಣ ಪತ್ರದ ನೋಂದಣಿ ಸಂಖ್ಯೆ ಏನು?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_matbi_13_006",
@@ -971,14 +1219,20 @@
   "part": "ಭಾಗ 2",
   "chapter": "14. ಸೂರಜ್ ಕುಂಡ್ ಜಾತ್ರೆ (The Surajkund Fair)",
   "type": "la_4m",
-  "activity": "draw",
-  "height": 12,
+  "activity": "multi",
   "q": "Look at the 4 bead strings (malas). Tick the symmetrical malas and cross the ones that are not symmetrical. / 4 ಮಾಲೆಗಳನ್ನು ನೋಡಿ. ಸಮಮಿತಿಯ ಮಾಲೆಗಳಿಗೆ ✓ ಮತ್ತು ಸಮಮಿತಿಯಲ್ಲದವಕ್ಕೆ ✗ ಹಾಕಿ.",
   "ans": "Mala 1 ✓ (symmetrical), Mala 2 ✗, Mala 3 ✗, Mala 4 ✓ (symmetrical) / ಮಾಲೆ 1 ✓, ಮಾಲೆ 2 ✗, ಮಾಲೆ 3 ✗, ಮಾಲೆ 4 ✓",
   "marks": 4,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸಾಧಾರಣ",
-  "img": "images/m3_l14_malas.jpg"
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l14_malas.jpg",
+    "height": 60
+   }
+  ]
  },
  {
   "id": "q_3_matbi_14_002",
@@ -1021,12 +1275,52 @@
   "part": "ಭಾಗ 2",
   "chapter": "14. ಸೂರಜ್ ಕುಂಡ್ ಜಾತ್ರೆ (The Surajkund Fair)",
   "type": "vsa_1m",
-  "q": "Observe the map of the fair and answer / ಜಾತ್ರೆಯ ನಕ್ಷೆ ಗಮನಿಸಿ ಉತ್ತರಿಸಿ\n1. Which place does the P sign show? / P ಚಿಹ್ನೆ ಯಾವ ಸ್ಥಳವನ್ನು ತೋರಿಸುತ್ತದೆ?\n2. How many shops are there in the fair? / ಜಾತ್ರೆಯಲ್ಲಿ ಎಷ್ಟು ಅಂಗಡಿಗಳಿವೆ?\n3. How many exit routes are there in the fair? / ಜಾತ್ರೆಯಲ್ಲಿ ಎಷ್ಟು ನಿರ್ಗಮನ ಮಾರ್ಗಗಳಿವೆ?\n4. Name one place shown in the map where children can play. / ಮಕ್ಕಳು ಆಡಬಹುದಾದ ಒಂದು ಸ್ಥಳದ ಹೆಸರು ಬರೆಯಿರಿ. ?",
+  "q": "Observe the map of the fair and answer / ಜಾತ್ರೆಯ ನಕ್ಷೆ ಗಮನಿಸಿ ಉತ್ತರಿಸಿ",
   "ans": "1. Parking / ವಾಹನ ನಿಲುಗಡೆ (ಪಾರ್ಕಿಂಗ್)\n2. 9\n3. 2\n4. Play area / Giant wheel / ಆಟದ ಮೈದಾನ / ತಿರುಗು ಚಕ್ರ",
   "marks": 4,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸುಲಭ",
-  "img": "images/m3_l14_fairmap.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l14_fairmap.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "Which place does the P sign show? / P ಚಿಹ್ನೆ ಯಾವ ಸ್ಥಳವನ್ನು ತೋರಿಸುತ್ತದೆ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "How many shops are there in the fair? / ಜಾತ್ರೆಯಲ್ಲಿ ಎಷ್ಟು ಅಂಗಡಿಗಳಿವೆ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "How many exit routes are there in the fair? / ಜಾತ್ರೆಯಲ್ಲಿ ಎಷ್ಟು ನಿರ್ಗಮನ ಮಾರ್ಗಗಳಿವೆ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Name one place shown in the map where children can play. / ಮಕ್ಕಳು ಆಡಬಹುದಾದ ಒಂದು ಸ್ಥಳದ ಹೆಸರು ಬರೆಯಿರಿ. ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_matbi_14_004",
@@ -1036,14 +1330,20 @@
   "part": "ಭಾಗ 2",
   "chapter": "14. ಸೂರಜ್ ಕುಂಡ್ ಜಾತ್ರೆ (The Surajkund Fair)",
   "type": "sa_3m",
-  "activity": "draw",
-  "height": 10,
+  "activity": "multi",
   "q": "Observe the rangolis and tick the symmetrical ones. / ರಂಗೋಲಿಗಳನ್ನು ಗಮನಿಸಿ ಸಮಮಿತಿಯ ರಂಗೋಲಿಗೆ ✓ ಹಾಕಿ.",
   "ans": "All three rangolis are symmetrical (✓ ✓ ✓) / ಮೂರೂ ರಂಗೋಲಿಗಳು ಸಮಮಿತಿಯವು (✓ ✓ ✓)",
   "marks": 3,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸುಲಭ",
-  "img": "images/m3_l14_rangoli.jpg"
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l14_rangoli.jpg",
+    "height": 60
+   }
+  ]
  },
  {
   "id": "q_3_matbi_14_005",
@@ -1053,13 +1353,19 @@
   "part": "ಭಾಗ 2",
   "chapter": "14. ಸೂರಜ್ ಕುಂಡ್ ಜಾತ್ರೆ (The Surajkund Fair)",
   "type": "sa_2m",
-  "activity": "draw",
-  "height": 10,
-  "img": "images/m3_l14_mirror.jpg",
+  "activity": "multi",
   "q": "Draw the mirror image of the beads on the other side of the mirror line. / ಕನ್ನಡಿ ರೇಖೆಯ ಇನ್ನೊಂದು ಬದಿಯಲ್ಲಿ ಮಣಿಗಳ ಪ್ರತಿಬಿಂಬ ಬರೆಯಿರಿ.",
   "ans": "The beads appear in the reverse (mirror) positions on the other side. / ಮಣಿಗಳು ಇನ್ನೊಂದು ಬದಿಯಲ್ಲಿ ತಿರುಗು (ಕನ್ನಡಿ) ಸ್ಥಾನಗಳಲ್ಲಿ ಬರುತ್ತವೆ.",
   "marks": 2,
   "obj": "ಕೌಶಲ",
-  "diff": "ಕಠಿಣ"
+  "diff": "ಕಠಿಣ",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l14_mirror.jpg",
+    "height": 60
+   }
+  ]
  }
 ]

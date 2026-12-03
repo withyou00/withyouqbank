@@ -826,12 +826,76 @@
   "part": "ಭಾಗ 2",
   "chapter": "7. The Big Laddoo",
   "type": "vsa_1m",
-  "img": "images/en3_p064-033.jpg",
-  "q": "Look at the picture and write whether each object sinks or floats in water.\n1. a piece of paper ?\n2. a small stone ?\n3. a green leaf ?\n4. a pencil ?\n5. an eraser ?\n6. a feather ?\n7. a spoon ?",
+  "q": "Look at the picture and write whether each object sinks or floats in water.",
   "ans": "1. Floats\n2. Sinks\n3. Floats\n4. Floats\n5. Sinks\n6. Floats\n7. Sinks",
   "marks": 7,
   "obj": "ಜ್ಞಾನ",
-  "diff": "ಸಾಧಾರಣ"
+  "diff": "ಸಾಧಾರಣ",
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en3_p064-033.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "a piece of paper ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "a small stone ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "a green leaf ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "a pencil ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "an eraser ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "a feather ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "a spoon ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_engbi_08_001",
@@ -1559,12 +1623,25 @@
   "part": "ಭಾಗ 2",
   "chapter": "8. Thank God!",
   "type": "sa_3m",
-  "q": "Look at the picture carefully and write three sentences about it.",
+  "q": "Look at the picture of the family carefully and write three sentences about it.",
   "ans": "Grandpa is reading a book. Children are listening to him. There is clock on the wall. Mother is looking at them.",
   "marks": 3,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸಾಧಾರಣ",
-  "img": "images/en3_p076-034.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en3_p076-034.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "draw",
+    "height": 36
+   }
+  ]
  },
  {
   "id": "q_3_engbi_08_036",
@@ -1574,12 +1651,25 @@
   "part": "ಭಾಗ 2",
   "chapter": "8. Thank God!",
   "type": "sa_3m",
-  "q": "Look at the picture carefully and write three sentences about it.",
+  "q": "Look at the picture of the old man and the boy carefully and write three sentences about it.",
   "ans": "An old man and a boy are sharing their food. They are sitting under a tree. The old man is very happy. The boy is holding a bowl.",
   "marks": 3,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸಾಧಾರಣ",
-  "img": "images/en3_l8_share.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en3_l8_share.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "draw",
+    "height": 36
+   }
+  ]
  },
  {
   "id": "q_3_engbi_08_037",
@@ -5014,12 +5104,60 @@
   "part": "ಭಾಗ 2",
   "chapter": "12. Chandrayaan",
   "type": "vsa_1m",
-  "q": "Identify my position\n1. The book ‘Tales’ is in ____ place.\n2. The book ‘ History Facts’ is in ____ place.\n3. The book ‘Animal Friends’ is in ____ place.\n4. The book ‘Science Fun’ is in ____ place.\n5. The book ‘Space World’ is in ____ place.",
+  "q": "Identify my position",
   "ans": "1. First\n2. Fifth\n3. Third\n4. Fourth\n5. Second",
   "marks": 5,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸಾಧಾರಣ",
-  "img": "images/en3_p108-045.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en3_p108-045.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "The book ‘Tales’ is in ____ place.",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "The book ‘ History Facts’ is in ____ place.",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "The book ‘Animal Friends’ is in ____ place.",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "The book ‘Science Fun’ is in ____ place.",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "The book ‘Space World’ is in ____ place.",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_engbi_12_038",

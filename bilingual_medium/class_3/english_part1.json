@@ -818,25 +818,36 @@
   "part": "ಭಾಗ 1",
   "chapter": "1. Colours",
   "type": "vsa_1m",
-  "img": "images/en3_p018-000.jpg",
-  "activity": "circle",
-  "rows": [
-   {
-    "q": "The red apple is on the table.",
-    "options": [
-     "Picture 1",
-     "Picture 2",
-     "Picture 3",
-     "Picture 4"
-    ],
-    "ans": 1
-   }
-  ],
-  "q": "Read the sentence and choose the correct picture",
+  "activity": "multi",
+  "q": "Read the sentence about the apple and choose the correct picture",
   "ans": "1. Picture 1",
   "marks": 1,
   "obj": "ತಿಳುವಳಿಕೆ",
-  "diff": "ಸುಲಭ"
+  "diff": "ಸುಲಭ",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en3_p018-000.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "circle",
+    "rows": [
+     {
+      "q": "The red apple is on the table.",
+      "options": [
+       "Picture 1",
+       "Picture 2",
+       "Picture 3",
+       "Picture 4"
+      ],
+      "ans": 1
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "q_3_engbi_01_041",
@@ -846,25 +857,36 @@
   "part": "ಭಾಗ 1",
   "chapter": "1. Colours",
   "type": "vsa_1m",
-  "img": "images/en3_p019-003.jpg",
-  "activity": "circle",
-  "rows": [
-   {
-    "q": "A small little bird is flying.",
-    "options": [
-     "Picture 1",
-     "Picture 2",
-     "Picture 3",
-     "Picture 4"
-    ],
-    "ans": 3
-   }
-  ],
-  "q": "Read the sentence and choose the correct picture",
+  "activity": "multi",
+  "q": "Read the sentence about the bird and choose the correct picture",
   "ans": "1. Picture 3",
   "marks": 1,
   "obj": "ತಿಳುವಳಿಕೆ",
-  "diff": "ಸುಲಭ"
+  "diff": "ಸುಲಭ",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en3_p019-003.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "circle",
+    "rows": [
+     {
+      "q": "A small little bird is flying.",
+      "options": [
+       "Picture 1",
+       "Picture 2",
+       "Picture 3",
+       "Picture 4"
+      ],
+      "ans": 3
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "q_3_engbi_01_042",
@@ -874,25 +896,36 @@
   "part": "ಭಾಗ 1",
   "chapter": "1. Colours",
   "type": "vsa_1m",
-  "img": "images/en3_p019-005.jpg",
-  "activity": "circle",
-  "rows": [
-   {
-    "q": "The girl is sharing her crayon with her friend.",
-    "options": [
-     "Picture 1",
-     "Picture 2",
-     "Picture 3",
-     "Picture 4"
-    ],
-    "ans": 1
-   }
-  ],
-  "q": "Read the sentence and choose the correct picture",
+  "activity": "multi",
+  "q": "Read the sentence about the girl and choose the correct picture",
   "ans": "1. Picture 1",
   "marks": 1,
   "obj": "ತಿಳುವಳಿಕೆ",
-  "diff": "ಸುಲಭ"
+  "diff": "ಸುಲಭ",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en3_p019-005.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "circle",
+    "rows": [
+     {
+      "q": "The girl is sharing her crayon with her friend.",
+      "options": [
+       "Picture 1",
+       "Picture 2",
+       "Picture 3",
+       "Picture 4"
+      ],
+      "ans": 1
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "q_3_engbi_01_043",
@@ -902,25 +935,36 @@
   "part": "ಭಾಗ 1",
   "chapter": "1. Colours",
   "type": "vsa_1m",
-  "img": "images/en3_l1_help.jpg",
-  "activity": "circle",
-  "rows": [
-   {
-    "q": "The boy is helping an old man to cross the road.",
-    "options": [
-     "Picture 1",
-     "Picture 2",
-     "Picture 3",
-     "Picture 4"
-    ],
-    "ans": 1
-   }
-  ],
-  "q": "Read the sentence and choose the correct picture",
+  "activity": "multi",
+  "q": "Read the sentence about the boy and choose the correct picture",
   "ans": "1. Picture 1",
   "marks": 1,
   "obj": "ತಿಳುವಳಿಕೆ",
-  "diff": "ಸುಲಭ"
+  "diff": "ಸುಲಭ",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en3_l1_help.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "circle",
+    "rows": [
+     {
+      "q": "The boy is helping an old man to cross the road.",
+      "options": [
+       "Picture 1",
+       "Picture 2",
+       "Picture 3",
+       "Picture 4"
+      ],
+      "ans": 1
+     }
+    ]
+   }
+  ]
  },
  {
   "id": "q_3_engbi_02_001",
@@ -2349,12 +2393,68 @@
   "part": "ಭಾಗ 1",
   "chapter": "3. Best Friends",
   "type": "la_4m",
-  "q": "Read the passage and answer the questions\nLook at the picture and answer the following questions.\nA. How many children are there in the picture?\nB. What are the children doing?\nC. Where are the children?\nD. Are the children working alone or together?\nX.",
+  "q": "Read the passage and answer the questions",
   "ans": "A . There are four children. B. They are cleaning the park. C. They are in the park. D. They are working together",
   "marks": 4,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸಾಧಾರಣ",
-  "img": "images/en3_p034-008.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en3_p034-008.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "Look at the picture and answer the following questions.",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "A. How many children are there in the picture?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "B. What are the children doing?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "C. Where are the children?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "D. Are the children working alone or together?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "X.",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_engbi_03_033",
@@ -3076,7 +3176,20 @@
   "marks": 4,
   "obj": "ಅಭಿವ್ಯಕ್ತಿ",
   "diff": "ಕಠಿಣ",
-  "img": "images/en3_p041-017.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en3_p041-017.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "draw",
+    "height": 48
+   }
+  ]
  },
  {
   "id": "q_3_engbi_04_034",
@@ -3987,7 +4100,20 @@
   "marks": 4,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಕಠಿಣ",
-  "img": "images/en3_p049-018.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en3_p049-018.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "draw",
+    "height": 48
+   }
+  ]
  },
  {
   "id": "q_3_engbi_05_043",
@@ -4411,12 +4537,60 @@
   "part": "ಭಾಗ 1",
   "chapter": "6. Paper Boats",
   "type": "vsa_1m",
-  "q": "Look at the picture and choose the correct word from the bracket\n1. The bat is ____ ( on / under ) the bed.\n2. The bag is ____ (in / on)the chair.\n3. The ball is ____ (in / under) the box.\n4. The car is ____ ( in /under ) the table.\n5. The books are ____ ( in /on ) the shelves.",
+  "q": "Look at the picture and choose the correct word from the bracket",
   "ans": "1. On\n2. On\n3. In\n4. Under\n5. In",
   "marks": 5,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಕಠಿಣ",
-  "img": "images/en3_p054-022.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en3_p054-022.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "The bat is ____ ( on / under ) the bed.",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "The bag is ____ (in / on)the chair.",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "The ball is ____ (in / under) the box.",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "The car is ____ ( in /under ) the table.",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "The books are ____ ( in /on ) the shelves.",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_engbi_06_009",
@@ -4426,12 +4600,44 @@
   "part": "ಭಾಗ 1",
   "chapter": "6. Paper Boats",
   "type": "vsa_1m",
-  "q": "Look at the picture and choose the correct word from the bracket\n1. The cap is ____ ( on / under) the bed.\n2. The pillow is ____ ( in /on ) the bed.\n3. The toy fish is ____ ( in /on ) the floor.",
+  "q": "Look at the bedroom picture again and choose the correct word from the bracket",
   "ans": "1. On\n2. On\n3. on",
   "marks": 3,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಕಠಿಣ",
-  "img": "images/en3_p054-022.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en3_p054-022.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "The cap is ____ ( on / under) the bed.",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "The pillow is ____ ( in /on ) the bed.",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "The toy fish is ____ ( in /on ) the floor.",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_engbi_06_010",
@@ -4763,12 +4969,28 @@
   "part": "ಭಾಗ 1",
   "chapter": "6. Paper Boats",
   "type": "la_4m",
-  "q": "Look at the picture and write few lines using the following clues\n( park, children, playing, see-saw, swings, slide, enjoying, happy )",
+  "q": "Look at the park picture and write a few lines using the following clues",
   "ans": "The children are playing in the park. They are very happy. There is a see- saw , swings and slide in the park. All are enjoying in the park.",
   "marks": 4,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸಾಧಾರಣ",
-  "img": "images/en3_p058-023.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en3_p058-023.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "( park, children, playing, see-saw, swings, slide, enjoying, happy )",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_engbi_06_034",
@@ -4778,12 +5000,28 @@
   "part": "ಭಾಗ 1",
   "chapter": "6. Paper Boats",
   "type": "la_4m",
-  "q": "Look at the picture and write few lines using the following clues\n( School, children, teacher , English , classroom, happy , board )",
+  "q": "Look at the classroom picture and write a few lines using the following clues",
   "ans": "The teacher is teaching in the classroom. Few English sentences are written on the board. Children are happy to come to school.",
   "marks": 4,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸಾಧಾರಣ",
-  "img": "images/en3_p058-024.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en3_p058-024.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "( School, children, teacher , English , classroom, happy , board )",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_engbi_06_035",
@@ -4942,34 +5180,45 @@
   "part": "ಭಾಗ 1",
   "chapter": "6. Paper Boats",
   "type": "vsa_1m",
-  "img": "images/en3_l6_boats.jpg",
-  "activity": "circle",
-  "rows": [
-   {
-    "q": "The girl is sailing paper boats.",
-    "options": [
-     "Picture 1",
-     "Picture 2",
-     "Picture 3",
-     "Picture 4"
-    ],
-    "ans": 1
-   },
-   {
-    "q": "There is a stream. The stream is full of paper boats.",
-    "options": [
-     "Picture 1",
-     "Picture 2",
-     "Picture 3",
-     "Picture 4"
-    ],
-    "ans": 3
-   }
-  ],
+  "activity": "multi",
   "q": "Read the sentences and choose the correct picture",
   "ans": "1. Picture 1\n2. Picture 3",
   "marks": 2,
   "obj": "ತಿಳುವಳಿಕೆ",
-  "diff": "ಸಾಧಾರಣ"
+  "diff": "ಸಾಧಾರಣ",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en3_l6_boats.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "circle",
+    "rows": [
+     {
+      "q": "The girl is sailing paper boats.",
+      "options": [
+       "Picture 1",
+       "Picture 2",
+       "Picture 3",
+       "Picture 4"
+      ],
+      "ans": 1
+     },
+     {
+      "q": "There is a stream. The stream is full of paper boats.",
+      "options": [
+       "Picture 1",
+       "Picture 2",
+       "Picture 3",
+       "Picture 4"
+      ],
+      "ans": 3
+     }
+    ]
+   }
+  ]
  }
 ]

@@ -111,14 +111,25 @@
   "part": "ಭಾಗ 1",
   "chapter": "1. ಹೆಸರಿನಲ್ಲಿ ಏನಿದೆ? (What's in a Name?)",
   "type": "la_4m",
-  "activity": "draw",
-  "height": 40,
+  "activity": "multi",
   "q": "Look at the picture. Group the objects into living and non-living objects. / ಚಿತ್ರ ನೋಡಿ. ವಸ್ತುಗಳನ್ನು ಜೈವಿಕ ಮತ್ತು ಅಜೈವಿಕ ವಸ್ತುಗಳಾಗಿ ವಿಂಗಡಿಸಿ.",
   "ans": "Living: bird, fly, fish, rat; Non-living: kite, aeroplane, drone, mobile, bulb, book / ಜೈವಿಕ: ಪಕ್ಷಿ, ನೊಣ, ಮೀನು, ಇಲಿ; ಅಜೈವಿಕ: ಗಾಳಿಪಟ, ವಿಮಾನ, ಡ್ರೋನ್, ಮೊಬೈಲ್, ಬಲ್ಬ್, ಪುಸ್ತಕ",
   "marks": 4,
   "obj": "ಅನ್ವಯ",
   "diff": "ಸುಲಭ",
-  "img": "images/m3_l01_living.jpg"
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l01_living.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "draw",
+    "height": 40
+   }
+  ]
  },
  {
   "id": "q_3_matbi_01_005",
@@ -128,14 +139,25 @@
   "part": "ಭಾಗ 1",
   "chapter": "1. ಹೆಸರಿನಲ್ಲಿ ಏನಿದೆ? (What's in a Name?)",
   "type": "la_4m",
-  "activity": "draw",
-  "height": 40,
+  "activity": "multi",
   "q": "Look at the picture. Group the objects into things that need electricity and things that do not. / ಚಿತ್ರ ನೋಡಿ. ವಿದ್ಯುಚ್ಛಕ್ತಿ ಅಗತ್ಯವಿರುವ ಮತ್ತು ಅಗತ್ಯವಿಲ್ಲದ ವಸ್ತುಗಳಾಗಿ ವಿಂಗಡಿಸಿ.",
   "ans": "Need electricity: TV, fan, lamp; Do not need: chair, bed, pillow, blanket, clock (a wall clock works on a small battery) / ವಿದ್ಯುತ್ ಬೇಕು: ಟಿವಿ, ಫ್ಯಾನ್, ದೀಪ; ಬೇಕಿಲ್ಲ: ಕುರ್ಚಿ, ಮಂಚ, ದಿಂಬು, ಹೊದಿಕೆ, ಗಡಿಯಾರ (ಗೋಡೆ ಗಡಿಯಾರ ಸಣ್ಣ ಬ್ಯಾಟರಿಯಿಂದ ನಡೆಯುತ್ತದೆ)",
   "marks": 4,
   "obj": "ಅನ್ವಯ",
   "diff": "ಸುಲಭ",
-  "img": "images/m3_l01_electric.jpg"
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l01_electric.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "draw",
+    "height": 40
+   }
+  ]
  },
  {
   "id": "q_3_matbi_01_006",
@@ -189,14 +211,20 @@
   "part": "ಭಾಗ 1",
   "chapter": "2. ಆಟಿಕೆ ಸಂತೋಷ (Joy Toy)",
   "type": "la_4m",
-  "activity": "draw",
-  "height": 12,
+  "activity": "multi",
   "q": "Look at the shapes and follow the instructions: (1) Circle the cubes. (2) Tick (✓) the cones. (3) Put a cross (X) on the cylinders. (4) Put a box around the cuboids. / ಆಕೃತಿಗಳನ್ನು ನೋಡಿ ಸೂಚನೆ ಪಾಲಿಸಿ: (1) ಘನಗಳಿಗೆ ವೃತ್ತ ಎಳೆಯಿರಿ. (2) ಶಂಕುಗಳಿಗೆ (✓) ಗುರುತು ಹಾಕಿ. (3) ಸಿಲಿಂಡರ್‌ಗಳಿಗೆ (X) ಗುರುತು ಹಾಕಿ. (4) ಆಯತಘನಗಳಿಗೆ ಬಾಕ್ಸ್ ಗುರುತು ಹಾಕಿ.",
   "ans": "Cubes (circle): yellow, small blue, green; Cones (✓): yellow, green, pink; Cylinders (X): white, light blue, orange; Cuboids (box): tall pink, flat pink, purple. The yellow circle is not marked. / ಘನ (ವೃತ್ತ): ಹಳದಿ, ಸಣ್ಣ ನೀಲಿ, ಹಸಿರು; ಶಂಕು (✓): ಹಳದಿ, ಹಸಿರು, ಗುಲಾಬಿ; ಸಿಲಿಂಡರ್ (X): ಬಿಳಿ, ತಿಳಿನೀಲಿ, ಕಿತ್ತಳೆ; ಆಯತಘನ (ಬಾಕ್ಸ್): ಉದ್ದ ಗುಲಾಬಿ, ಚಪ್ಪಟೆ ಗುಲಾಬಿ, ನೇರಳೆ. ಹಳದಿ ವೃತ್ತಕ್ಕೆ ಗುರುತು ಇಲ್ಲ.",
   "marks": 4,
   "obj": "ಕೌಶಲ",
   "diff": "ಕಠಿಣ",
-  "img": "images/m3_l02_shapes.jpg"
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l02_shapes.jpg",
+    "height": 60
+   }
+  ]
  },
  {
   "id": "q_3_matbi_02_002",
@@ -206,12 +234,52 @@
   "part": "ಭಾಗ 1",
   "chapter": "2. ಆಟಿಕೆ ಸಂತೋಷ (Joy Toy)",
   "type": "vsa_1m",
-  "q": "Look at the toy train. Count the shapes and fill in the blanks / ಆಟಿಕೆ ರೈಲು ನೋಡಿ. ಆಕಾರಗಳನ್ನು ಎಣಿಸಿ ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿ\n1. Red cylinder(s) ____ / ಕೆಂಪು ಸಿಲಿಂಡರ್(ಗಳು) ____ ?\n2. Yellow cone(s) ____ / ಹಳದಿ ಶಂಕು(ಗಳು) ____ ?\n3. Grey cuboid(s) ____ / ಬೂದು ಆಯತಘನ(ಗಳು) ____ ?\n4. Blue cube(s) ____ / ನೀಲಿ ಚೌಕ ಘನ(ಗಳು) ____ ?",
+  "q": "Look at the toy train. Count the shapes and fill in the blanks / ಆಟಿಕೆ ರೈಲು ನೋಡಿ. ಆಕಾರಗಳನ್ನು ಎಣಿಸಿ ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿ",
   "ans": "1. 1\n2. 2\n3. 1\n4. 1",
   "marks": 4,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸುಲಭ",
-  "img": "images/m3_l02_train.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l02_train.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "Red cylinder(s) ____ / ಕೆಂಪು ಸಿಲಿಂಡರ್(ಗಳು) ____ ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Yellow cone(s) ____ / ಹಳದಿ ಶಂಕು(ಗಳು) ____ ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Grey cuboid(s) ____ / ಬೂದು ಆಯತಘನ(ಗಳು) ____ ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Blue cube(s) ____ / ನೀಲಿ ಚೌಕ ಘನ(ಗಳು) ____ ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_matbi_02_003",
@@ -340,14 +408,25 @@
   "part": "ಭಾಗ 1",
   "chapter": "2. ಆಟಿಕೆ ಸಂತೋಷ (Joy Toy)",
   "type": "sa_3m",
-  "activity": "draw",
-  "height": 20,
+  "activity": "multi",
   "q": "Name the shapes used in this model. / ಈ ಮಾದರಿಯಲ್ಲಿ ಬಳಸಿರುವ ಆಕೃತಿಗಳನ್ನು ಹೆಸರಿಸಿ.",
   "ans": "Cuboids, cones, cylinders / ಆಯತಘನಗಳು, ಶಂಕುಗಳು, ಸಿಲಿಂಡರ್‌ಗಳು",
   "marks": 3,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಕಠಿಣ",
-  "img": "images/m3_l02_model.jpg"
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l02_model.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "draw",
+    "height": 30
+   }
+  ]
  },
  {
   "id": "q_3_matbi_03_001",
@@ -371,12 +450,44 @@
   "part": "ಭಾಗ 1",
   "chapter": "3. ದ್ವಿಶತಕ (Double Century)",
   "type": "vsa_1m",
-  "q": "Answer on the basis of the Snake and Ladder board / ಹಾವು ಏಣಿ ಆಟದ ಬೋರ್ಡಿನ ಆಧಾರದಲ್ಲಿ ಉತ್ತರಿಸಿ\n1. Which number will you reach if you take the ladder from 13? / 13 ರಿಂದ ಏಣಿ ತೆಗೆದುಕೊಂಡರೆ ಯಾವ ಸಂಖ್ಯೆ ತಲುಪುವಿರಿ?\n2. If you are on the snake at 25, which number will you reach? / ಸಂಖ್ಯೆ 25ರಲ್ಲಿ ಹಾವಿನ ಮೇಲಿದ್ದರೆ ಯಾವ ಸಂಖ್ಯೆ ತಲುಪುವಿರಿ?\n3. Which number will you reach if you take the ladder from 26? / 26 ರಿಂದ ಏಣಿ ತೆಗೆದುಕೊಂಡರೆ ಯಾವ ಸಂಖ್ಯೆ ತಲುಪುವಿರಿ?",
+  "q": "Answer on the basis of the Snake and Ladder board / ಹಾವು ಏಣಿ ಆಟದ ಬೋರ್ಡಿನ ಆಧಾರದಲ್ಲಿ ಉತ್ತರಿಸಿ",
   "ans": "1. 50\n2. 2\n3. 65",
   "marks": 3,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸುಲಭ",
-  "img": "images/m3_l03_snake.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l03_snake.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "Which number will you reach if you take the ladder from 13? / 13 ರಿಂದ ಏಣಿ ತೆಗೆದುಕೊಂಡರೆ ಯಾವ ಸಂಖ್ಯೆ ತಲುಪುವಿರಿ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "If you are on the snake at 25, which number will you reach? / ಸಂಖ್ಯೆ 25ರಲ್ಲಿ ಹಾವಿನ ಮೇಲಿದ್ದರೆ ಯಾವ ಸಂಖ್ಯೆ ತಲುಪುವಿರಿ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Which number will you reach if you take the ladder from 26? / 26 ರಿಂದ ಏಣಿ ತೆಗೆದುಕೊಂಡರೆ ಯಾವ ಸಂಖ್ಯೆ ತಲುಪುವಿರಿ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_matbi_03_003",
@@ -386,14 +497,25 @@
   "part": "ಭಾಗ 1",
   "chapter": "3. ದ್ವಿಶತಕ (Double Century)",
   "type": "la_4m",
-  "activity": "draw",
-  "height": 14,
+  "activity": "multi",
   "q": "Match each number with its bundle picture (100 = big bundle, 10 = small bundle, 1 = stick): 140, 101, 116, 110 / ಪ್ರತಿ ಸಂಖ್ಯೆಯನ್ನು ಕಟ್ಟುಗಳ ಚಿತ್ರಕ್ಕೆ ಹೊಂದಿಸಿ (100 = ದೊಡ್ಡ ಕಟ್ಟು, 10 = ಸಣ್ಣ ಕಟ್ಟು, 1 = ಕಡ್ಡಿ): 140, 101, 116, 110",
   "ans": "140 → 1 hundred + 4 tens (3rd picture); 101 → 1 hundred + 1 one (2nd picture); 116 → 1 hundred + 1 ten + 6 ones (4th picture); 110 → 1 hundred + 1 ten (1st picture) / 140 → 1 ನೂರು + 4 ಹತ್ತು (3ನೇ ಚಿತ್ರ); 101 → 1 ನೂರು + 1 ಬಿಡಿ (2ನೇ ಚಿತ್ರ); 116 → 1 ನೂರು + 1 ಹತ್ತು + 6 ಬಿಡಿ (4ನೇ ಚಿತ್ರ); 110 → 1 ನೂರು + 1 ಹತ್ತು (1ನೇ ಚಿತ್ರ)",
   "marks": 4,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸುಲಭ",
-  "img": "images/m3_l03_bundles.jpg"
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l03_bundles.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "draw",
+    "height": 30
+   }
+  ]
  },
  {
   "id": "q_3_matbi_03_004",
@@ -403,12 +525,68 @@
   "part": "ಭಾಗ 1",
   "chapter": "3. ದ್ವಿಶತಕ (Double Century)",
   "type": "vsa_1m",
-  "q": "Write the missing number in each petal so that each pair adds up to 100 / ಪ್ರತಿ ದಳದ ಸಂಖ್ಯೆ ಕೂಡಿದಾಗ 100 ಆಗುವಂತೆ ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ\n1. 45 + ____ = 100 ?\n2. 30 + ____ = 100 ?\n3. 60 + ____ = 100 ?\n4. 37 + ____ = 100 ?\n5. ____ + 25 = 100 ?\n6. ____ + 81 = 100 ?",
+  "q": "Write the missing number in each petal so that each pair adds up to 100 / ಪ್ರತಿ ದಳದ ಸಂಖ್ಯೆ ಕೂಡಿದಾಗ 100 ಆಗುವಂತೆ ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ",
   "ans": "1. 55\n2. 70\n3. 40\n4. 63\n5. 75\n6. 19",
   "marks": 6,
   "obj": "ಅನ್ವಯ",
   "diff": "ಸಾಧಾರಣ",
-  "img": "images/m3_l03_flower.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l03_flower.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "45 + ____ = 100 ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "30 + ____ = 100 ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "60 + ____ = 100 ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "37 + ____ = 100 ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "____ + 25 = 100 ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "____ + 81 = 100 ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_matbi_03_005",
@@ -418,12 +596,44 @@
   "part": "ಭಾಗ 1",
   "chapter": "3. ದ್ವಿಶತಕ (Double Century)",
   "type": "vsa_1m",
-  "q": "Continue jumps of 20 and write the missing numbers on the number line (100, 120, ____, ____, ____, 200) / 20ರ ಜಿಗಿತ ಮುಂದುವರಿಸಿ ಸಂಖ್ಯಾರೇಖೆಯಲ್ಲಿ ಬಿಟ್ಟ ಸಂಖ್ಯೆಗಳನ್ನು ಬರೆಯಿರಿ (100, 120, ____, ____, ____, 200)\n1. First missing number ____ / ಮೊದಲ ಬಿಟ್ಟ ಸಂಖ್ಯೆ ____ ?\n2. Second missing number ____ / ಎರಡನೇ ಬಿಟ್ಟ ಸಂಖ್ಯೆ ____ ?\n3. Third missing number ____ / ಮೂರನೇ ಬಿಟ್ಟ ಸಂಖ್ಯೆ ____ ?",
+  "q": "Continue jumps of 20 and write the missing numbers on the number line (100, 120, ____, ____, ____, 200) / 20ರ ಜಿಗಿತ ಮುಂದುವರಿಸಿ ಸಂಖ್ಯಾರೇಖೆಯಲ್ಲಿ ಬಿಟ್ಟ ಸಂಖ್ಯೆಗಳನ್ನು ಬರೆಯಿರಿ (100, 120, ____, ____, ____, 200)",
   "ans": "1. 140\n2. 160\n3. 180",
   "marks": 3,
   "obj": "ಅನ್ವಯ",
   "diff": "ಸಾಧಾರಣ",
-  "img": "images/m3_l03_jumps.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l03_jumps.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "First missing number ____ / ಮೊದಲ ಬಿಟ್ಟ ಸಂಖ್ಯೆ ____ ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Second missing number ____ / ಎರಡನೇ ಬಿಟ್ಟ ಸಂಖ್ಯೆ ____ ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Third missing number ____ / ಮೂರನೇ ಬಿಟ್ಟ ಸಂಖ್ಯೆ ____ ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_matbi_03_006",
@@ -433,12 +643,52 @@
   "part": "ಭಾಗ 1",
   "chapter": "3. ದ್ವಿಶತಕ (Double Century)",
   "type": "vsa_1m",
-  "q": "Count the bundles and sticks and write the number (big bundle = 10, stick = 1) / ಕಟ್ಟು ಮತ್ತು ಕಡ್ಡಿಗಳನ್ನು ಎಣಿಸಿ ಸಂಖ್ಯೆ ಬರೆಯಿರಿ (ಕಟ್ಟು = 10, ಕಡ್ಡಿ = 1)\n1. Row 1 ____ / ಸಾಲು 1 ____ ?\n2. Row 2 ____ / ಸಾಲು 2 ____ ?\n3. Row 3 ____ / ಸಾಲು 3 ____ ?\n4. Row 4 ____ / ಸಾಲು 4 ____ ?",
+  "q": "Count the bundles and sticks and write the number (big bundle = 10, stick = 1) / ಕಟ್ಟು ಮತ್ತು ಕಡ್ಡಿಗಳನ್ನು ಎಣಿಸಿ ಸಂಖ್ಯೆ ಬರೆಯಿರಿ (ಕಟ್ಟು = 10, ಕಡ್ಡಿ = 1)",
   "ans": "1. 99\n2. 137\n3. 100\n4. 161",
   "marks": 4,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸಾಧಾರಣ",
-  "img": "images/m3_l03_count.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l03_count.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "Row 1 ____ / ಸಾಲು 1 ____ ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Row 2 ____ / ಸಾಲು 2 ____ ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Row 3 ____ / ಸಾಲು 3 ____ ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Row 4 ____ / ಸಾಲು 4 ____ ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_matbi_03_007",
@@ -805,14 +1055,25 @@
   "part": "ಭಾಗ 1",
   "chapter": "5. ಆಕೃತಿಗಳೊಂದಿಗೆ ವಿನೋದ (Fun with Shapes)",
   "type": "sa_3m",
-  "activity": "draw",
-  "height": 14,
+  "activity": "multi",
   "q": "Mark the square corners in these shapes. / ಈ ಆಕೃತಿಗಳಲ್ಲಿ ಚೌಕ ಮೂಲೆಗಳನ್ನು ಗುರುತಿಸಿ.",
   "ans": "The green square, the blue square (tilted) and the red rectangle each have 4 square corners. The kite, rhombus (pink) and pentagon have none. / ಹಸಿರು ಚೌಕ, ನೀಲಿ ಓರೆ ಚೌಕ ಮತ್ತು ಕೆಂಪು ಆಯತ - ಪ್ರತಿಯೊಂದರಲ್ಲೂ 4 ಚೌಕ ಮೂಲೆಗಳಿವೆ. ಉಳಿದ ಆಕೃತಿಗಳಲ್ಲಿ ಇಲ್ಲ.",
   "marks": 3,
   "obj": "ಅನ್ವಯ",
   "diff": "ಕಠಿಣ",
-  "img": "images/m3_l05_corners.jpg"
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l05_corners.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "draw",
+    "height": 30
+   }
+  ]
  },
  {
   "id": "q_3_matbi_05_004",
@@ -958,12 +1219,52 @@
   "part": "ಭಾಗ 1",
   "chapter": "6. ನೂರರ ಮನೆ - 1 (House of Hundreds - 1)",
   "type": "vsa_1m",
-  "q": "Count and write the numbers (big bundle = 100, small bundle = 10, stick = 1) / ಎಣಿಕೆ ಮಾಡಿ ಸಂಖ್ಯೆ ಬರೆಯಿರಿ (ದೊಡ್ಡ ಕಟ್ಟು = 100, ಸಣ್ಣ ಕಟ್ಟು = 10, ಕಡ್ಡಿ = 1)\n1. Row 1 ____ / ಸಾಲು 1 ____ ?\n2. Row 2 ____ / ಸಾಲು 2 ____ ?\n3. Row 3 ____ / ಸಾಲು 3 ____ ?\n4. Row 4 ____ / ಸಾಲು 4 ____ ?",
+  "q": "Count and write the numbers (big bundle = 100, small bundle = 10, stick = 1) / ಎಣಿಕೆ ಮಾಡಿ ಸಂಖ್ಯೆ ಬರೆಯಿರಿ (ದೊಡ್ಡ ಕಟ್ಟು = 100, ಸಣ್ಣ ಕಟ್ಟು = 10, ಕಡ್ಡಿ = 1)",
   "ans": "1. 535\n2. 728\n3. 625\n4. 457",
   "marks": 4,
   "obj": "ತಿಳುವಳಿಕೆ",
   "diff": "ಸಾಧಾರಣ",
-  "img": "images/m3_l06_bundles.jpg"
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l06_bundles.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "Row 1 ____ / ಸಾಲು 1 ____ ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Row 2 ____ / ಸಾಲು 2 ____ ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Row 3 ____ / ಸಾಲು 3 ____ ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Row 4 ____ / ಸಾಲು 4 ____ ?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
  },
  {
   "id": "q_3_matbi_06_003",
@@ -1324,14 +1625,25 @@
   "part": "ಭಾಗ 1",
   "chapter": "7. ರಕ್ಷಾಬಂಧನ (Raksha Bandhan)",
   "type": "sa_3m",
-  "activity": "draw",
-  "height": 14,
+  "activity": "multi",
   "q": "There are 15 pencils. Group them in fives. How many groups are there? / 15 ಪೆನ್ಸಿಲ್‌ಗಳನ್ನು ಐದರಂತೆ ಗುಂಪು ಮಾಡಿ. ಎಷ್ಟು ಗುಂಪುಗಳಾಗುತ್ತವೆ?",
   "ans": "3 groups (5 + 5 + 5 = 15) / 3 ಗುಂಪುಗಳು (5 + 5 + 5 = 15)",
   "marks": 3,
   "obj": "ಅನ್ವಯ",
   "diff": "ಸುಲಭ",
-  "img": "images/m3_l07_pencils.jpg"
+  "parts": [
+   {
+    "__sub": "Look at the picture / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ",
+    "activity": "color",
+    "img": "images/m3_l07_pencils.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "",
+    "activity": "draw",
+    "height": 30
+   }
+  ]
  },
  {
   "id": "q_3_matbi_07_012",
