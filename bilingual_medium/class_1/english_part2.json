@@ -1,0 +1,3641 @@
+[
+ {
+  "id": "q_1_engbi_05_001",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "img": "images/en1_l5_lion.jpg",
+    "word": "lion"
+   },
+   {
+    "img": "images/en1_l5_tiger.jpg",
+    "word": "tiger"
+   },
+   {
+    "img": "images/en1_l5_elephant.jpg",
+    "word": "elephant"
+   },
+   {
+    "img": "images/en1_l5_fox.jpg",
+    "word": "fox"
+   },
+   {
+    "img": "images/en1_l5_bear.jpg",
+    "word": "bear"
+   }
+  ],
+  "q": "Match the pictures with the names of the animals",
+  "ans": "(1) → lion | (2) → tiger | (3) → elephant | (4) → fox | (5) → bear",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_05_002",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "img": "images/en1_l5_ant.jpg",
+    "word": "ant"
+   },
+   {
+    "img": "images/en1_l5_fly.jpg",
+    "word": "fly"
+   },
+   {
+    "img": "images/en1_l5_mosquito.jpg",
+    "word": "mosquito"
+   },
+   {
+    "img": "images/en1_l5_cockroach.jpg",
+    "word": "cockroach"
+   },
+   {
+    "img": "images/en1_l5_butterfly.jpg",
+    "word": "butterfly"
+   }
+  ],
+  "q": "Match the pictures with the names of the insects",
+  "ans": "(1) → ant | (2) → fly | (3) → mosquito | (4) → cockroach | (5) → butterfly",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_05_003",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "img": "images/en1_l5_sparrow.jpg",
+    "word": "sparrow"
+   },
+   {
+    "img": "images/en1_l5_pigeon.jpg",
+    "word": "pigeon"
+   },
+   {
+    "img": "images/en1_l5_peacock.jpg",
+    "word": "peacock"
+   },
+   {
+    "img": "images/en1_l5_crow.jpg",
+    "word": "crow"
+   },
+   {
+    "img": "images/en1_l5_parrot.jpg",
+    "word": "parrot"
+   }
+  ],
+  "q": "Match the pictures with the names of the birds",
+  "ans": "(1) → sparrow | (2) → pigeon | (3) → peacock | (4) → crow | (5) → parrot",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_05_004",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "vsa_1m",
+  "activity": "picword",
+  "items": [
+   {
+    "img": "images/en1_l5_horse.jpg",
+    "ans": "horse"
+   },
+   {
+    "img": "images/en1_l5_sheep.jpg",
+    "ans": "sheep"
+   },
+   {
+    "img": "images/en1_l5_pig.jpg",
+    "ans": "pig"
+   },
+   {
+    "img": "images/en1_l5_cow.jpg",
+    "ans": "cow"
+   },
+   {
+    "img": "images/en1_l5_hen.jpg",
+    "ans": "hen"
+   }
+  ],
+  "q": "Look at the pictures and write the names of the animals",
+  "ans": "1. horse\n2. sheep\n3. pig\n4. cow\n5. hen",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_05_005",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "vsa_1m",
+  "q": "Find the relationship and complete\n1. cow : domestic :: lion : ____\n2. jam : m :: bell : ____\n3. parrot : green :: pigeon : ____\n4. snake : burrow :: monkey : ____\n5. dog : bow-bow :: hen : ____",
+  "ans": "1. wild\n2. l\n3. grey\n4. tree\n5. cluck-cluck",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_05_006",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "vsa_1m",
+  "activity": "picword",
+  "items": [
+   {
+    "img": "images/en1_l5_p_box.jpg",
+    "ans": "in"
+   },
+   {
+    "img": "images/en1_l5_p_chair.jpg",
+    "ans": "on"
+   },
+   {
+    "img": "images/en1_l5_p_table.jpg",
+    "ans": "under"
+   },
+   {
+    "img": "images/en1_l5_p_trees.jpg",
+    "ans": "between"
+   }
+  ],
+  "help": [
+   "in",
+   "on",
+   "under",
+   "between"
+  ],
+  "q": "Write the correct word for each picture: 1. The dog is ___ the box. 2. The cat is ___ the chair. 3. The girl is ___ the table. 4. The cow is ___ the trees.",
+  "ans": "1. in\n2. on\n3. under\n4. between",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_05_007",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "cap",
+     "tap",
+     "nap",
+     "cat"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "jam",
+     "ram",
+     "sam",
+     "jar"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "pen",
+     "hen",
+     "den",
+     "pan"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "bell",
+     "well",
+     "cell",
+     "bat"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "rat",
+     "cat",
+     "sat",
+     "run"
+    ],
+    "ans": 4
+   }
+  ],
+  "q": "Circle the odd one out",
+  "ans": "1. cat\n2. jar\n3. pan\n4. bat\n5. run",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_05_008",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "net",
+     "pet",
+     "pat",
+     "let"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "",
+    "options": [
+     "lap",
+     "nap",
+     "rat",
+     "cap"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "",
+    "options": [
+     "van",
+     "fan",
+     "pen",
+     "pan"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "",
+    "options": [
+     "jug",
+     "mug",
+     "mat",
+     "rug"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "",
+    "options": [
+     "fun",
+     "gun",
+     "bat",
+     "bun"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Circle the odd one out",
+  "ans": "1. pat\n2. rat\n3. pen\n4. mat\n5. bat",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_05_009",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "top",
+     "pop",
+     "run",
+     "mop"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Circle the odd one out",
+  "ans": "1. run",
+  "marks": 1,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_05_010",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks with suitable words: gate, up and down, grass, small, swing and jump\n1. This is a dog; it lives near the ____ .\n2. These are cats, they jump ____ .\n3. This is a cow, it eats ____ .\n4. This is a rat, it is very ____ .\n5. These are monkeys, they ____ in the trees.",
+  "ans": "1. gate\n2. up and down\n3. grass\n4. small\n5. swing and jump",
+  "marks": 5,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_05_011",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "vsa_1m",
+  "q": "Look at the picture and answer the questions",
+  "ans": "1. A farm with animals, a barn, a boy and a girl.\n2. Cow\n3. Hen\n4. Horse\n5. (Accept any suitable answer)",
+  "marks": 5,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸುಲಭ",
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en1_l5_farm.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "What do you see in the picture?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Which animal gives us milk?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Which animal gives us eggs?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Which animal can run fast?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Which is your favourite animal? Why?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
+ },
+ {
+  "id": "q_1_engbi_05_012",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "vsa_1m",
+  "q": "Read the passage and answer: \"Birds have wings and feathers. They can fly in the sky. Birds build nests in trees. They lay eggs and take care of their babies. Some birds are parrots, crows and peacocks. Birds make beautiful sounds.\"\n1. What do birds have?\n2. Where do birds build nests?\n3. What do birds lay?\n4. Name any one bird. ?\n5. What sounds do birds make?",
+  "ans": "1. Birds have wings and feathers.\n2. Birds build nests in trees.\n3. They lay eggs.\n4. Parrot (crow / peacock)\n5. Birds make beautiful sounds.",
+  "marks": 5,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_05_013",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "vsa_1m",
+  "q": "Complete the talk between Ragha and Ruthu\n1. Ragha: Where are you going? Ruthu: I am going to the ____ .\n2. Ragha: What do you see on the farm? Ruthu: I can see ____ .\n3. Ragha: What do farmers grow? Ruthu: Farmers grow ____ .\n4. Ragha: Do you like visiting the farm? Ruthu: Yes, I do. It is ____ .",
+  "ans": "1. farm\n2. animals\n3. fruits and vegetables\n4. beautiful",
+  "marks": 4,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_05_014",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "vsa_1m",
+  "q": "Answer the following\n1. What is a farm?\n2. Who works on a farm?\n3. Name one farm animal. ?\n4. What does a cow give us?\n5. What do farmers grow?\n6. Do you like farms?",
+  "ans": "1. A farm is a place where crops are grown and animals are kept.\n2. A farmer works on a farm.\n3. Cow\n4. A cow gives us milk.\n5. Fruits and vegetables\n6. Yes",
+  "marks": 6,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_05_015",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "A farmer works on a farm.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Cows give us milk.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Fish live in nests.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Farmers grow crops.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "A hen gives us eggs.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. True\n3. False\n4. True\n5. True",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_05_016",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Farms give us food.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Goats eat grass.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "A farm is a place to park cars.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Ducks can live on a farm.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Vegetables grow on farms.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. True\n3. False\n4. True\n5. True",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_05_017",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Farmers do not work hard.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Farm fields are often green.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. False\n2. True",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_05_018",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 20,
+  "q": "Name any two farm animals.",
+  "ans": "Cow, horse (hen, goat, sheep)",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_05_019",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 40,
+  "q": "Create a new stanza for the rhyme \"My dear grandpa had a farm, E-I-E-I-O\" using another animal and its sound.",
+  "ans": "My dear grandpa had a farm, E-I-E-I-O. And on the farm he had a dog, with a bow-bow here and there, E-I-E-I-O. (Accept any suitable answer)",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_05_020",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 50,
+  "q": "Draw the picture of a bird.",
+  "ans": "Drawing of a bird",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_05_021",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 50,
+  "q": "Draw the picture of an insect.",
+  "ans": "Drawing of an insect",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_05_022",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 55,
+  "q": "Draw the picture of a farm.",
+  "ans": "Drawing of a farm",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_05_023",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "5. A Farm",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 55,
+  "q": "Draw the picture of an elephant and colour it.",
+  "ans": "Drawing of an elephant, coloured",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_06_001",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "img": "images/en1_l6_apple.jpg",
+    "word": "apple"
+   },
+   {
+    "img": "images/en1_l6_banana.jpg",
+    "word": "banana"
+   },
+   {
+    "img": "images/en1_l6_grapes.jpg",
+    "word": "grapes"
+   },
+   {
+    "img": "images/en1_l6_orange.jpg",
+    "word": "orange"
+   },
+   {
+    "img": "images/en1_l6_mango.jpg",
+    "word": "mango"
+   }
+  ],
+  "q": "Match the fruits with their names",
+  "ans": "(1) → apple | (2) → banana | (3) → grapes | (4) → orange | (5) → mango",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_06_002",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "img": "images/en1_l6_carrot.jpg",
+    "word": "carrot"
+   },
+   {
+    "img": "images/en1_l6_radish.jpg",
+    "word": "radish"
+   },
+   {
+    "img": "images/en1_l6_chilly.jpg",
+    "word": "chilly"
+   },
+   {
+    "img": "images/en1_l6_tomato.jpg",
+    "word": "tomato"
+   },
+   {
+    "img": "images/en1_l6_brinjal.jpg",
+    "word": "brinjal"
+   }
+  ],
+  "q": "Match the vegetables with their names",
+  "ans": "(1) → carrot | (2) → radish | (3) → chilly | (4) → tomato | (5) → brinjal",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_06_003",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "img": "images/en1_l6_jasmine.jpg",
+    "word": "jasmine"
+   },
+   {
+    "img": "images/en1_l6_daisy.jpg",
+    "word": "daisy"
+   },
+   {
+    "img": "images/en1_l6_sunflower.jpg",
+    "word": "sunflower"
+   },
+   {
+    "img": "images/en1_l6_hibiscus.jpg",
+    "word": "hibiscus"
+   },
+   {
+    "img": "images/en1_l6_rose.jpg",
+    "word": "rose"
+   }
+  ],
+  "q": "Match the flowers with their names",
+  "ans": "(1) → jasmine | (2) → daisy | (3) → sunflower | (4) → hibiscus | (5) → rose",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_06_004",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "vsa_1m",
+  "q": "Fill in the missing letters\n1. Toma__oes\n2. Oran__e\n3. Po__atoes\n4. Brin__al\n5. r__se",
+  "ans": "1. t (Tomatoes)\n2. g (Orange)\n3. t (Potatoes)\n4. j (Brinjal)\n5. o (rose)",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_06_005",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "img": "images/en1_l6_c_apple.jpg",
+    "word": "red"
+   },
+   {
+    "img": "images/en1_l6_c_radish.jpg",
+    "word": "white"
+   },
+   {
+    "img": "images/en1_l6_c_carrot.jpg",
+    "word": "orange"
+   },
+   {
+    "img": "images/en1_l6_c_mango.jpg",
+    "word": "yellow"
+   },
+   {
+    "img": "images/en1_l6_c_spinach.jpg",
+    "word": "green"
+   }
+  ],
+  "q": "Match the pictures with their colours",
+  "ans": "(1) → red | (2) → white | (3) → orange | (4) → yellow | (5) → green",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_06_006",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "tomato",
+     "potato",
+     "brinjal",
+     "jasmine"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "apple",
+     "orange",
+     "onion",
+     "pineapple"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "",
+    "options": [
+     "rose",
+     "marigold",
+     "watermelon",
+     "jasmine"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "",
+    "options": [
+     "red",
+     "yellow",
+     "banana",
+     "blue"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "",
+    "options": [
+     "carrot",
+     "table",
+     "plate",
+     "spoon"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Circle the odd one out",
+  "ans": "1. jasmine\n2. onion\n3. watermelon\n4. banana\n5. carrot",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_06_007",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which of these is a fruit?",
+    "options": [
+     "Carrot",
+     "Mango",
+     "Rose",
+     "Spinach"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Which of these is a vegetable?",
+    "options": [
+     "Apple",
+     "Banana",
+     "Potato",
+     "Lotus"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Which of these is a flower?",
+    "options": [
+     "Rose",
+     "Tomato",
+     "Grapes",
+     "Onion"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which fruit is yellow in colour?",
+    "options": [
+     "Banana",
+     "Brinjal",
+     "Rose",
+     "Cabbage"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which vegetable is green?",
+    "options": [
+     "Carrot",
+     "Spinach",
+     "Apple",
+     "Mango"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Mango\n2. Potato\n3. Rose\n4. Banana\n5. Spinach",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_06_008",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which flower has a pleasant smell?",
+    "options": [
+     "Rose",
+     "Potato",
+     "Onion",
+     "Tomato"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which fruit has many small seeds inside?",
+    "options": [
+     "Watermelon",
+     "Potato",
+     "Cabbage",
+     "Rose"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which vegetable grows under the soil?",
+    "options": [
+     "Rose",
+     "Mango",
+     "Carrot",
+     "Lotus"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Which of these is red in colour?",
+    "options": [
+     "Tomato",
+     "Banana",
+     "Cucumber",
+     "Coconut"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We make bouquets using:",
+    "options": [
+     "Fruits",
+     "Vegetables",
+     "Flowers",
+     "Seeds"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Rose\n2. Watermelon\n3. Carrot\n4. Tomato\n5. Flowers",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_06_009",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Where do we buy fruits and vegetables?",
+    "options": [
+     "School",
+     "Market",
+     "Hospital",
+     "Park"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Who sells things in the market?",
+    "options": [
+     "Teacher",
+     "Doctor",
+     "Shopkeeper",
+     "Carpenter"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What do we use to buy things in the market?",
+    "options": [
+     "Money",
+     "Pencil",
+     "Book",
+     "Eraser"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which of these can we buy in a vegetable market?",
+    "options": [
+     "Carrot",
+     "Rose",
+     "Kite",
+     "Ball"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Where do people go to buy daily needs?",
+    "options": [
+     "Market",
+     "Playground",
+     "Library",
+     "Temple"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Market\n2. Shopkeeper\n3. Money\n4. Carrot\n5. Market",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_06_010",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "What do we carry to bring things home from the market?",
+    "options": [
+     "School bag",
+     "Shopping bag",
+     "Pencil box",
+     "Notebook"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Which of these is sold in a fruit shop?",
+    "options": [
+     "Mango",
+     "Potato",
+     "Cabbage",
+     "Onion"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "A market is a place where people:",
+    "options": [
+     "Study",
+     "Play games",
+     "Buy and sell things",
+     "Sleep"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Who grows many fruits and vegetables sold in the market?",
+    "options": [
+     "Farmer",
+     "Doctor",
+     "Police officer",
+     "Teacher"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which of these would you NOT usually buy in a vegetable market?",
+    "options": [
+     "Tomato",
+     "Potato",
+     "Brinjal",
+     "Pencil"
+    ],
+    "ans": 4
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Shopping bag\n2. Mango\n3. Buy and sell things\n4. Farmer\n5. Pencil",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_06_011",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "vsa_1m",
+  "q": "Rearrange the jumbled words to make sentences\n1. thanked / sharing / me / She / for ?\n2. with / shared / I / crayons / her / my ?\n3. crayons / have / box / a / I / of ?\n4. forgot / My / crayons / her / friend ?",
+  "ans": "1. She thanked me for sharing.\n2. I shared my crayons with her.\n3. I have a box of crayons.\n4. My friend forgot her crayons.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_06_012",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "vsa_1m",
+  "q": "Read and answer: \"This is a basket of fruits. It is full of different fruits. I can see red apples, yellow bananas, green grapes, orange oranges and a pineapple. Fruits are healthy. They give us vitamins and make us strong. I like to eat fruits every day.\"\n1. What is this?\n2. Which fruits can you see in the basket?\n3. What do fruits give us?\n4. Why should we eat fruits every day?",
+  "ans": "1. This is a basket of fruits.\n2. Apples, bananas, grapes, oranges and a pineapple.\n3. Fruits give us vitamins.\n4. Fruits are healthy and make us strong.",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_06_013",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "vsa_1m",
+  "q": "Role play at the market – fill in the blanks\n1. Customer: Good morning! I want some ____ .\n2. Shopkeeper: We have apples, bananas and oranges. Customer: Please give me ____ .\n3. Customer: How much do they cost? Shopkeeper: They cost ₹ ____ .",
+  "ans": "1. fruits (apples)\n2. one kilogram of apples (any suitable answer)\n3. (any suitable amount, e.g. ₹100)",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_06_014",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "vsa_1m",
+  "q": "Complete the poem \"Five red apples on a tree\"\n1. Five red apples on a tree, one fell down, now there are ____ .\n2. Four red apples, happy and free, one fell down, now there are ____ .\n3. Three red apples shining bright, one fell down, now there are ____ .\n4. Two red apples in the sun, one fell down, now there is ____ .\n5. One red apple left to see, it fell down, now there are ____ .",
+  "ans": "1. four\n2. three\n3. two\n4. one\n5. none (zero)",
+  "marks": 5,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_06_015",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "vsa_1m",
+  "q": "Answer the following\n1. Name a fruit. ?\n2. Name a vegetable. ?\n3. Name a flower. ?\n4. What colour is a banana?\n5. What colour is a rose?",
+  "ans": "1. Mango (any fruit)\n2. Carrot (any vegetable)\n3. Rose (any flower)\n4. Yellow\n5. Red",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_06_016",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "vsa_1m",
+  "q": "Answer the following\n1. Which fruit is sweet?\n2. Which vegetable grows under the ground?\n3. Which flower grows in water?\n4. Do fruits help us stay healthy?\n5. Do flowers make gardens beautiful?",
+  "ans": "1. Mango (any sweet fruit)\n2. Carrot (potato / radish)\n3. Lotus\n4. Yes\n5. Yes",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_06_017",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 22,
+  "q": "Write the names of your 4 favourite fruits.",
+  "ans": "Mango, apple, banana, grapes (any four fruits)",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_06_018",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 22,
+  "q": "Write the names of your 4 favourite vegetables.",
+  "ans": "Carrot, tomato, potato, brinjal (any four vegetables)",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_06_019",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 50,
+  "q": "Draw and colour any one fruit you like.",
+  "ans": "Drawing of a fruit, coloured",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_06_020",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 50,
+  "q": "Draw and colour any one vegetable you like.",
+  "ans": "Drawing of a vegetable, coloured",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_06_021",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 50,
+  "q": "Draw and colour any one flower you like.",
+  "ans": "Drawing of a flower, coloured",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_06_022",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 50,
+  "q": "Draw the picture of a plant.",
+  "ans": "Drawing of a plant",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_06_023",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "6. Fun with Pictures",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 55,
+  "q": "Draw the picture of a tree.",
+  "ans": "Drawing of a tree",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_07_001",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Food We Eat",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "What should we do with our food?",
+    "options": [
+     "Throw it away",
+     "Share it with friends",
+     "Hide it",
+     "Waste it"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Sharing food shows that we are",
+    "options": [
+     "Kind",
+     "Angry",
+     "Sad",
+     "Rude"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "When a friend shares food, we should say",
+    "options": [
+     "Go away",
+     "Thank you",
+     "No",
+     "Be quiet"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Sharing food helps us make",
+    "options": [
+     "Enemies",
+     "Friends",
+     "Noise",
+     "Problems"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Share it with friends\n2. Kind\n3. Thank you\n4. Friends",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_07_002",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Food We Eat",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which of these is a good habit?",
+    "options": [
+     "Wasting food",
+     "Fighting with friends",
+     "Sharing food with classmates",
+     "Throwing food"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Sharing food makes everyone feel",
+    "options": [
+     "Happy",
+     "Tired",
+     "Angry",
+     "Afraid"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Who can we share food with?",
+    "options": [
+     "Friends",
+     "Classmates",
+     "Family members",
+     "All of these"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "Sharing is a sign of",
+    "options": [
+     "Caring",
+     "Laziness",
+     "Fear",
+     "Anger"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Sharing food with classmates\n2. Happy\n3. All of these\n4. Caring",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_07_003",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Food We Eat",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "We should share food with our ____ .",
+    "options": [
+     "enemies",
+     "friends",
+     "pets"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Sharing food shows ____ .",
+    "options": [
+     "kindness",
+     "anger",
+     "sadness"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Before eating food, we should ____ .",
+    "options": [
+     "wash our hands",
+     "run fast",
+     "sleep"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "When a friend forgets lunch, we should ____ .",
+    "options": [
+     "laugh at them",
+     "share our food",
+     "ignore them"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Sharing food makes us ____ .",
+    "options": [
+     "unhappy",
+     "friendly",
+     "rude"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. friends\n2. kindness\n3. wash our hands\n4. share our food\n5. friendly",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_07_004",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Food We Eat",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which of these can be shared?",
+    "options": [
+     "lunch box",
+     "homework marks",
+     "school bell"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We should use ____ words while sharing.",
+    "options": [
+     "polite",
+     "rude",
+     "angry"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Sharing food helps us make ____ .",
+    "options": [
+     "noise",
+     "friends",
+     "mistakes"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "We should keep our food ____ .",
+    "options": [
+     "clean",
+     "dirty",
+     "uncovered"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "When someone shares food with us, we should say ____ .",
+    "options": [
+     "Go away",
+     "Thank you",
+     "Be quiet"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. lunch box\n2. polite\n3. friends\n4. clean\n5. Thank you",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_07_005",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Food We Eat",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which food can you share with friends?",
+    "options": [
+     "fruits",
+     "stones",
+     "pencils"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Sharing teaches us to ____ .",
+    "options": [
+     "care for others",
+     "fight",
+     "shout"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "A good friend always ____ .",
+    "options": [
+     "shares",
+     "quarrels",
+     "teases"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Sharing food during lunchtime is a ____ habit.",
+    "options": [
+     "good",
+     "bad",
+     "wrong"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We feel ____ when friends share food with us.",
+    "options": [
+     "happy",
+     "angry",
+     "scared"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. fruits\n2. care for others\n3. shares\n4. good\n5. happy",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_07_006",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Food We Eat",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "img": "images/en1_l7_dosa.jpg",
+    "word": "This is a dosa"
+   },
+   {
+    "img": "images/en1_l7_chapati.jpg",
+    "word": "These are chapatis"
+   },
+   {
+    "img": "images/en1_l7_idli.jpg",
+    "word": "Idli is white in colour"
+   },
+   {
+    "img": "images/en1_l7_icecream.jpg",
+    "word": "I like ice cream"
+   },
+   {
+    "img": "images/en1_l7_healthy.jpg",
+    "word": "Eat healthy food"
+   }
+  ],
+  "q": "Match the sentences with the pictures",
+  "ans": "(1) → This is a dosa | (2) → These are chapatis | (3) → Idli is white in colour | (4) → I like ice cream | (5) → Eat healthy food",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_07_007",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Food We Eat",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Roti is round in shape.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We can eat a pen.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "MAN is a one-syllable word.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Radish is a vegetable.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We get honey from honeybees.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. False\n3. True\n4. True\n5. True",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_07_008",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Food We Eat",
+  "type": "vsa_1m",
+  "q": "Read the passage and answer: \"It is lunchtime at school. Riya and her friends sit together under a tree. They open their lunch boxes and share their food. Riya shares her idlis, and Rahul shares his fruits. Everyone eats happily and talks with their friends. They wash their hands before and after lunch. Sharing food makes them happy and helps them learn good habits.\"\n1. When does the story happen?\n2. Where do the children sit?\n3. What does Riya share?\n4. What does Rahul share?\n5. Why are the children happy?",
+  "ans": "1. At lunchtime at school.\n2. They sit together under a tree.\n3. Riya shares her idlis.\n4. Rahul shares his fruits.\n5. Because they share food and eat together with friends.",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_07_009",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Food We Eat",
+  "type": "vsa_1m",
+  "q": "Read the passage and fill in the blanks: \"It is lunchtime at school. Riya and her friends sit together under a tree. They open their lunch boxes and share their food. Riya shares her idlis, and Rahul shares his fruits. Everyone eats happily and talks with their friends. They wash their hands before and after lunch. Sharing food makes them happy and helps them learn good habits.\"\n1. It is ____ time at school.\n2. Riya shares her ____ .\n3. Rahul shares his ____ .\n4. The children sit under a ____ .\n5. Sharing food makes them ____ .",
+  "ans": "1. lunch\n2. idlis\n3. fruits\n4. tree\n5. happy",
+  "marks": 5,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_07_010",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Food We Eat",
+  "type": "vsa_1m",
+  "q": "From crop to chapati: Farmer grows wheat in the field. The wheat crop is harvested when it is ready. The grains are separated and cleaned and ground into flour (atta) at a flour mill. Water is added to the flour to make dough. The dough is rolled into chapatis and cooked on a tawa. Answer the questions",
+  "ans": "1. Wheat\n2. Flour (atta)\n3. Water\n4. On a tawa\n5. A farmer",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ",
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en1_l7_chapati_process.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "Which crop is used to make chapati?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "What is made from wheat grains?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "What is added to flour to make dough?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Where is chapati cooked?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Who grows wheat?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
+ },
+ {
+  "id": "q_1_engbi_07_011",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Food We Eat",
+  "type": "vsa_1m",
+  "q": "Arrange in the correct order: Flour, Wheat crop, Dough, Chapati\n1. ____ → ____ → ____ → ____",
+  "ans": "1. Wheat crop → Flour → Dough → Chapati",
+  "marks": 1,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_07_012",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Food We Eat",
+  "type": "vsa_1m",
+  "q": "Read the conversation and answer: \"Riya: Who cooks food for you at home? Rahul: My mother cooks food for me. Riya: What does she cook? Rahul: She cooks rice, chapati and vegetables. Riya: Do you help your mother? Rahul: Yes, I help her set the table.\"\n1. Who cooks food for Rahul?\n2. What does Rahul's mother cook?\n3. Does Rahul help his mother?",
+  "ans": "1. His mother cooks food for him.\n2. She cooks rice, chapati and vegetables.\n3. Yes, he helps her set the table.",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_07_013",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Food We Eat",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks (from the conversation)\n1. My ____ cooks food for me.\n2. She cooks ____ and chapati.\n3. We should ____ our parents.",
+  "ans": "1. mother\n2. rice\n3. help",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_07_014",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Food We Eat",
+  "type": "vsa_1m",
+  "q": "Count the syllables and write the number\n1. Cat ?\n2. Dog ?\n3. Apple ?\n4. Mango ?\n5. Pencil ?\n6. Water ?",
+  "ans": "1. 1\n2. 1\n3. 2 (ap-ple)\n4. 2 (man-go)\n5. 2 (pen-cil)\n6. 2 (wa-ter)",
+  "marks": 6,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_07_015",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Food We Eat",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which word has 1 syllable?",
+    "options": [
+     "Apple",
+     "Dog",
+     "Tiger"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Which word has 2 syllables?",
+    "options": [
+     "Sun",
+     "Ball",
+     "Mango"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "How many syllables are in \"rabbit\"?",
+    "options": [
+     "1",
+     "2",
+     "3"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "How many syllables are in \"book\"?",
+    "options": [
+     "1",
+     "2",
+     "3"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "How many syllables are in \"water\"?",
+    "options": [
+     "1",
+     "2",
+     "3"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Dog\n2. Mango\n3. 2\n4. 1\n5. 2",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_07_016",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Food We Eat",
+  "type": "sa_3m",
+  "activity": "draw",
+  "height": 45,
+  "q": "Put these words in the correct group – 1 syllable, 2 syllables, 3 syllables:\nRice, Bread, Milk, Cake, Jam, Bun, Curd, Pear, Grape, Corn, Apple, Mango, Pizza, Carrot, Cookie, Butter, Orange, Melon, Noodle, Tomato, Banana, Potato, Chapati, Papaya, Cucumber",
+  "ans": "1 syllable: Rice, Bread, Milk, Cake, Jam, Bun, Curd, Pear, Grape, Corn\n2 syllables: Apple, Mango, Pizza, Carrot, Cookie, Butter, Orange, Melon, Noodle\n3 syllables: Tomato, Banana, Potato, Chapati, Papaya, Cucumber",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_07_017",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Food We Eat",
+  "type": "vsa_1m",
+  "q": "Guess me, who am I?\n1. I am yellow and long. Monkeys like to eat me. Who am I?\n2. I am red or green. A day with me keeps the doctor away. Who am I?\n3. I am small, round, and grow in bunches. Who am I?\n4. I am juicy and orange in colour. My name is also my colour. Who am I?\n5. I am the king of fruits. I am sweet and juicy. Who am I?",
+  "ans": "1. Banana\n2. Apple\n3. Grapes\n4. Orange\n5. Mango",
+  "marks": 5,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_07_018",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Food We Eat",
+  "type": "vsa_1m",
+  "q": "Guess me, who am I?\n1. I am orange and grow under the ground. Rabbits love me. Who am I?\n2. I am round and used to make chips. Who am I?\n3. I am red and juicy. People think I am a vegetable, but I am a fruit too. Who am I?\n4. I am green and long. I am used in salads. Who am I?\n5. I look like a small tree and am green in colour. Who am I?",
+  "ans": "1. Carrot\n2. Potato\n3. Tomato\n4. Cucumber\n5. Broccoli",
+  "marks": 5,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_07_019",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "7. The Food We Eat",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 22,
+  "q": "Have you shared your food with someone? If yes, write the name of the food.",
+  "ans": "Yes, I shared chapati with my friend. (Accept any suitable answer)",
+  "marks": 2,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_08_001",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. The Four Seasons",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which season is the hottest?",
+    "options": [
+     "Winter",
+     "Summer",
+     "Rainy"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "In which season do we use an umbrella most?",
+    "options": [
+     "Summer",
+     "Winter",
+     "Rainy"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Which season is the coldest?",
+    "options": [
+     "Winter",
+     "Summer",
+     "Rainy"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We wear woollen clothes in ____ .",
+    "options": [
+     "Summer",
+     "Winter",
+     "Spring"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Which season comes after winter?",
+    "options": [
+     "Spring",
+     "Summer",
+     "Rainy"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Summer\n2. Rainy\n3. Winter\n4. Winter\n5. Spring",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_08_002",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. The Four Seasons",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Flowers bloom in ____ .",
+    "options": [
+     "Spring",
+     "Winter",
+     "Rainy"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We like to eat ice cream in ____ .",
+    "options": [
+     "Winter",
+     "Summer",
+     "Rainy"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Rain falls during the ____ season.",
+    "options": [
+     "Summer",
+     "Rainy",
+     "Spring"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Which season is known as the season of flowers?",
+    "options": [
+     "Spring",
+     "Summer",
+     "Winter"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which of these is worn in winter?",
+    "options": [
+     "Raincoat",
+     "Sweater",
+     "Cap"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Spring\n2. Summer\n3. Rainy\n4. Spring\n5. Sweater",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_08_003",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. The Four Seasons",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "In which season do we enjoy swimming the most?",
+    "options": [
+     "Summer",
+     "Winter",
+     "Rainy"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What do we carry during the rainy season?",
+    "options": [
+     "Sweater",
+     "Umbrella",
+     "Cap"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Which season has cool and pleasant weather?",
+    "options": [
+     "Spring",
+     "Summer",
+     "Rainy"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "During winter, we drink ____ to keep warm.",
+    "options": [
+     "Cold water",
+     "Hot milk",
+     "Ice juice"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Farmers are happy when it rains in the ____ season.",
+    "options": [
+     "Rainy",
+     "Winter",
+     "Summer"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Summer\n2. Umbrella\n3. Spring\n4. Hot milk\n5. Rainy",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_08_004",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. The Four Seasons",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which season comes after summer?",
+    "options": [
+     "Winter",
+     "Rainy",
+     "Spring"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What do we wear in the rainy season?",
+    "options": [
+     "Raincoat",
+     "Woollen cap",
+     "Gloves"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In which season do trees get many new leaves?",
+    "options": [
+     "Spring",
+     "Winter",
+     "Summer"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which season is best known for bright sunshine?",
+    "options": [
+     "Summer",
+     "Rainy",
+     "Winter"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which season comes after the rainy season?",
+    "options": [
+     "Summer",
+     "Winter",
+     "Spring"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Rainy\n2. Raincoat\n3. Spring\n4. Summer\n5. Winter",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_08_005",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. The Four Seasons",
+  "type": "vsa_1m",
+  "q": "Write a rhyming word\n1. Sun – ____\n2. Hot – ____\n3. Heat – ____\n4. Day – ____\n5. Rain – ____\n6. Wet – ____\n7. Cloud – ____\n8. Drop – ____",
+  "ans": "1. fun (run / bun)\n2. pot (dot / not)\n3. seat (meat / feet)\n4. play (say / may)\n5. train (pain / main)\n6. net (pet / jet)\n7. loud (proud)\n8. hop (top / stop)",
+  "marks": 8,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_08_006",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. The Four Seasons",
+  "type": "vsa_1m",
+  "q": "Write a rhyming word\n1. Cold – ____\n2. Snow – ____\n3. Cool – ____\n4. Frost – ____\n5. Flower – ____\n6. Bee – ____\n7. Bloom – ____\n8. Bright – ____",
+  "ans": "1. gold (old / hold)\n2. go (slow / show)\n3. school (pool / tool)\n4. lost (cost)\n5. power (tower)\n6. tree (see / free)\n7. room (broom)\n8. light (night / kite)",
+  "marks": 8,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_08_007",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. The Four Seasons",
+  "type": "vsa_1m",
+  "q": "Read the passage and answer: \"There are four seasons in a year. They are Summer, Rainy, Winter and Spring. In Summer, the weather is hot. We wear cotton clothes and drink cool water. In the Rainy Season, it rains a lot. We use umbrellas and raincoats to stay dry. In Winter, the weather is cold. We wear sweaters, jackets and woollen clothes to keep warm. In Spring, flowers bloom and trees get new leaves. The weather is pleasant and beautiful. All the seasons are important and make our year special.\"\n1. How many seasons are there in a year?\n2. Which season is hot?\n3. What do we use in the rainy season?\n4. What do we wear in winter?\n5. Which season is the coldest?\n6. In which season does it rain?\n7. What do we wear in summer?",
+  "ans": "1. There are four seasons in a year.\n2. Summer is hot.\n3. Umbrellas and raincoats\n4. Sweaters, jackets and woollen clothes\n5. Winter\n6. The rainy season\n7. Cotton clothes",
+  "marks": 7,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_08_008",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. The Four Seasons",
+  "type": "vsa_1m",
+  "q": "Read the passage and answer: \"There are four seasons in a year. They are Summer, Rainy, Winter and Spring. In Summer, the weather is hot. We wear cotton clothes and drink cool water. In the Rainy Season, it rains a lot. We use umbrellas and raincoats to stay dry. In Winter, the weather is cold. We wear sweaters, jackets and woollen clothes to keep warm. In Spring, flowers bloom and trees get new leaves. The weather is pleasant and beautiful. All the seasons are important and make our year special.\"\n1. What is the weather like in winter?\n2. What do we use during the rainy season?\n3. Which season is called the season of flowers?\n4. What happens to trees in spring?\n5. Why do we drink more water in summer?\n6. Why is the rainy season important?\n7. Which season do you like most? Why?",
+  "ans": "1. Cold\n2. Umbrella\n3. Spring\n4. Trees get new leaves in spring.\n5. Because the weather is hot.\n6. It gives water to plants and crops.\n7. I like summer because I like ice cream. (Accept any suitable answer)",
+  "marks": 7,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_08_009",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. The Four Seasons",
+  "type": "vsa_1m",
+  "q": "Name the season\n1. Hot season – ____\n2. Cold season – ____\n3. Season of rain – ____\n4. Season of flowers – ____",
+  "ans": "1. Summer\n2. Winter\n3. Rainy season\n4. Spring",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_08_010",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. The Four Seasons",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Summer is the hottest season.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We wear sweaters in summer.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "It rains in the rainy season.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We use umbrellas during the rainy season.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Winter is a hot season.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. False\n3. True\n4. True\n5. False",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_08_011",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. The Four Seasons",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "We wear woollen clothes in winter.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Flowers bloom in spring.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Spring is called the season of flowers.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We use raincoats in winter.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Cotton clothes are comfortable in summer.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. True\n3. True\n4. False\n5. True",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_08_012",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. The Four Seasons",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "There are four seasons in a year.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Snow falls in the rainy season.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Trees get new leaves in spring.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We drink more water in summer.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The rainy season helps plants grow.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. False\n3. True\n4. True\n5. True",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_08_013",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. The Four Seasons",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Summer is a cold season.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Winter is the coldest season.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We carry umbrellas in the rainy season.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Snow falls in winter.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Rain falls in summer every day.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. False\n2. True\n3. True\n4. True\n5. False",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_08_014",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. The Four Seasons",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "Summer",
+     "Winter",
+     "Rainy",
+     "Banana"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Umbrella",
+     "Raincoat",
+     "Boots",
+     "Sweater"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Summer",
+     "Hot",
+     "Sun",
+     "Snow"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Winter",
+     "Sweater",
+     "Jacket",
+     "Umbrella"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Rain",
+     "Cloud",
+     "Umbrella",
+     "Ice cream"
+    ],
+    "ans": 4
+   }
+  ],
+  "q": "Circle the odd one out",
+  "ans": "1. Banana\n2. Sweater\n3. Snow\n4. Umbrella\n5. Ice cream",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_08_015",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. The Four Seasons",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "Spring",
+     "Flower",
+     "Butterfly",
+     "Raincoat"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Cotton clothes",
+     "Fan",
+     "Cool drink",
+     "Woollen cap"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Rainy season",
+     "Umbrella",
+     "Raincoat",
+     "Sunglasses"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Flower",
+     "Bud",
+     "Leaf",
+     "Sweater"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Summer",
+     "Winter",
+     "Spring",
+     "Carrot"
+    ],
+    "ans": 4
+   }
+  ],
+  "q": "Circle the odd one out",
+  "ans": "1. Raincoat\n2. Woollen cap\n3. Sunglasses\n4. Sweater\n5. Carrot",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_08_016",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. The Four Seasons",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "Sweater",
+     "Jacket",
+     "Gloves",
+     "Umbrella"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Sun",
+     "Heat",
+     "Cotton clothes",
+     "Raincoat"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Flower",
+     "Butterfly",
+     "New leaves",
+     "Snow"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Rain",
+     "Cloud",
+     "Thunder",
+     "Sweater"
+    ],
+    "ans": 4
+   }
+  ],
+  "q": "Circle the odd one out",
+  "ans": "1. Umbrella\n2. Raincoat\n3. Snow\n4. Sweater",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_08_017",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. The Four Seasons",
+  "type": "la_4m",
+  "activity": "draw",
+  "height": 55,
+  "q": "Write the given words under the correct season – Summer, Rainy, Winter, Spring:\nSun, Hot, Fan, Cotton clothes, Ice cream, Mango, Thunder, Lightning, Puddle, Wet, Rainbow, Cold, Sweater, Jacket, Gloves, Snow, Fog, Blanket, Flowers, Butterfly, Bloom, New leaves, Bee, Buds",
+  "ans": "Summer: Sun, Hot, Fan, Cotton clothes, Ice cream, Mango\nRainy: Thunder, Lightning, Puddle, Wet, Rainbow\nWinter: Cold, Sweater, Jacket, Gloves, Snow, Fog, Blanket\nSpring: Flowers, Butterfly, Bloom, New leaves, Bee, Buds",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_08_018",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. The Four Seasons",
+  "type": "vsa_1m",
+  "q": "Answer the following questions\n1. What do you see in the spring season?\n2. Why do people want to dip in the pool in summer?\n3. What do the monsoon clouds bring?\n4. Name the season you like most. ?",
+  "ans": "1. Flowers, butterflies, new leaves, bees and green grass.\n2. To cool down and refresh themselves in the hot weather.\n3. Monsoon clouds bring rain.\n4. Spring (Accept any suitable answer)",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_08_019",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "8. The Four Seasons",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 50,
+  "q": "Draw the picture of an umbrella and colour it.",
+  "ans": "Drawing of an umbrella, coloured",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_09_001",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "A rainbow appears in the sky after ____ .",
+    "options": [
+     "Snow",
+     "Rain",
+     "Wind"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "How many colours are there in a rainbow?",
+    "options": [
+     "5",
+     "6",
+     "7"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "Where do we see a rainbow?",
+    "options": [
+     "In the sky",
+     "In a book",
+     "On the road"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "In which season is a rainbow commonly seen?",
+    "options": [
+     "Rainy season",
+     "Winter",
+     "Summer"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "A rainbow is shaped like a ____ .",
+    "options": [
+     "Circle",
+     "Arc (bow)",
+     "Square"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Rain\n2. 7\n3. In the sky\n4. Rainy season\n5. Arc (bow)",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_09_002",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which colour is found in a rainbow?",
+    "options": [
+     "Red",
+     "Black",
+     "Brown"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What do we need to see a rainbow?",
+    "options": [
+     "Rain and sunlight",
+     "Snow and wind",
+     "Clouds only"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Is a rainbow beautiful to look at?",
+    "options": [
+     "Yes",
+     "No",
+     "Sometimes"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which of these is NOT a rainbow colour?",
+    "options": [
+     "Violet",
+     "Green",
+     "Pink"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "When can we usually see a rainbow?",
+    "options": [
+     "After rain when the sun shines",
+     "At midnight",
+     "During heavy fog"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Red\n2. Rain and sunlight\n3. Yes\n4. Pink\n5. After rain when the sun shines",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_09_003",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "What gives us light during the day?",
+    "options": [
+     "Moon",
+     "Sun",
+     "Stars"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What shines in the sky at night?",
+    "options": [
+     "Sun",
+     "Moon",
+     "Rainbow"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Which of these gives us rain?",
+    "options": [
+     "Clouds",
+     "Trees",
+     "Hills"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What appears in the sky after rain?",
+    "options": [
+     "Rainbow",
+     "Mountain",
+     "River"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which colour is on the outer edge of the rainbow?",
+    "options": [
+     "Red",
+     "Violet",
+     "Green"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Sun\n2. Moon\n3. Clouds\n4. Rainbow\n5. Red",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_09_004",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Which of these is green?",
+    "options": [
+     "Tree",
+     "Moon",
+     "Sun"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What do plants need to grow?",
+    "options": [
+     "Water and sunlight",
+     "Toys",
+     "Books"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which of these is a landform?",
+    "options": [
+     "Hill",
+     "Cloud",
+     "Rainbow"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What do trees give us?",
+    "options": [
+     "Oxygen",
+     "Plastic",
+     "Metal"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which of these floats in the sky?",
+    "options": [
+     "Hill",
+     "Cloud",
+     "Plant"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Tree\n2. Water and sunlight\n3. Hill\n4. Oxygen\n5. Cloud",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_09_005",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Sun",
+    "word": "Gives light during the day"
+   },
+   {
+    "a": "Moon",
+    "word": "Shines at night"
+   },
+   {
+    "a": "Rainbow",
+    "word": "Seven colours"
+   },
+   {
+    "a": "Tree",
+    "word": "Gives us fruits and oxygen"
+   },
+   {
+    "a": "Cloud",
+    "word": "Brings rain"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → Gives light during the day | (2) → Shines at night | (3) → Seven colours | (4) → Gives us fruits and oxygen | (5) → Brings rain",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_09_006",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Summer",
+    "word": "Ice cream"
+   },
+   {
+    "a": "Rainy",
+    "word": "Umbrella"
+   },
+   {
+    "a": "Winter",
+    "word": "Sweater"
+   },
+   {
+    "a": "Spring",
+    "word": "Flowers"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → Ice cream | (2) → Umbrella | (3) → Sweater | (4) → Flowers",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_09_007",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Hill",
+    "word": "High land"
+   },
+   {
+    "a": "Plant",
+    "word": "Green leaves"
+   },
+   {
+    "a": "Moon",
+    "word": "Night sky"
+   },
+   {
+    "a": "Rain",
+    "word": "Water drops from clouds"
+   },
+   {
+    "a": "Greenery",
+    "word": "Many plants and trees"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → High land | (2) → Green leaves | (3) → Night sky | (4) → Water drops from clouds | (5) → Many plants and trees",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_09_008",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "Sun",
+     "Moon",
+     "Star",
+     "Table"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Tree",
+     "Plant",
+     "Flower",
+     "Pencil"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Rain",
+     "Cloud",
+     "Rainbow",
+     "Book"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Hill",
+     "Mountain",
+     "Valley",
+     "Umbrella"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Sun",
+     "Moon",
+     "Cloud",
+     "Chair"
+    ],
+    "ans": 4
+   }
+  ],
+  "q": "Circle the odd one out",
+  "ans": "1. Table\n2. Pencil\n3. Book\n4. Umbrella\n5. Chair",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_09_009",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "Rose",
+     "Lotus",
+     "Sunflower",
+     "Rainbow"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Tree",
+     "Grass",
+     "Plant",
+     "Car"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Rain",
+     "Thunder",
+     "Lightning",
+     "Sweater"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Greenery",
+     "Forest",
+     "Garden",
+     "School"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Rainbow",
+     "Rain",
+     "Cloud",
+     "Potato"
+    ],
+    "ans": 4
+   }
+  ],
+  "q": "Circle the odd one out",
+  "ans": "1. Rainbow\n2. Car\n3. Sweater\n4. School\n5. Potato",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_09_010",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "Summer",
+     "Winter",
+     "Rainy",
+     "Mango"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Umbrella",
+     "Raincoat",
+     "Gumboots",
+     "Jacket"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Sun",
+     "Heat",
+     "Ice cream",
+     "Sweater"
+    ],
+    "ans": 4
+   }
+  ],
+  "q": "Circle the odd one out",
+  "ans": "1. Mango\n2. Jacket\n3. Sweater",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_09_011",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "vsa_1m",
+  "q": "Read the passage and answer: \"Nature is beautiful and useful. The sun gives us light and heat during the day. The moon shines in the sky at night. Clouds bring rain, and after rain, we may see a colourful rainbow. Trees and plants make the environment green and fresh. They give us oxygen, fruits, flowers and shade. Hills add beauty to nature. We should love and protect nature by planting more trees and keeping our surroundings clean.\"\n1. What gives us light and heat during the day?\n2. What shines at night?\n3. What brings rain?\n4. What can we see after rain?\n5. What do trees give us?",
+  "ans": "1. The sun gives us light and heat during the day.\n2. The moon shines in the sky at night.\n3. Clouds bring rain.\n4. After rain, we may see a colourful rainbow.\n5. They give us oxygen, fruits, flowers and shade.",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_09_012",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "img": "images/en1_l9_moon.jpg",
+    "word": "Moon"
+   },
+   {
+    "img": "images/en1_l9_sun.jpg",
+    "word": "Sun"
+   },
+   {
+    "img": "images/en1_l9_rainbow.jpg",
+    "word": "Rainbow"
+   },
+   {
+    "img": "images/en1_l9_butterfly.jpg",
+    "word": "Butterfly"
+   },
+   {
+    "img": "images/en1_l9_star.jpg",
+    "word": "Star"
+   }
+  ],
+  "q": "Match the words with the pictures",
+  "ans": "(1) → Moon | (2) → Sun | (3) → Rainbow | (4) → Butterfly | (5) → Star",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_09_013",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "vsa_1m",
+  "q": "Answer the following questions (from the lesson \"Anandi's Rainbow\")\n1. What was Anandi dreaming of?\n2. Who ran out to the garden?\n3. What did Anandi see in the garden?",
+  "ans": "1. Anandi was dreaming of a rainbow.\n2. Anandi ran out to the garden.\n3. Anandi saw beautiful flowers in the garden.",
+  "marks": 3,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_09_014",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "vsa_1m",
+  "q": "Look at the picture and answer",
+  "ans": "1. Sun, clouds, sky, trees and hills.\n2. Yellow\n3. Yes\n4. Yes\n5. Three\n6. Yes\n7. A house, hills, trees, clouds, the sky and the sun.",
+  "marks": 7,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸುಲಭ",
+  "activity": "multi",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en1_l9_nature.jpg",
+    "height": 60
+   },
+   {
+    "__sub": "What do you see in nature?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "What colour is the sun?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Can you see any trees?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Do you like nature?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "How many clouds are there in this picture?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "Can you see hills?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   },
+   {
+    "__sub": "What do you see in this picture?",
+    "activity": "copy",
+    "words": [
+     ""
+    ],
+    "lines": 1
+   }
+  ]
+ },
+ {
+  "id": "q_1_engbi_09_015",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 45,
+  "q": "Draw the picture of a flower.",
+  "ans": "Drawing of a flower",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_09_016",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 45,
+  "q": "Draw the picture of the sun.",
+  "ans": "Drawing of the sun",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_09_017",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 45,
+  "q": "Draw the picture of the moon.",
+  "ans": "Drawing of the moon",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_09_018",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 45,
+  "q": "Draw the picture of stars.",
+  "ans": "Drawing of stars",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_09_019",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 50,
+  "q": "Draw the picture of a rainbow and colour it.",
+  "ans": "Drawing of a rainbow, coloured",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_09_020",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 2",
+  "chapter": "9. Anandi's Rainbow",
+  "type": "sa_2m",
+  "activity": "draw",
+  "height": 60,
+  "q": "Draw a picture of nature.",
+  "ans": "Drawing of nature (sun, hills, trees, clouds)",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸುಲಭ"
+ }
+]

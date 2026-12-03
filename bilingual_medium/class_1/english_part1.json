@@ -1,0 +1,1855 @@
+[
+ {
+  "id": "q_1_engbi_01_001",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Two Little Hands",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks\n1. We have two ____ .\n2. We clap with our ____ .\n3. We wash our ____ before eating.\n4. My hands help me ____ things.\n5. I write with my ____ .",
+  "ans": "1. hands\n2. hands\n3. hands\n4. hold\n5. hand",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_01_002",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Two Little Hands",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks\n1. We have ____ fingers on both hands.\n2. We should keep our hands ____ .\n3. We use soap and ____ to wash our hands.\n4. My ____ helps me hold a pencil.\n5. We wave ____ to our friends.",
+  "ans": "1. ten\n2. clean\n3. water\n4. hand\n5. goodbye",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_01_003",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Two Little Hands",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Hands",
+    "word": "Hold things"
+   },
+   {
+    "a": "Eyes",
+    "word": "See"
+   },
+   {
+    "a": "Ears",
+    "word": "Hear"
+   },
+   {
+    "a": "Nose",
+    "word": "Smell"
+   },
+   {
+    "a": "Legs",
+    "word": "Walk"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → Hold things | (2) → See | (3) → Hear | (4) → Smell | (5) → Walk",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_01_004",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Two Little Hands",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "We have two hands.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We should wash our hands before eating.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We clap with our feet.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Hands help us hold things.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We have ten fingers on both hands.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. True\n3. False\n4. True\n5. True",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_01_005",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Two Little Hands",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "We should keep our hands dirty.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "We use our hands to write.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We should wash our hands with soap and water.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We wave goodbye with our hands.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We should bite our nails.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. False\n2. True\n3. True\n4. True\n5. False",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_01_006",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Two Little Hands",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "Hand",
+     "Eye",
+     "Ear",
+     "Banana"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Thumb",
+     "Finger",
+     "Palm",
+     "Apple"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Soap",
+     "Water",
+     "Towel",
+     "Ball"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Clap",
+     "Hold",
+     "Write",
+     "Sleep"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Hand",
+     "Finger",
+     "Palm",
+     "Mango"
+    ],
+    "ans": 4
+   }
+  ],
+  "q": "Circle the odd one out",
+  "ans": "1. Banana\n2. Apple\n3. Ball\n4. Sleep\n5. Mango",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_01_007",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Two Little Hands",
+  "type": "vsa_1m",
+  "q": "Answer the following questions\n1. How many hands do you have?\n2. Name any four things you can do with your hands. ?",
+  "ans": "1. I have two hands.\n2. I can clap, write, hold things and wave with my hands.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_01_008",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Two Little Hands",
+  "type": "vsa_1m",
+  "activity": "draw",
+  "height": 16,
+  "q": "Why should we wash our hands before eating?",
+  "ans": "We should wash our hands before eating to remove germs and stay healthy.",
+  "marks": 1,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_01_009",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Two Little Hands",
+  "type": "vsa_1m",
+  "activity": "draw",
+  "height": 16,
+  "q": "How do you keep your hands clean?",
+  "ans": "I keep my hands clean by washing them with soap and water and trimming my nails regularly.",
+  "marks": 1,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_01_010",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Two Little Hands",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "A",
+    "word": "a"
+   },
+   {
+    "a": "B",
+    "word": "b"
+   },
+   {
+    "a": "C",
+    "word": "c"
+   },
+   {
+    "a": "D",
+    "word": "d"
+   },
+   {
+    "a": "E",
+    "word": "e"
+   },
+   {
+    "a": "F",
+    "word": "f"
+   }
+  ],
+  "q": "Match the capital letters to small letters",
+  "ans": "(1) → a | (2) → b | (3) → c | (4) → d | (5) → e | (6) → f",
+  "marks": 6,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_01_011",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Two Little Hands",
+  "type": "vsa_1m",
+  "activity": "picword",
+  "items": [
+   {
+    "img": "images/en1_l1_arm.jpg",
+    "ans": "arm ( __ rm )"
+   },
+   {
+    "img": "images/en1_l1_car.jpg",
+    "ans": "car ( __ ar )"
+   },
+   {
+    "img": "images/en1_l1_den.jpg",
+    "ans": "den ( d __ n )"
+   },
+   {
+    "img": "images/en1_l1_bag.jpg",
+    "ans": "bag ( __ ag )"
+   },
+   {
+    "img": "images/en1_l1_door.jpg",
+    "ans": "door ( __ oor )"
+   }
+  ],
+  "help": [
+   "__ rm",
+   "__ ar",
+   "d __ n",
+   "__ ag",
+   "__ oor"
+  ],
+  "q": "See the pictures and fill in the letters to complete their names",
+  "ans": "1. arm ( __ rm )\n2. car ( __ ar )\n3. den ( d __ n )\n4. bag ( __ ag )\n5. door ( __ oor )",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_01_012",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Two Little Hands",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "Ball",
+     "Balloons",
+     "Clock"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "",
+    "options": [
+     "Axe",
+     "Ear",
+     "Ant"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "",
+    "options": [
+     "Dog",
+     "Nose",
+     "Drum"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "",
+    "options": [
+     "Bee",
+     "Cat",
+     "Cap"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "",
+    "options": [
+     "Egg",
+     "Elephant",
+     "Boy"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Notice the first sound of the words in each row. Circle the odd one out",
+  "ans": "1. Clock\n2. Ear\n3. Nose\n4. Bee\n5. Boy",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_01_013",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Two Little Hands",
+  "type": "vsa_1m",
+  "q": "Complete the sentences using the words: hand, nose, eyes, mouth, ears, legs\n1. I smell with my ____ .\n2. I see with my ____ .\n3. I write with my ____ .\n4. I eat with my ____ .\n5. I walk with my ____ .\n6. I hear with my ____ .",
+  "ans": "1. nose\n2. eyes\n3. hand\n4. mouth\n5. legs\n6. ears",
+  "marks": 6,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_01_014",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Two Little Hands",
+  "type": "sa_2m",
+  "activity": "color",
+  "img": "images/en1_l1_house.jpg",
+  "height": 80,
+  "q": "Join the dots and colour the picture.",
+  "ans": "Join the dots to make a house and colour it.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_01_015",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "1. Two Little Hands",
+  "type": "sa_2m",
+  "activity": "color",
+  "img": "images/en1_l1_apple.jpg",
+  "height": 80,
+  "q": "Join the dots and colour the picture.",
+  "ans": "Join the dots to make an apple and colour it.",
+  "marks": 2,
+  "obj": "ಪ್ರಶಂಸೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_02_001",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Greetings",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "What do you say when you meet your teacher in the morning?",
+    "options": [
+     "Good morning",
+     "Good night",
+     "Goodbye"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What do you say before going to bed?",
+    "options": [
+     "Good afternoon",
+     "Good night",
+     "Hello"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Which word is used to greet a friend casually?",
+    "options": [
+     "Hello",
+     "Sorry",
+     "Please"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What do you say when someone helps you?",
+    "options": [
+     "Thank you",
+     "Goodbye",
+     "Sorry"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What do you say when you make a mistake?",
+    "options": [
+     "Sorry",
+     "Good morning",
+     "Hello"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Good morning\n2. Good night\n3. Hello\n4. Thank you\n5. Sorry",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_02_002",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Greetings",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "What do you say when leaving school to go home?",
+    "options": [
+     "Goodbye",
+     "Good morning",
+     "Please"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which greeting is used at 2:00 PM?",
+    "options": [
+     "Good afternoon",
+     "Good night",
+     "Good morning"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which of these is a polite magic word?",
+    "options": [
+     "Please",
+     "Shout",
+     "Push"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What do you say when someone says \"Thank you\"?",
+    "options": [
+     "Welcome",
+     "Sorry",
+     "Goodbye"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which word shows good manners?",
+    "options": [
+     "Kind",
+     "Fight",
+     "Throw"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Goodbye\n2. Good afternoon\n3. Please\n4. Welcome\n5. Kind",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_02_003",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Greetings",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks using the word box: morning, night, thank, sorry, goodbye, afternoon, evening, please, hello, welcome\n1. We say Good ____ in the morning.\n2. We say Good ____ before sleeping.\n3. We say ____ you when someone helps us.\n4. We say ____ when we make a mistake.\n5. We say ____ when we leave for home.",
+  "ans": "1. morning\n2. night\n3. thank\n4. sorry\n5. goodbye",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_02_004",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Greetings",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks using the word box: morning, night, thank, sorry, goodbye, afternoon, evening, please, hello, welcome\n1. We say Good ____ in the middle of the day.\n2. We say Good ____ when the sun sets.\n3. We use the word ____ to ask for help politely.\n4. We say ____ when we meet our friends.\n5. We say you're ____ after someone thanks us.",
+  "ans": "1. afternoon\n2. evening\n3. please\n4. hello\n5. welcome",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_02_005",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Greetings",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "img": "images/en1_l2_gn.jpg",
+    "word": "Good night"
+   },
+   {
+    "img": "images/en1_l2_ty.jpg",
+    "word": "Thank you"
+   },
+   {
+    "img": "images/en1_l2_gm.jpg",
+    "word": "Good morning"
+   },
+   {
+    "img": "images/en1_l2_gb.jpg",
+    "word": "Goodbye"
+   },
+   {
+    "img": "images/en1_l2_sorry.jpg",
+    "word": "Sorry"
+   }
+  ],
+  "q": "Match the words with the correct pictures",
+  "ans": "(1) → Good night | (2) → Thank you | (3) → Good morning | (4) → Goodbye | (5) → Sorry",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_02_006",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Greetings",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "We say \"Good morning\" in the morning.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We say \"Good night\" when we wake up.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "We say \"Thank you\" when someone helps us.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We say \"Sorry\" after making a mistake.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We say \"Goodbye\" when leaving.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. False\n3. True\n4. True\n5. True",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_02_007",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Greetings",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "\"Please\" is a polite word.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We say \"Good afternoon\" at night.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "We should greet our teachers politely.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We should use kind words with everyone.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "We say \"Hello\" only at night.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. False\n3. True\n4. True\n5. False",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_02_008",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Greetings",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "Good morning",
+     "Good afternoon",
+     "Pencil",
+     "Good evening"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "",
+    "options": [
+     "Thank you",
+     "Sorry",
+     "Please",
+     "Ball"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Hello",
+     "Hi",
+     "Book",
+     "Good morning"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "",
+    "options": [
+     "Good night",
+     "Goodbye",
+     "Table",
+     "Hello"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "",
+    "options": [
+     "Please",
+     "Welcome",
+     "Thank you",
+     "Chair"
+    ],
+    "ans": 4
+   }
+  ],
+  "q": "Circle the odd one out",
+  "ans": "1. Pencil\n2. Ball\n3. Book\n4. Table\n5. Chair",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_02_009",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Greetings",
+  "type": "vsa_1m",
+  "q": "Answer in a word or phrase (Word box: Good morning, Good afternoon, Good evening, Good night, Thank you)\n1. What do you say in the morning?\n2. When do you say 'Good afternoon'?\n3. What do you say when you meet someone in the evening?\n4. What do you say before you go to bed?\n5. What do you say when someone helps you?",
+  "ans": "1. Good morning\n2. In the afternoon\n3. Good evening\n4. Good night\n5. Thank you",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_02_010",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Greetings",
+  "type": "sa_3m",
+  "activity": "multi",
+  "q": "Look at the picture and write three action words from the picture.",
+  "ans": "flying, running, riding, playing, swinging (any three)",
+  "marks": 3,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಸಾಧಾರಣ",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en1_l2_park.jpg",
+    "height": 75
+   },
+   {
+    "__sub": "",
+    "activity": "draw",
+    "height": 30
+   }
+  ]
+ },
+ {
+  "id": "q_1_engbi_02_011",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "2. Greetings",
+  "type": "la_4m",
+  "activity": "multi",
+  "q": "Look at the picture of a bathroom. Label the things in it using: tap, towel, shower, mirror, toothbrush",
+  "ans": "shower, towel, mirror, tap, toothbrush (written in the correct boxes)",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en1_l2_bath.jpg",
+    "height": 85
+   }
+  ]
+ },
+ {
+  "id": "q_1_engbi_03_001",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Picture Time",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "bird",
+    "word": "fly"
+   },
+   {
+    "a": "tree",
+    "word": "gives shade"
+   },
+   {
+    "a": "ball",
+    "word": "bounce"
+   },
+   {
+    "a": "bench",
+    "word": "sit"
+   },
+   {
+    "a": "children",
+    "word": "play"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → fly | (2) → gives shade | (3) → bounce | (4) → sit | (5) → play",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_03_002",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Picture Time",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "Tree",
+     "Flower",
+     "Bench",
+     "Television"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Ball",
+     "Bat",
+     "Kite",
+     "Table"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Boy",
+     "Girl",
+     "Teacher",
+     "Car"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Bird",
+     "Butterfly",
+     "Bee",
+     "Bus"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Park",
+     "Garden",
+     "Playground",
+     "Kitchen"
+    ],
+    "ans": 4
+   }
+  ],
+  "q": "Circle the odd one out",
+  "ans": "1. Television\n2. Table\n3. Car\n4. Bus\n5. Kitchen",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_03_003",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Picture Time",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "img": "images/en1_l3_lion.jpg",
+    "word": "lion"
+   },
+   {
+    "img": "images/en1_l3_monkey.jpg",
+    "word": "monkey"
+   },
+   {
+    "img": "images/en1_l3_tiger.jpg",
+    "word": "tiger"
+   },
+   {
+    "img": "images/en1_l3_snake.jpg",
+    "word": "snake"
+   },
+   {
+    "img": "images/en1_l3_hen.jpg",
+    "word": "hen"
+   },
+   {
+    "img": "images/en1_l3_deer.jpg",
+    "word": "deer"
+   }
+  ],
+  "q": "Match the pictures with their names",
+  "ans": "(1) → lion | (2) → monkey | (3) → tiger | (4) → snake | (5) → hen | (6) → deer",
+  "marks": 6,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_03_004",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Picture Time",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "one",
+     "bun",
+     "sun",
+     "bat"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "two",
+     "who",
+     "shoe",
+     "bag"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "three",
+     "ball",
+     "tree",
+     "free"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "",
+    "options": [
+     "four",
+     "door",
+     "pin",
+     "more"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Circle the word that does not rhyme",
+  "ans": "1. bat\n2. bag\n3. ball\n4. pin",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_03_005",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Picture Time",
+  "type": "sa_2m",
+  "activity": "color",
+  "img": "images/en1_l3_dots.jpg",
+  "height": 80,
+  "q": "Join the dots and colour the animal.",
+  "ans": "Join the dots 1 to 10 in order to make the animal and colour it.",
+  "marks": 2,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_03_006",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Picture Time",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Lion is a ____ animal.",
+    "options": [
+     "wild",
+     "domestic",
+     "small"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Crow is ____ in colour.",
+    "options": [
+     "red",
+     "black",
+     "white"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The deer lives in ____ .",
+    "options": [
+     "home",
+     "forest",
+     "tree"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Fish lives in ____ .",
+    "options": [
+     "water",
+     "air",
+     "land"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct word and fill in the blank",
+  "ans": "1. wild\n2. black\n3. forest\n4. water",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_03_007",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "3. Picture Time",
+  "type": "vsa_1m",
+  "q": "Describe the lion. Use the clues: big, four, forest\n1. Lion is a ____ animal.\n2. He lives in a ____ .\n3. He has ____ legs.",
+  "ans": "1. big\n2. forest\n3. four",
+  "marks": 3,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_04_001",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. The Cap-Seller and the Monkeys",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "Who was selling caps?",
+    "options": [
+     "Farmer",
+     "Cap-seller",
+     "Doctor",
+     "Teacher"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What did the cap-seller carry?",
+    "options": [
+     "Fruits",
+     "Caps",
+     "Books",
+     "Toys"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Where did the cap-seller rest?",
+    "options": [
+     "Under a tree",
+     "At home",
+     "In a shop",
+     "In a school"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Who lived in the tree?",
+    "options": [
+     "Birds",
+     "Monkeys",
+     "Cats",
+     "Dogs"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What did the monkeys take?",
+    "options": [
+     "Fruits",
+     "Caps",
+     "Books",
+     "Toys"
+    ],
+    "ans": 2
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Cap-seller\n2. Caps\n3. Under a tree\n4. Monkeys\n5. Caps",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_04_002",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. The Cap-Seller and the Monkeys",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "What was the cap-seller doing under the tree?",
+    "options": [
+     "Sleeping",
+     "Singing",
+     "Reading",
+     "Running"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Where were the caps after the cap-seller woke up?",
+    "options": [
+     "On the road",
+     "On the monkeys' heads",
+     "In the basket",
+     "In the shop"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "What did the monkeys copy?",
+    "options": [
+     "The cap-seller's actions",
+     "The birds",
+     "The children",
+     "The farmer"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What did the cap-seller throw on the ground?",
+    "options": [
+     "Basket",
+     "Stick",
+     "His cap",
+     "Bag"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "What did the monkeys do after seeing the cap-seller?",
+    "options": [
+     "Ran away",
+     "Slept",
+     "Threw their caps down",
+     "Climbed another tree"
+    ],
+    "ans": 3
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Sleeping\n2. On the monkeys' heads\n3. The cap-seller's actions\n4. His cap\n5. Threw their caps down",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_04_003",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. The Cap-Seller and the Monkeys",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "What did the cap-seller collect?",
+    "options": [
+     "Fruits",
+     "Caps",
+     "Toys",
+     "Books"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "How did the cap-seller feel after getting the caps back?",
+    "options": [
+     "Happy",
+     "Sad",
+     "Angry",
+     "Sleepy"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "Which animal is in the story?",
+    "options": [
+     "Cow",
+     "Monkey",
+     "Elephant",
+     "Horse"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "Where were the monkeys sitting?",
+    "options": [
+     "On the tree",
+     "In the river",
+     "On the road",
+     "In the house"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "What is the moral of the story?",
+    "options": [
+     "Be clever",
+     "Be lazy",
+     "Be noisy",
+     "Be careless"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Choose the correct answer and circle it",
+  "ans": "1. Caps\n2. Happy\n3. Monkey\n4. On the tree\n5. Be clever",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_04_004",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. The Cap-Seller and the Monkeys",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks\n1. The cap-seller sold ____ .\n2. He carried the caps on his ____ .\n3. The cap-seller rested under a ____ .\n4. The ____ took all the caps.\n5. The monkeys sat on the ____ .",
+  "ans": "1. caps\n2. head\n3. tree\n4. monkeys\n5. tree",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_04_005",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. The Cap-Seller and the Monkeys",
+  "type": "vsa_1m",
+  "q": "Fill in the blanks\n1. The cap-seller was ____ under the tree.\n2. The monkeys copied the ____ .\n3. The cap-seller threw his ____ on the ground.\n4. The monkeys also threw their ____ down.\n5. The cap-seller collected all the ____ .",
+  "ans": "1. sleeping\n2. cap-seller\n3. cap\n4. caps\n5. caps",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_04_006",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. The Cap-Seller and the Monkeys",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Cap-seller",
+    "word": "Sold caps"
+   },
+   {
+    "a": "Monkeys",
+    "word": "Wore the caps"
+   },
+   {
+    "a": "Tree",
+    "word": "Slept under it"
+   },
+   {
+    "a": "Caps",
+    "word": "On the tree"
+   },
+   {
+    "a": "Ground",
+    "word": "Caps were thrown here"
+   }
+  ],
+  "q": "Match the following",
+  "ans": "(1) → Sold caps | (2) → Wore the caps | (3) → Slept under it | (4) → On the tree | (5) → Caps were thrown here",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_04_007",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. The Cap-Seller and the Monkeys",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The cap-seller sold caps.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The cap-seller rested under a tree.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The monkeys took the caps.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The cap-seller slept in his house.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The monkeys wore the caps.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. True\n2. True\n3. True\n4. False\n5. True",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_04_008",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. The Cap-Seller and the Monkeys",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "The cap-seller cried and went home without the caps.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "The monkeys copied the cap-seller.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The cap-seller threw his cap on the ground.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The monkeys threw their caps down.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   },
+   {
+    "q": "The cap-seller got all his caps back.",
+    "options": [
+     "True",
+     "False"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Write True or False",
+  "ans": "1. False\n2. True\n3. True\n4. True\n5. True",
+  "marks": 5,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_04_009",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. The Cap-Seller and the Monkeys",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "Cap",
+     "Hat",
+     "Monkey",
+     "Turban"
+    ],
+    "ans": 3
+   },
+   {
+    "q": "",
+    "options": [
+     "Tree",
+     "Branch",
+     "Leaf",
+     "Pencil"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Sleep",
+     "Rest",
+     "Nap",
+     "Run"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Monkey",
+     "Cat",
+     "Dog",
+     "Mango"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "Cap",
+     "Basket",
+     "Tree",
+     "Book"
+    ],
+    "ans": 4
+   }
+  ],
+  "q": "Circle the odd one out",
+  "ans": "1. Monkey\n2. Pencil\n3. Run\n4. Mango\n5. Book",
+  "marks": 5,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_04_010",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. The Cap-Seller and the Monkeys",
+  "type": "vsa_1m",
+  "q": "Answer the following questions\n1. Who was the main character in the story?\n2. Why did the cap-seller rest under the tree?\n3. What did the monkeys do while the cap-seller was sleeping?\n4. How did the cap-seller get his caps back?\n5. What lesson do you learn from this story?",
+  "ans": "1. The cap-seller was the main character.\n2. He was tired, so he rested under a tree.\n3. The monkeys took the caps and wore them.\n4. He threw his cap on the ground. The monkeys copied him and threw their caps down.\n5. We should stay calm, think wisely and solve problems cleverly.",
+  "marks": 5,
+  "obj": "ಅಭಿವ್ಯಕ್ತಿ",
+  "diff": "ಕಠಿಣ"
+ },
+ {
+  "id": "q_1_engbi_04_011",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. The Cap-Seller and the Monkeys",
+  "type": "match",
+  "activity": "picmatch",
+  "pairs": [
+   {
+    "a": "Cap",
+    "word": "Map"
+   },
+   {
+    "a": "Monkey",
+    "word": "Donkey"
+   },
+   {
+    "a": "Bat",
+    "word": "Mat"
+   },
+   {
+    "a": "Pen",
+    "word": "Hen"
+   }
+  ],
+  "q": "Match the rhyming words",
+  "ans": "(1) → Map | (2) → Donkey | (3) → Mat | (4) → Hen",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_04_012",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. The Cap-Seller and the Monkeys",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "C – ",
+    "options": [
+     "Car",
+     "Tap",
+     "Can",
+     "Cat"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "M – ",
+    "options": [
+     "Man",
+     "Mango",
+     "Mat",
+     "Rat"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "R – ",
+    "options": [
+     "Ring",
+     "Sing",
+     "Rose",
+     "Rug"
+    ],
+    "ans": 2
+   },
+   {
+    "q": "B – ",
+    "options": [
+     "Pan",
+     "Banana",
+     "Bat",
+     "Ball"
+    ],
+    "ans": 1
+   }
+  ],
+  "q": "Circle the words that start with the same sound as the letter (circle the odd one out)",
+  "ans": "1. Tap\n2. Rat\n3. Sing\n4. Pan",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ },
+ {
+  "id": "q_1_engbi_04_013",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. The Cap-Seller and the Monkeys",
+  "type": "la_4m",
+  "activity": "multi",
+  "q": "Look at the pictures of the thirsty crow story. Write numbers 1 to 4 in the boxes in the correct order of the story.",
+  "ans": "Top left – 4, Top right – 3, Bottom left – 1, Bottom right – 2",
+  "marks": 4,
+  "obj": "ತಿಳುವಳಿಕೆ",
+  "diff": "ಸುಲಭ",
+  "parts": [
+   {
+    "__sub": "Look at the picture",
+    "activity": "color",
+    "img": "images/en1_l4_crow.jpg",
+    "height": 110
+   }
+  ]
+ },
+ {
+  "id": "q_1_engbi_04_014",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. The Cap-Seller and the Monkeys",
+  "type": "vsa_1m",
+  "activity": "circle",
+  "rows": [
+   {
+    "q": "",
+    "options": [
+     "T",
+     "T",
+     "T",
+     "F"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "B",
+     "B",
+     "B",
+     "D"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "M",
+     "M",
+     "M",
+     "W"
+    ],
+    "ans": 4
+   },
+   {
+    "q": "",
+    "options": [
+     "J",
+     "J",
+     "J",
+     "L"
+    ],
+    "ans": 4
+   }
+  ],
+  "q": "Circle the odd letter",
+  "ans": "1. F\n2. D\n3. W\n4. L",
+  "marks": 4,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸುಲಭ"
+ },
+ {
+  "id": "q_1_engbi_04_015",
+  "grade": "1",
+  "subject": "English",
+  "medium": "bilingual_medium",
+  "part": "ಭಾಗ 1",
+  "chapter": "4. The Cap-Seller and the Monkeys",
+  "type": "vsa_1m",
+  "q": "Write the number of syllables in each word (Example: Monkey = Mon-key = 2)\n1. Seller ?\n2. Basket ?",
+  "ans": "1. Sel-ler = 2\n2. Bas-ket = 2",
+  "marks": 2,
+  "obj": "ಜ್ಞಾನ",
+  "diff": "ಸಾಧಾರಣ"
+ }
+]
