@@ -13,7 +13,7 @@
   "c": "9 cm²",
   "d": "12 cm²",
   "ans": "(B) 8 cm",
-  "img": "images/mat6_c06_q01.jpg",
+  "img": "images/en6/mat6_c06_q01.jpg",
   "marks": 1,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸುಲಭ"
@@ -50,7 +50,7 @@
   "c": "6 cm",
   "d": "5 cm",
   "ans": "(A) 3 cm",
-  "img": "images/mat6_c06_q04.jpg",
+  "img": "images/en6/mat6_c06_q04.jpg",
   "marks": 1,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸುಲಭ"
@@ -69,7 +69,7 @@
   "c": "Both are equal",
   "d": "Cannot be found",
   "ans": "(B) Fig. 2 (5 cm × 4 cm)",
-  "img": "images/mat6_c06_q06.jpg",
+  "img": "images/en6/mat6_c06_q06.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -88,7 +88,7 @@
   "c": "8 cm²",
   "d": "12 cm²",
   "ans": "(A) 10 cm²",
-  "img": "images/mat6_c06_q07.jpg",
+  "img": "images/en6/mat6_c06_q07.jpg",
   "marks": 1,
   "obj": "ಅನ್ವಯ",
   "diff": "ಸಾಧಾರಣ"
@@ -401,7 +401,7 @@
   "type": "sa_3m",
   "q": "Find the area of the shaded region in the given figure (outer square of side 5 cm, two unshaded squares of side 2 cm).",
   "ans": "Area of outer square = 5 × 5 = 25 cm²\nArea of two small squares = 2 × 2 + 2 × 2 = 8 cm²\nShaded area = 25 − 8 = 17 cm²",
-  "img": "images/mat6_c06_q28.jpg",
+  "img": "images/en6/mat6_c06_q28.jpg",
   "marks": 3,
   "obj": "ಅನ್ವಯ",
   "diff": "ಕಠಿಣ"
@@ -604,7 +604,7 @@
   "c": "5/16",
   "d": "10/16",
   "ans": "(D) 10/16",
-  "img": "images/mat6_c07_q05.jpg",
+  "img": "images/en6/mat6_c07_q05.jpg",
   "marks": 1,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸುಲಭ"
@@ -675,7 +675,7 @@
   "type": "true_false",
   "q": "Is the fraction statement shown in the picture correct? Write True or False.",
   "ans": "True",
-  "img": "images/mat6_c07_q10.jpg",
+  "img": "images/en6/mat6_c07_q10.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸಾಧಾರಣ"
@@ -690,7 +690,7 @@
   "type": "true_false",
   "q": "Is the fraction statement shown in the picture correct? Write True or False.",
   "ans": "False",
-  "img": "images/mat6_c07_q11.jpg",
+  "img": "images/en6/mat6_c07_q11.jpg",
   "marks": 1,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸುಲಭ"
@@ -705,7 +705,7 @@
   "type": "true_false",
   "q": "Is the fraction statement shown in the picture correct? Write True or False.",
   "ans": "True",
-  "img": "images/mat6_c07_q12.jpg",
+  "img": "images/en6/mat6_c07_q12.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸಾಧಾರಣ"
@@ -790,7 +790,7 @@
   "type": "vsa_1m",
   "q": "Shade 1/4 of the given figure.",
   "ans": "Shade any 1 of the 4 equal small triangles.",
-  "img": "images/mat6_c07_q18.jpg",
+  "img": "images/en6/mat6_c07_q18.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -805,7 +805,7 @@
   "type": "vsa_1m",
   "q": "Shade 3/4 of the given figure.",
   "ans": "Shade any 3 of the 4 equal parts of the circle.",
-  "img": "images/mat6_c07_q20.jpg",
+  "img": "images/en6/mat6_c07_q20.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -820,7 +820,7 @@
   "type": "vsa_1m",
   "q": "Shade 4/9 of the given figure.",
   "ans": "Shade any 4 of the 9 equal squares.",
-  "img": "images/mat6_c07_q21.jpg",
+  "img": "images/en6/mat6_c07_q21.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -1101,7 +1101,7 @@
   "type": "sa_2m",
   "q": "The distance between 0 and 1 is divided into two equal parts, each of length 1/2. The blue line is 1/2 unit long. What fraction gives the length of the black line?",
   "ans": "3/2 units (1 1/2)",
-  "img": "images/mat6_c07_q41.jpg",
+  "img": "images/en6/mat6_c07_q41.jpg",
   "marks": 2,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸಾಧಾರಣ"
@@ -1270,7 +1270,7 @@
   "type": "la_4m",
   "q": "Three pizzas are shared equally by four children. Show the division in the picture and write a\nfraction for how much each child gets. Also, write the corresponding division facts, addition facts\nand multiplication facts.",
   "ans": "Each child gets 3/4 of a pizza.\nDivision fact: 3 ÷ 4 = 3/4\nAddition fact: 1/4 + 1/4 + 1/4 = 3/4\nMultiplication fact: 3 × 1/4 = 3/4",
-  "img": "images/mat6_c07_q53.jpg",
+  "img": "images/en6/mat6_c07_q53.jpg",
   "marks": 4,
   "obj": "ಅನ್ವಯ",
   "diff": "ಕಠಿಣ"
@@ -1903,7 +1903,7 @@
   "c": "a, b, c and d",
   "d": "b and c",
   "ans": "(D) b and c",
-  "img": "images/mat6_c09_q04.jpg",
+  "img": "images/en6/mat6_c09_q04.jpg",
   "marks": 1,
   "obj": "ಕೌಶಲ",
   "diff": "ಸಾಧಾರಣ"
@@ -2480,7 +2480,7 @@
   "type": "sa_2m",
   "q": "Write the number of lines of symmetry of the letters: a) I b) M",
   "ans": "a) I – 2\nb) M – 1",
-  "img": "images/mat6_c09_q53.jpg",
+  "img": "images/en6/mat6_c09_q53.jpg",
   "marks": 2,
   "obj": "ಅನ್ವಯ",
   "diff": "ಸುಲಭ"
@@ -2523,7 +2523,7 @@
   "type": "sa_2m",
   "q": "Write the angle of symmetry for the following figures.",
   "ans": "a) 90°\nb) 180°",
-  "img": "images/mat6_c09_q57.jpg",
+  "img": "images/en6/mat6_c09_q57.jpg",
   "marks": 2,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಕಠಿಣ"
@@ -2566,7 +2566,7 @@
   "type": "sa_2m",
   "q": "Write the number of lines of symmetry and order of rotation of the following figures",
   "ans": "1) Regular octagon – 8 lines of symmetry, order of rotation 8\n2) Square with curved corners – 4 lines of symmetry, order of rotation 4",
-  "img": "images/mat6_c09_q60.jpg",
+  "img": "images/en6/mat6_c09_q60.jpg",
   "marks": 2,
   "obj": "ಕೌಶಲ",
   "diff": "ಸಾಧಾರಣ"
@@ -2651,7 +2651,7 @@
   "type": "la_4m",
   "q": "According to the figure,\ni. The number of lines of symmetry\nii. Angle of rotational symmetry.\niii. Order of rotational symmetry.",
   "ans": "i. 6 lines of symmetry\nii. 60°\niii. Order 6",
-  "img": "images/mat6_c09_q67.jpg",
+  "img": "images/en6/mat6_c09_q67.jpg",
   "marks": 4,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸಾಧಾರಣ"
@@ -2666,7 +2666,7 @@
   "type": "la_4m",
   "q": "Write the angle of rotational symmetry of the figure.",
   "ans": "a) Square – 90°\nb) Equilateral triangle – 120°\nc) Right-angled (scalene) triangle – 360° (no rotational symmetry)\nd) Plus (cross) shape – 90°",
-  "img": "images/mat6_c09_q68.jpg",
+  "img": "images/en6/mat6_c09_q68.jpg",
   "marks": 4,
   "obj": "ಅನ್ವಯ",
   "diff": "ಕಠಿಣ"
@@ -2695,7 +2695,7 @@
   "type": "la_4m",
   "q": "Draw all possible lines of symmetry for the square and the rectangle shown.",
   "ans": "Square – 4 lines (2 diagonals and 2 joining midpoints of opposite sides)\nRectangle – 2 lines (joining midpoints of opposite sides)",
-  "img": "images/mat6_c09_q70.jpg",
+  "img": "images/en6/mat6_c09_q70.jpg",
   "marks": 4,
   "obj": "ಅನ್ವಯ",
   "diff": "ಸುಲಭ"
@@ -2710,7 +2710,7 @@
   "type": "la_4m",
   "q": "Write the number of lines of symmetry for the following letters.",
   "ans": "a) A – 1\nb) U – 1\nc) P – 0\nd) O – 2",
-  "img": "images/mat6_c09_q71.jpg",
+  "img": "images/en6/mat6_c09_q71.jpg",
   "marks": 4,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸಾಧಾರಣ"
@@ -2725,7 +2725,7 @@
   "type": "la_4m",
   "q": "Draw the lines of symmetry for the following figures.",
   "ans": "Regular hexagon – 6 lines of symmetry\nSix-pointed star – 6 lines of symmetry",
-  "img": "images/mat6_c09_q72.jpg",
+  "img": "images/en6/mat6_c09_q72.jpg",
   "marks": 4,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸಾಧಾರಣ"

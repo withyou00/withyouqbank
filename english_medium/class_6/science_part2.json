@@ -229,7 +229,7 @@
   "c": "Student 3",
   "d": "Student 4",
   "ans": "(B) Student 2",
-  "img": "images/sci6_c07_students.jpg",
+  "img": "images/en6/sci6_c07_students.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -248,7 +248,7 @@
   "c": "26.5℃",
   "d": "25.3℃",
   "ans": "(B) 27.5℃",
-  "img": "images/sci6_c07_thermo.jpg",
+  "img": "images/en6/sci6_c07_thermo.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಕಠಿಣ"
@@ -3181,7 +3181,7 @@
   "type": "sa_3m",
   "q": "A plant is given all suitable conditions for growth, but the pot is kept lying along the ground (see figure). Draw what you expect to see in the shoot and the root after one week. Give reasons.",
   "ans": "The shoot will bend and grow upwards (towards light) and the root will bend and grow downwards (into the soil).\nReason: shoots grow towards light and roots grow towards gravity/downwards.",
-  "img": "images/sci6_c10_pot.jpg",
+  "img": "images/en6/sci6_c10_pot.jpg",
   "marks": 3,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸಾಧಾರಣ"
@@ -3196,7 +3196,7 @@
   "type": "sa_3m",
   "q": "Tara and Vijay set up the experiment shown in the figure. What do you think they want to find out? How will they know if they are correct?",
   "ans": "They want to find out whether the direction of the root and shoot depends on how the seed is placed. If, in every pot, the shoot finally grows upwards and the root grows downwards whatever the position of the seed, they will know that roots always grow downwards and shoots upwards.",
-  "img": "images/sci6_c10_setup.jpg",
+  "img": "images/en6/sci6_c10_setup.jpg",
   "marks": 3,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸಾಧಾರಣ"
@@ -4877,7 +4877,7 @@
   "type": "sa_3m",
   "q": "Observe the picture and answer:\ni) Name the constellations represented by the letters A and B.\nii) Which star is represented by the letter C?\niii) What is its importance?",
   "ans": "i) A – Big Dipper (Ursa Major / Saptarishi); B – Little Dipper (Ursa Minor)\nii) C – Pole Star (Polaris / North Star)\niii) It appears fixed in the northern sky, so it helps to find the north direction in the northern hemisphere.",
-  "img": "images/sci6_c12_dippers.jpg",
+  "img": "images/en6/sci6_c12_dippers.jpg",
   "marks": 3,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಕಠಿಣ"
@@ -4976,7 +4976,7 @@
   "type": "sa_3m",
   "q": "A part of the starry night sky is shown in the figure. Identify the star patterns, draw lines to connect the stars of the Big Dipper and the Little Dipper and name them. Identify the North Star and write its name.",
   "ans": "Join the seven bright stars forming a ladle/bowl-with-handle shape – Big Dipper (Saptarishi); join the smaller ladle-shaped group – Little Dipper; the bright star at the end of the handle of the Little Dipper is the Pole Star (Polaris).",
-  "img": "images/sci6_c12_sky1.jpg",
+  "img": "images/en6/sci6_c12_sky1.jpg",
   "marks": 3,
   "obj": "ಕೌಶಲ",
   "diff": "ಸಾಧಾರಣ"
@@ -4991,7 +4991,7 @@
   "type": "sa_3m",
   "q": "A part of the night sky is shown in the picture. Draw lines to connect the stars of Orion and identify the star Sirius by writing its name.",
   "ans": "Join the four bright corner stars and the three stars in a row in the middle (Orion’s belt) to form Orion (a hunter shape). Extend the line of the belt stars towards the lower left – the brightest star there is Sirius.",
-  "img": "images/sci6_c12_orion.jpg",
+  "img": "images/en6/sci6_c12_orion.jpg",
   "marks": 3,
   "obj": "ಕೌಶಲ",
   "diff": "ಕಠಿಣ"
@@ -5034,7 +5034,7 @@
   "type": "la_4m",
   "q": "A diagram of the solar system created by an artist is provided. Is the arrangement of the planets correct?\nIf not, write the correct order in the box provided.",
   "ans": "No, the arrangement is not correct. The correct order from the Sun is: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
-  "img": "images/sci6_c12_solar.jpg",
+  "img": "images/en6/sci6_c12_solar.jpg",
   "marks": 4,
   "obj": "ಅನ್ವಯ",
   "diff": "ಸಾಧಾರಣ"

@@ -121,7 +121,7 @@
   "c": "C",
   "d": "D",
   "ans": "(D) D",
-  "img": "images/mat6_c01_q07.jpg",
+  "img": "images/en6/mat6_c01_q07.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -158,7 +158,7 @@
   "c": "C",
   "d": "D",
   "ans": "(B) B",
-  "img": "images/mat6_c01_q11.jpg",
+  "img": "images/en6/mat6_c01_q11.jpg",
   "marks": 1,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸಾಧಾರಣ"
@@ -177,7 +177,7 @@
   "c": "C",
   "d": "D",
   "ans": "(C) C",
-  "img": "images/mat6_c01_q12.jpg",
+  "img": "images/en6/mat6_c01_q12.jpg",
   "marks": 1,
   "obj": "ಕೌಶಲ",
   "diff": "ಸಾಧಾರಣ"
@@ -214,7 +214,7 @@
   "c": "C",
   "d": "D",
   "ans": "(B) B",
-  "img": "images/mat6_c01_q14.jpg",
+  "img": "images/en6/mat6_c01_q14.jpg",
   "marks": 1,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸಾಧಾರಣ"
@@ -755,7 +755,7 @@
   "type": "sa_2m",
   "q": "Draw the next shape of the sequence shown.",
   "ans": "A triangle with the circle-and-stick shape turned once more (like the letter “d”) – the shape rotates each time: p → b → q → d.",
-  "img": "images/mat6_c01_q54.jpg",
+  "img": "images/en6/mat6_c01_q54.jpg",
   "marks": 2,
   "obj": "ಕೌಶಲ",
   "diff": "ಕಠಿಣ"
@@ -998,7 +998,7 @@
   "c": "C",
   "d": "D",
   "ans": "(C) C",
-  "img": "images/mat6_c02_q01.jpg",
+  "img": "images/en6/mat6_c02_q01.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -1035,7 +1035,7 @@
   "c": "C",
   "d": "D",
   "ans": "(A) A",
-  "img": "images/mat6_c02_q03.jpg",
+  "img": "images/en6/mat6_c02_q03.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -1054,7 +1054,7 @@
   "c": "3",
   "d": "4",
   "ans": "(D) 4",
-  "img": "images/mat6_c02_q04.jpg",
+  "img": "images/en6/mat6_c02_q04.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -1163,7 +1163,7 @@
   "c": "Obtuse angle",
   "d": "Complete angle",
   "ans": "(B) Reflex angle",
-  "img": "images/mat6_c02_q10.jpg",
+  "img": "images/en6/mat6_c02_q10.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸಾಧಾರಣ"
@@ -1364,7 +1364,7 @@
   "type": "true_false",
   "q": "In the given figure, TQ is the angle bisector.",
   "ans": "True",
-  "img": "images/mat6_c02_q23.jpg",
+  "img": "images/en6/mat6_c02_q23.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -1407,7 +1407,7 @@
   "type": "true_false",
   "q": "In the given figure, ∠BOC is an obtuse angle.",
   "ans": "False",
-  "img": "images/mat6_c02_q26.jpg",
+  "img": "images/en6/mat6_c02_q26.jpg",
   "marks": 1,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸುಲಭ"
@@ -1590,7 +1590,7 @@
   "type": "vsa_1m",
   "q": "Measure the angle shown in the figure using a protractor and write its measure.",
   "ans": "240°",
-  "img": "images/mat6_c02_q39.jpg",
+  "img": "images/en6/mat6_c02_q39.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -1605,7 +1605,7 @@
   "type": "vsa_1m",
   "q": "Measure the angle shown in the figure using a protractor and write its measure.",
   "ans": "180°",
-  "img": "images/mat6_c02_q40.jpg",
+  "img": "images/en6/mat6_c02_q40.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -1620,7 +1620,7 @@
   "type": "vsa_1m",
   "q": "Measure the angle shown in the figure using a protractor and write its measure.",
   "ans": "130°",
-  "img": "images/mat6_c02_q41.jpg",
+  "img": "images/en6/mat6_c02_q41.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -1635,7 +1635,7 @@
   "type": "vsa_1m",
   "q": "Measure the angle shown in the figure using a protractor and write its measure.",
   "ans": "60°",
-  "img": "images/mat6_c02_q42.jpg",
+  "img": "images/en6/mat6_c02_q42.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -1650,7 +1650,7 @@
   "type": "vsa_1m",
   "q": "Measure the angle shown in the figure using a protractor and write its measure.",
   "ans": "90°",
-  "img": "images/mat6_c02_q43.jpg",
+  "img": "images/en6/mat6_c02_q43.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -1665,7 +1665,7 @@
   "type": "vsa_1m",
   "q": "Measure the angle shown in the figure using a protractor and write its measure.",
   "ans": "360°",
-  "img": "images/mat6_c02_q44.jpg",
+  "img": "images/en6/mat6_c02_q44.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -1680,7 +1680,7 @@
   "type": "vsa_1m",
   "q": "Measure the angle shown in the figure using a protractor and write its measure.",
   "ans": "180°",
-  "img": "images/mat6_c02_q45.jpg",
+  "img": "images/en6/mat6_c02_q45.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -1695,7 +1695,7 @@
   "type": "vsa_1m",
   "q": "Measure the angle shown in the figure using a protractor and write its measure.",
   "ans": "30°",
-  "img": "images/mat6_c02_q46.jpg",
+  "img": "images/en6/mat6_c02_q46.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -1710,7 +1710,7 @@
   "type": "vsa_1m",
   "q": "Measure the angle shown in the figure using a protractor and write its measure.",
   "ans": "60°",
-  "img": "images/mat6_c02_q47.jpg",
+  "img": "images/en6/mat6_c02_q47.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -1781,7 +1781,7 @@
   "type": "sa_3m",
   "q": "Measure the angles in the figure using a protractor and write their types: ∠TQR, ∠SQR and ∠PQR.",
   "ans": "∠TQR = 90° – right angle\n∠SQR = 120° – obtuse angle\n∠PQR = 180° – straight angle",
-  "img": "images/mat6_c02_q58.jpg",
+  "img": "images/en6/mat6_c02_q58.jpg",
   "marks": 3,
   "obj": "ಕೌಶಲ",
   "diff": "ಕಠಿಣ"
@@ -1810,7 +1810,7 @@
   "type": "sa_3m",
   "q": "Ravi divided a wheel into 18 equal parts using lines from the centre. What is the measure of the angle between two adjacent lines?",
   "ans": "360° ÷ 18 = 20°",
-  "img": "images/mat6_c02_q60.jpg",
+  "img": "images/en6/mat6_c02_q60.jpg",
   "marks": 3,
   "obj": "ಕೌಶಲ",
   "diff": "ಕಠಿಣ"
@@ -1825,7 +1825,7 @@
   "type": "sa_3m",
   "q": "Name the following from the given figure:\na. Four rays\nb. Two line segments\nc. Two lines",
   "ans": "a. Rays: QW, QR, QP, SU, ST, SV (any four)\nb. Line segments: PQ, QR, ST, SU (any two)\nc. Lines: PR and TU",
-  "img": "images/mat6_c02_q61.jpg",
+  "img": "images/en6/mat6_c02_q61.jpg",
   "marks": 3,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸಾಧಾರಣ"
@@ -1840,7 +1840,7 @@
   "type": "sa_3m",
   "q": "Look at the figure and find which angle is smaller in each pair:\na. ∠ECB or ∠DCB\nb. ∠ECF or ∠ECB\nc. ∠ECG or ∠ECD",
   "ans": "a. ∠ECB\nb. ∠ECF\nc. ∠ECG and ∠ECD are equal",
-  "img": "images/mat6_c02_q62.jpg",
+  "img": "images/en6/mat6_c02_q62.jpg",
   "marks": 3,
   "obj": "ಅನ್ವಯ",
   "diff": "ಸಾಧಾರಣ"
@@ -1855,7 +1855,7 @@
   "type": "la_4m",
   "q": "From the given figure, name:\ni. 6 points\nii. 4 angles\niii. 4 rays\niv. 2 straight lines and 1 line segment",
   "ans": "i. P, O, R, Q, T, S\nii. ∠POR, ∠POS, ∠SOQ, ∠ROQ\niii. OS, OP, OR, OQ\niv. Lines PQ and RS; line segment OT",
-  "img": "images/mat6_c02_q63.jpg",
+  "img": "images/en6/mat6_c02_q63.jpg",
   "marks": 4,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಕಠಿಣ"
@@ -1870,7 +1870,7 @@
   "type": "la_4m",
   "q": "In the figure, ∠BOC = 120° and OD is perpendicular to AB. Find ∠AOC and ∠COD.",
   "ans": "∠AOC = 180° − 120° = 60° (AOB is a straight angle)\n∠COD = ∠BOC − ∠BOD = 120° − 90° = 30°",
-  "img": "images/mat6_c02_q64.jpg",
+  "img": "images/en6/mat6_c02_q64.jpg",
   "marks": 4,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಕಠಿಣ"
@@ -1913,7 +1913,7 @@
   "type": "la_5m",
   "q": "Observe the English letters given below (M, A, T, H). Identify and write down the types and the total\ncount of acute angles, right angles, obtuse angles, straight lines, and reflex angles in each letter.",
   "ans": "M: 2 acute angles, 1 reflex angle\nA: 3 acute angles, 2 obtuse angles\nT: 2 right angles\nH: 4 right angles",
-  "img": "images/mat6_c02_q67.jpg",
+  "img": "images/en6/mat6_c02_q67.jpg",
   "marks": 5,
   "obj": "ಅನ್ವಯ",
   "diff": "ಸಾಧಾರಣ"
@@ -2578,7 +2578,7 @@
   "type": "sa_3m",
   "q": "Identify the numbers marked on the number line and label the missing numbers. Put a circle around the smallest number and a box around the largest number.",
   "ans": "The marks increase by 1000: 75700, 76700, 77700, 78700, 79700, 80700, 81700, 82700, 83700, 84700. Smallest = 75700 (circle), largest = 84700 (box).",
-  "img": "images/mat6_c03_q52.jpg",
+  "img": "images/en6/mat6_c03_q52.jpg",
   "marks": 3,
   "obj": "ಕೌಶಲ",
   "diff": "ಸುಲಭ"
@@ -3345,7 +3345,7 @@
   "type": "sa_2m",
   "q": "The table shows the vehicles used by students to come to school (in tally marks).\n• How many students come by school bus?\n• By which vehicle do the least number of students come?",
   "ans": "• 15 students come by school bus.\n• Two-wheeler (5 students).",
-  "img": "images/mat6_c04_q52.jpg",
+  "img": "images/en6/mat6_c04_q52.jpg",
   "marks": 2,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸುಲಭ"
@@ -3360,7 +3360,7 @@
   "type": "sa_2m",
   "q": "Observe the pictograph (scale: 1 symbol = 100).\n• How many like cats?\n• How many more like goats than horses?",
   "ans": "• Cat: 10 symbols = 1000\n• Goat 14 symbols (1400) − Horse 11 symbols (1100) = 300 more",
-  "img": "images/mat6_c04_q53.jpg",
+  "img": "images/en6/mat6_c04_q53.jpg",
   "marks": 2,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸುಲಭ"
@@ -3375,7 +3375,7 @@
   "type": "sa_2m",
   "q": "The rainfall in a forest area is shown in the bar graph.\n• What is the total rainfall in the 5 months?\n• Which month had the maximum rainfall?",
   "ans": "• 15 + 20 + 40 + 30 + 25 = 130 cm\n• March (40 cm)",
-  "img": "images/mat6_c04_q54.jpg",
+  "img": "images/en6/mat6_c04_q54.jpg",
   "marks": 2,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸಾಧಾರಣ"
@@ -3390,7 +3390,7 @@
   "type": "sa_2m",
   "q": "The bar graph shows the number of families with different numbers of members in a village.\n• How many families have three members?\n• How many families have the least number of members (2 members)?",
   "ans": "• 60 families\n• 30 families have 2 members",
-  "img": "images/mat6_c04_q55.jpg",
+  "img": "images/en6/mat6_c04_q55.jpg",
   "marks": 2,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸಾಧಾರಣ"
@@ -3601,7 +3601,7 @@
   "type": "la_4m",
   "q": "The marks scored by students are shown in the pictograph (scale: 1 triangle = 100 marks; half triangle = 50). Prepare a table and draw a bar graph.",
   "ans": "Savitha – 500, Mamatha – 650, Samanth – 600, Tejas – 450, Janani – 550.\nBar graph: names on the horizontal axis, marks on the vertical axis (1 unit = 100 marks).",
-  "img": "images/mat6_c04_q70.jpg",
+  "img": "images/en6/mat6_c04_q70.jpg",
   "marks": 4,
   "obj": "ಅನ್ವಯ",
   "diff": "ಸಾಧಾರಣ"
@@ -4530,7 +4530,7 @@
   "type": "la_4m",
   "q": "Fill the grid below with prime numbers only.\n(Rule : The product of each row is the number to the right of the row and product of each\ncolumn is the number at the bottom of the column)\n42 105 50",
   "ans": "Row 1: 2, 3, 5 (product 30)\nRow 2: 7, 5, 2 (product 70)\nRow 3: 3, 7, 5 (product 105)\nColumns: 2 × 7 × 3 = 42, 3 × 5 × 7 = 105, 5 × 2 × 5 = 50",
-  "img": "images/mat6_c05_q52.jpg",
+  "img": "images/en6/mat6_c05_q52.jpg",
   "marks": 4,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಕಠಿಣ"

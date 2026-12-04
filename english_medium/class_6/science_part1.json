@@ -1463,7 +1463,7 @@
   "c": "Sky dwellers",
   "d": "Amphibians",
   "ans": "(D) Amphibians",
-  "img": "images/sci6_c02_venn.jpg",
+  "img": "images/en6/sci6_c02_venn.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸಾಧಾರಣ"
@@ -2222,7 +2222,7 @@
   "type": "blanks",
   "q": "Looking at the given pictures, we can say that ________ has changed over time.",
   "ans": "Cuisine (way of cooking)",
-  "img": "images/sci6_c03_cuisine.jpg",
+  "img": "images/en6/sci6_c03_cuisine.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
