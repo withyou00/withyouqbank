@@ -3605,7 +3605,7 @@
   "c": "4 = 7",
   "d": "6 = 8",
   "ans": "(C) 4 = 7",
-  "img": "images/mat7_c05_q05.jpg",
+  "img": "images/en6/mat7_c05_q05.jpg",
   "marks": 1,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸಾಧಾರಣ"
@@ -3624,7 +3624,7 @@
   "c": "180°",
   "d": "90°",
   "ans": "(B) 110°",
-  "img": "images/mat7_c05_q06.jpg",
+  "img": "images/en6/mat7_c05_q06.jpg",
   "marks": 1,
   "obj": "ಅನ್ವಯ",
   "diff": "ಸುಲಭ"
@@ -3643,7 +3643,7 @@
   "c": "Perpendicular",
   "d": "Vertical lines",
   "ans": "(C) Perpendicular",
-  "img": "images/mat7_c05_q07.jpg",
+  "img": "images/en6/mat7_c05_q07.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -3992,7 +3992,7 @@
   "type": "vsa_1m",
   "q": "Name the pairs of parallel lines in the figure.",
   "ans": "l ∥ m and j ∥ k",
-  "img": "images/mat7_c05_q31.jpg",
+  "img": "images/en6/mat7_c05_q31.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -4007,7 +4007,7 @@
   "type": "vsa_1m",
   "q": "Write each pair of adjacent angles in the following figure.",
   "ans": "∠AOB and ∠BOC",
-  "img": "images/mat7_c05_q32.jpg",
+  "img": "images/en6/mat7_c05_q32.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -4022,7 +4022,7 @@
   "type": "vsa_1m",
   "q": "In the given figure, if ∠a = 60°, find ∠c.",
   "ans": "∠c = 60° (vertically opposite angles)",
-  "img": "images/mat7_c05_q33.jpg",
+  "img": "images/en6/mat7_c05_q33.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -4037,7 +4037,7 @@
   "type": "vsa_1m",
   "q": "State whether the lines AB and CD are parallel to each other or not.",
   "ans": "Yes, AB ∥ CD, because the co-interior angles 115° and 65° add up to 180°.",
-  "img": "images/mat7_c05_q34.jpg",
+  "img": "images/en6/mat7_c05_q34.jpg",
   "marks": 1,
   "obj": "ಅನ್ವಯ",
   "diff": "ಸಾಧಾರಣ"
@@ -4052,7 +4052,7 @@
   "type": "vsa_1m",
   "q": "Find the angle marked a° in the figure (the arrows show parallel lines).",
   "ans": "a = 48°",
-  "img": "images/mat7_c05_q35.jpg",
+  "img": "images/en6/mat7_c05_q35.jpg",
   "marks": 1,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸಾಧಾರಣ"
@@ -4067,7 +4067,7 @@
   "type": "vsa_1m",
   "q": "Find the angle marked b° in the figure (the arrows show parallel lines).",
   "ans": "b = 52°",
-  "img": "images/mat7_c05_q36.jpg",
+  "img": "images/en6/mat7_c05_q36.jpg",
   "marks": 1,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸಾಧಾರಣ"
@@ -4082,7 +4082,7 @@
   "type": "vsa_1m",
   "q": "Find the angle marked c° in the figure (the arrows show parallel lines).",
   "ans": "c = 81°",
-  "img": "images/mat7_c05_q37.jpg",
+  "img": "images/en6/mat7_c05_q37.jpg",
   "marks": 1,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸಾಧಾರಣ"
@@ -4097,7 +4097,7 @@
   "type": "vsa_1m",
   "q": "Find the angle marked d° in the figure (the arrows show parallel lines).",
   "ans": "d = 99°",
-  "img": "images/mat7_c05_q38.jpg",
+  "img": "images/en6/mat7_c05_q38.jpg",
   "marks": 1,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸಾಧಾರಣ"
@@ -4112,7 +4112,7 @@
   "type": "vsa_1m",
   "q": "Find the angle marked e° in the figure (the arrows show parallel lines).",
   "ans": "e = 69°",
-  "img": "images/mat7_c05_q39.jpg",
+  "img": "images/en6/mat7_c05_q39.jpg",
   "marks": 1,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಕಠಿಣ"
@@ -4127,7 +4127,7 @@
   "type": "vsa_1m",
   "q": "Find the angle marked f° in the figure (the arrows show parallel lines).",
   "ans": "If = 48°",
-  "img": "images/mat7_c05_q40.jpg",
+  "img": "images/en6/mat7_c05_q40.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -4142,7 +4142,7 @@
   "type": "vsa_1m",
   "q": "Find the angle marked g° in the figure (the arrows show parallel lines).",
   "ans": "g = 122°",
-  "img": "images/mat7_c05_q41.jpg",
+  "img": "images/en6/mat7_c05_q41.jpg",
   "marks": 1,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಕಠಿಣ"
@@ -4157,7 +4157,7 @@
   "type": "vsa_1m",
   "q": "Find the angle marked i° in the figure (the arrows show parallel lines).",
   "ans": "i = 54°",
-  "img": "images/mat7_c05_q43.jpg",
+  "img": "images/en6/mat7_c05_q43.jpg",
   "marks": 1,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಕಠಿಣ"
@@ -4172,7 +4172,7 @@
   "type": "vsa_1m",
   "q": "Find the angle marked j° in the figure (the arrows show parallel lines).",
   "ans": "j = 97°",
-  "img": "images/mat7_c05_q44.jpg",
+  "img": "images/en6/mat7_c05_q44.jpg",
   "marks": 1,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಕಠಿಣ"
@@ -4187,7 +4187,7 @@
   "type": "la_4m",
   "q": "In the figure, XY cuts two parallel lines AB and CD at E and F. If ∠1 = 100°, find all the other angles.",
   "ans": "∠2 = 80°, ∠3 = 100°, ∠4 = 80°\n∠5 = 100°, ∠6 = 80°, ∠7 = 100°, ∠8 = 80°",
-  "img": "images/mat7_c05_q45.jpg",
+  "img": "images/en6/mat7_c05_q45.jpg",
   "marks": 3,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸುಲಭ"
@@ -4202,7 +4202,7 @@
   "type": "sa_2m",
   "q": "In the given figure, if ∠a = 115°, find ∠b, ∠c and ∠d.",
   "ans": "∠b = 180° − 115° = 65° (linear pair)\n∠c = 115° (vertically opposite to ∠a)\n∠d = 65° (vertically opposite to ∠b)",
-  "img": "images/mat7_c05_q50.jpg",
+  "img": "images/en6/mat7_c05_q50.jpg",
   "marks": 2,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸಾಧಾರಣ"
@@ -4245,7 +4245,7 @@
   "type": "sa_2m",
   "q": "Find the angle a in the figure (arrows show parallel lines).",
   "ans": "a = 180° − 62° = 118°",
-  "img": "images/mat7_c05_q59.jpg",
+  "img": "images/en6/mat7_c05_q59.jpg",
   "marks": 2,
   "obj": "ಅನ್ವಯ",
   "diff": "ಕಠಿಣ"
@@ -4260,7 +4260,7 @@
   "type": "sa_2m",
   "q": "Find the angle a in the figure (arrows show parallel lines).",
   "ans": "∠1 = 110° (corresponding), angle between the transversals = 110° − 35° = 75°\na = 180° − 75° = 105°",
-  "img": "images/mat7_c05_q60.jpg",
+  "img": "images/en6/mat7_c05_q60.jpg",
   "marks": 2,
   "obj": "ಅನ್ವಯ",
   "diff": "ಕಠಿಣ"
@@ -4275,7 +4275,7 @@
   "type": "sa_2m",
   "q": "Find the angle a in the figure (arrows show parallel lines).",
   "ans": "67° + a + 90° = 180°\na = 23°",
-  "img": "images/mat7_c05_q61.jpg",
+  "img": "images/en6/mat7_c05_q61.jpg",
   "marks": 2,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಕಠಿಣ"
@@ -4304,7 +4304,7 @@
   "type": "la_5m",
   "q": "In the given figure a = 120° and f = 70°. Are l and m parallel? Give reason.",
   "ans": "∠b = 180° − 120° = 60° (linear pair)\n∠b and ∠f are corresponding angles, but 60° ≠ 70°.\nSo lines l and m are not parallel.",
-  "img": "images/mat7_c05_q65.jpg",
+  "img": "images/en6/mat7_c05_q65.jpg",
   "marks": 5,
   "obj": "ಕೌಶಲ",
   "diff": "ಕಠಿಣ"
@@ -5313,7 +5313,7 @@
   "c": "Obtuse angled triangle",
   "d": "Isosceles triangle 3cm 3cm 3cm",
   "ans": "(A) Equilateral triangle",
-  "img": "images/mat7_c07_q05.jpg",
+  "img": "images/en6/mat7_c07_q05.jpg",
   "marks": 1,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸುಲಭ"
@@ -5368,7 +5368,7 @@
   "c": "PRQ",
   "d": "PRS",
   "ans": "(D) PRS",
-  "img": "images/mat7_c07_q09.jpg",
+  "img": "images/en6/mat7_c07_q09.jpg",
   "marks": 1,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸುಲಭ"
@@ -5387,7 +5387,7 @@
   "c": "BD",
   "d": "AC",
   "ans": "(B) AD",
-  "img": "images/mat7_c07_q10.jpg",
+  "img": "images/en6/mat7_c07_q10.jpg",
   "marks": 1,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸುಲಭ"
@@ -5460,7 +5460,7 @@
   "c": "C",
   "d": "None of these",
   "ans": "(B) B",
-  "img": "images/mat7_c07_q14.jpg",
+  "img": "images/en6/mat7_c07_q14.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -5857,7 +5857,7 @@
   "type": "sa_2m",
   "q": "Name the types of triangles.in the given figure.",
   "ans": "The first is a right-angled triangle; the second is an isosceles triangle.",
-  "img": "images/mat7_c07_q42.jpg",
+  "img": "images/en6/mat7_c07_q42.jpg",
   "marks": 2,
   "obj": "ಅನ್ವಯ",
   "diff": "ಸಾಧಾರಣ"

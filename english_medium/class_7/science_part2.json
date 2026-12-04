@@ -1055,7 +1055,7 @@
   "c": "A is a good conductor of heat, B is a poor conductor of heat",
   "d": "A is a poor conductor of heat, B is a good conductor of heat",
   "ans": "(B) Both A and B are poor conductors of heat",
-  "img": "images/sci7_c07_q1000.jpg",
+  "img": "images/en6/sci7_c07_q1000.jpg",
   "marks": 1,
   "obj": "ಜ್ಞಾನ",
   "diff": "ಸುಲಭ"
@@ -4548,7 +4548,7 @@
   "type": "sa_3m",
   "q": "Sahil, Rekha, Patrick, and Kasima are trying to view a candle flame through a pipe. Who can\nsee the flame and why?",
   "ans": "Rekha can see the flame, because her pipe is straight. Light travels in a straight line (rectilinear propagation), so it cannot pass through the bent pipes of the others.",
-  "img": "images/sci7_c11_q41.jpg",
+  "img": "images/en6/sci7_c11_q41.jpg",
   "marks": 3,
   "obj": "ಗ್ರಹಿಕೆ",
   "diff": "ಸಾಧಾರಣ"
